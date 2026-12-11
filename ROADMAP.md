@@ -4,7 +4,8 @@ This is the implementation checklist for All About Huntsville & Madison County. 
 
 - [x] Branded responsive homepage
 - [x] Directory starter: original alphabetical listings, keyword/city/category filters, shareable URLs, and official-source links
-- [ ] Directory expansion (next): verify more businesses independently; add detail pages, category and city indexes, directions, and a correction path
+- [x] Directory navigation: six top-level category guides, the bike-shop specialty guide, two city indexes, and individual profiles with official contact and directions
+- [ ] Directory operations: correction and submission workflow, additional independently verified listings, and more cleared photos
 - [ ] Calendar: original event summaries linked to organizers, event details, date/city/category/free filters, shareable filter URLs, calendar downloads, and expired-event handling
 - [ ] Huntsville and Madison hubs, original guides, and cross-links among events, places, and guides
 - [ ] Browser-side search with keyboard access and useful empty states
