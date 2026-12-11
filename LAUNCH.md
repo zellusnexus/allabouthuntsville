@@ -10,7 +10,7 @@ The working site is [on GitHub Pages](https://zellusnexus.github.io/allabouthunt
 | Editorial and newsletter | Two illustrated city itineraries, current event highlights, and original editorial category guides. | Build useful local resource pages and news briefs. Newsletter archive, opt-in, campaigns and cadence need a provider, editor and send approval. |
 | Contributions and operations | Guidance and device-only draft files for listing additions, corrections and events. Publishing checklist and local QA scripts. | Approve private intake, recipient, retention and privacy terms. Add source rechecks, dedup/review, link health, expiry and issue assembly as separate editorial jobs. No live delivery or publishing automation is inferred from this preview. |
 | Advertiser products | No sponsor inventory, quote matching, payment or accounts are presented as live. | Approve one clearly labeled sponsor pilot and fulfillment rules before a portal, lead sharing, recurring billing or paid placements. |
-| Weather, housing, jobs and additional coverage | No live feed, listings or rankings are implied. | Official resource/forecast link-outs can ship without a feed. Automated weather and jobs/homes inventory need approved sources and maintenance. |
+| Weather, housing, jobs and additional coverage | Official first-party resource guides for weather, visitor/lodging planning, city services, jobs, and housing. No live feeds, listings or rankings are implied. | Official resource/forecast link-outs can ship without a feed. Automated weather and jobs/homes inventory need approved sources and maintenance. |
 
 ## Release checks
 

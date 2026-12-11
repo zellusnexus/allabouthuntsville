@@ -1,0 +1,153 @@
+{
+  "verified": "2026-12-11",
+  "sections": [
+    {
+      "id": "weather",
+      "title": "Weather and official alerts",
+      "lead": "Use the National Weather Service for current forecasts, radar, and active alerts. This page links out; it does not display or issue live warnings.",
+      "note": "Forecasts can differ across the area. Enter the location you’ll actually be visiting on the NWS site, and check the organizer for weather-related changes.",
+      "links": [
+        [
+          "Huntsville-area forecast office",
+          "National Weather Service",
+          "Regional forecast, radar and local weather information.",
+          "https://www.weather.gov/hun/"
+        ],
+        [
+          "Madison point forecast",
+          "National Weather Service",
+          "A local forecast for Madison. Update the location for another address.",
+          "https://forecast.weather.gov/MapClick.php?CityName=Madison&lat=34.7029&lon=-86.7497&site=HUN&state=AL"
+        ],
+        [
+          "Active weather alerts",
+          "National Weather Service",
+          "Open the official alert map and find your area.",
+          "https://www.weather.gov/alerts"
+        ],
+        [
+          "City alerts and notifications",
+          "City of Huntsville",
+          "City announcements and notification resources. Use the NWS for weather warnings.",
+          "https://www.huntsvilleal.gov/government/media-center/city-notifications/"
+        ]
+      ]
+    },
+    {
+      "id": "stay",
+      "title": "Visitor information and lodging",
+      "lead": "Find a place to stay, get a local map, and check the airport before planning your trip.",
+      "note": "Confirm rates, availability, parking and accessibility with the lodging provider. This guide does not take reservations.",
+      "links": [
+        [
+          "Regional lodging directory",
+          "Huntsville/Madison County Convention & Visitors Bureau",
+          "Browse the regional tourism bureau’s lodging listings.",
+          "https://www.huntsville.org/hotels-lodging/"
+        ],
+        [
+          "Visitor centers",
+          "Huntsville/Madison County Convention & Visitors Bureau",
+          "Find official visitor-center locations and information.",
+          "https://www.huntsville.org/visitor-info/visitor-centers/"
+        ],
+        [
+          "Visitor guides and maps",
+          "Huntsville/Madison County Convention & Visitors Bureau",
+          "Get the tourism bureau’s guides and maps before leaving.",
+          "https://www.huntsville.org/visitor-info/brochures/"
+        ],
+        [
+          "Huntsville International Airport",
+          "Port of Huntsville",
+          "Use the airport’s official site for transportation and travel information.",
+          "https://portofhuntsville.com/"
+        ]
+      ]
+    },
+    {
+      "id": "services",
+      "title": "City and county services",
+      "lead": "Start with the government responsible for the service at your address. Huntsville, the City of Madison, and Madison County have different service links.",
+      "note": "A mailing address alone doesn’t establish who provides a service. Confirm your location on the relevant official site before filing a request.",
+      "links": [
+        [
+          "Huntsville service requests",
+          "City of Huntsville",
+          "Find Huntsville Connect for city service requests.",
+          "https://www.huntsvilleal.gov/residents/neighborhoods/huntsville-connect-service-request/"
+        ],
+        [
+          "Madison e-services",
+          "City of Madison",
+          "Start with the City of Madison’s online services directory.",
+          "https://www.madisonal.gov/56/E-Services"
+        ],
+        [
+          "Madison utilities and other services",
+          "City of Madison",
+          "Find the city’s service information and related providers.",
+          "https://www.madisonal.gov/299/Utilities-Other-Services"
+        ],
+        [
+          "County waste and recycling",
+          "Madison County",
+          "Check county service details and confirm whether your address is served.",
+          "https://www.madisoncountyal.gov/departments/madison-county-waste-control-recycling"
+        ]
+      ]
+    },
+    {
+      "id": "jobs",
+      "title": "Local jobs and career resources",
+      "lead": "Go directly to city employers and Alabama’s public workforce resources. This is not a live job board.",
+      "note": "Check dates and requirements on the employer’s site. No application, résumé, or personal information is collected here.",
+      "links": [
+        [
+          "Huntsville city jobs",
+          "City of Huntsville",
+          "View job openings with the city and follow the employer’s application process.",
+          "https://www.huntsvilleal.gov/government/jobs/job-openings/"
+        ],
+        [
+          "Madison city jobs",
+          "City of Madison",
+          "See the City of Madison’s official employment postings.",
+          "https://www.madisonal.gov/Jobs.aspx"
+        ],
+        [
+          "Find a career center",
+          "Workforce Alabama",
+          "Use the state directory to find public career assistance.",
+          "https://workforce.alabama.gov/job-seekers/career-centers/"
+        ]
+      ]
+    },
+    {
+      "id": "housing",
+      "title": "Housing information and assistance",
+      "lead": "Find official starting points for housing programs and counseling. We do not list properties, show availability, or determine eligibility.",
+      "note": "Each program sets its current eligibility and application process. Verify those details directly before sharing documents or paying a fee.",
+      "links": [
+        [
+          "Huntsville housing resources",
+          "City of Huntsville",
+          "Start with the city’s housing information and program links.",
+          "https://www.huntsvilleal.gov/residents/neighborhoods/housing/"
+        ],
+        [
+          "Alabama housing resources",
+          "U.S. Department of Housing and Urban Development",
+          "Find federal and state-specific housing resources through HUD.",
+          "https://www.hud.gov/states/alabama"
+        ],
+        [
+          "Housing counseling information",
+          "U.S. Department of Housing and Urban Development",
+          "Learn about HUD-approved housing counseling options.",
+          "https://www.hud.gov/hud-partners/single-family-about-housing-counseling"
+        ]
+      ]
+    }
+  ]
+}

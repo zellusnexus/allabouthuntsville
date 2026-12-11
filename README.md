@@ -12,3 +12,5 @@ See the [launch checklist](LAUNCH.md) for what is live versus still planned.
 ## Updating event dates
 
 Edit the approved events in `events/events.json`. Keep each session ID and calendar UID stable when moving its time; increment its sequence. Mark confirmed cancellations instead of silently deleting the session and keep the official source. Use the time-zone offset that applies on the actual date. Then run `python3 scripts/build-events.py` followed by `python3 scripts/build-index.py`; both support `--check`. Run `python3 scripts/test-event-pipeline.py` to verify a synthetic schedule change and cancellation without publishing either. The checked-in pages still work without a server or hosted build step.
+
+Official resource links live in `resources/sources.json`. Verify source links before updating the checked date; run `python3 scripts/build-resources.py` followed by `python3 scripts/build-index.py` after edits, then run both with `--check`. These pages are link-outs, not live feeds.

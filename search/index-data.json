@@ -160,6 +160,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "resources/services/",
+    "title": "City and county services",
+    "summary": "Start with the government responsible for the service at your address. Huntsville, the City of Madison, and Madison County have different service links.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "contribute/",
     "title": "Contribute a Listing or Event",
     "summary": "Prepare a local business listing, correction, or event draft for All About Huntsville and Madison County.",
@@ -208,6 +216,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "resources/housing/",
+    "title": "Housing information and assistance",
+    "summary": "Find official starting points for housing programs and counseling. We do not list properties, show availability, or determine eligibility.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/huntsville/",
     "title": "Huntsville Local Directory",
     "summary": "Places and local organizations in Huntsville, Alabama, organized by category.",
@@ -219,6 +235,22 @@
     "path": "directory/",
     "title": "Local Directory",
     "summary": "Browse local businesses and places in Huntsville and Madison, Alabama, with links to official sources.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "resources/jobs/",
+    "title": "Local jobs and career resources",
+    "summary": "Go directly to city employers and Alabama’s public workforce resources. This is not a live job board.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "resources/",
+    "title": "Local resources",
+    "summary": "Start with official sources for weather, visiting, public services, work, and housing.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -283,6 +315,22 @@
     "path": "events/today/",
     "title": "Things to Do Today in Huntsville and Madison",
     "summary": "A short list of verified local event dates that haven’t ended yet. Times are Central.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "resources/stay/",
+    "title": "Visitor information and lodging",
+    "summary": "Find a place to stay, get a local map, and check the airport before planning your trip.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "resources/weather/",
+    "title": "Weather and official alerts",
+    "summary": "Use the National Weather Service for current forecasts, radar, and active alerts. This page links out; it does not display or issue live warnings.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
