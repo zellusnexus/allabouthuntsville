@@ -1,20 +1,26 @@
 # Static preview and launch status
 
-The working site is [on GitHub Pages](https://zellusnexus.github.io/allabouthuntsville/). It is **not** the finished implementation of every item in the reference-site blueprint, and the production domain is not connected. Static HTML/CSS/JS is the implementation constraint; external workflows, if approved, remain separate from the public site.
+The working site is [on GitHub Pages](https://zellusnexus.github.io/allabouthuntsville/). The static preview is public and functional; **allabouthuntsvillemadison.com is not serving it**. On December 11, 2026 the custom domain responded with a redirect script to its own `/lander`, not the site. No DNS or mail changes were made.
 
-| Blueprint area | Live in the preview | Next work or decision |
+## Live now
+
+| Area | What works on the preview | What remains |
 | --- | --- | --- |
-| Foundation and discovery | Branded homepage, category/city navigation, keyboard skip link, sitewide search, XML sitemap, and custom 404. | Verify production host and DNS control; check canonical URLs after the domain is connected. Run wider device and accessibility checks before launch. |
-| Events and venues | Curated calendar, ten event detail pages/twelve sessions, actual-date downloads, date/city/type/admission filters, directions, past-date view, and links to several venue profiles. | Three venue guides and a repeatable event generator are in place; target inventory remains 30–50 verified occurrences from 8–12 approved sources. Source refresh, cancellation review and newsletter reuse aren’t running. |
-| Places and directory | Six top-level topic guides, a bike-shop specialty, two city directories, 25 original, independently verified listings and individual profiles. Several pages have credited licensed photos. | Expand source-verified food, recreation and service coverage toward the blueprint’s 60–100 place target. Add maps or additional attributes only if reliable and useful. No rating scrape, paid priority or verified ownership workflow. |
-| Editorial and newsletter | Two illustrated city itineraries, current event highlights, and original editorial category guides. | Build useful local resource pages and news briefs. Newsletter archive, opt-in, campaigns and cadence need a provider, editor and send approval. |
-| Contributions and operations | Guidance and device-only draft files for listing additions, corrections and events. Publishing checklist and local QA scripts. | Approve private intake, recipient, retention and privacy terms. Add source rechecks, dedup/review, link health, expiry and issue assembly as separate editorial jobs. No live delivery or publishing automation is inferred from this preview. |
-| Advertiser products | No sponsor inventory, quote matching, payment or accounts are presented as live. | Approve one clearly labeled sponsor pilot and fulfillment rules before a portal, lead sharing, recurring billing or paid placements. |
-| Weather, housing, jobs and additional coverage | Official first-party resource guides for weather, visitor/lodging planning, city services, jobs, and housing. No live feeds, listings or rankings are implied. | Official resource/forecast link-outs can ship without a feed. Automated weather and jobs/homes inventory need approved sources and maintenance. |
+| Directory | 41 profiles, 8 four-option comparison guides, 6 top-level categories, 2 city indexes, and a prominent comparison index. The listing manifest keeps city coverage, filter counts, and search in sync. | Broaden coverage toward the blueprint’s 60–100 profiles, add rights-cleared business photos, and arrange an owner-reviewed correction workflow. |
+| Calendar | 10 reviewed event records and 12 dated sessions in the manifest; event pages, calendar downloads, and date/city/type/admission filters. Three venue guides; Today, Weekend and Free discovery pages. Past sessions remain separate from upcoming ones. | Expand toward 30–50 future verified occurrences and decide who checks for cancellations and schedule changes. The current inventory is not 12 guaranteed future events. |
+| Guides and resources | Static editorial homepage, two city itineraries, and six resource pages including official weather, services, jobs and housing link-outs. | Expand original local coverage as needed rather than copying feeds or competitor listings. |
+| Accessibility and finding pages | Shared desktop and mobile menu, keyboard skip link, static category links, searchable content, sitemap and branded HTTP 404. | Repeat phone, keyboard and assistive-technology checks after the domain switch. This is not an accessibility certification. |
+| Corrections and submissions | Prepare and download a draft on the visitor’s device. | No submission endpoint, inbox, public profile claims or private data collection. Select a reviewer and approve a private provider plus retention rules before enabling delivery. |
+| Newsletter and commercial products | None are presented as active. | Decide whether to launch a newsletter or a clearly identified sponsor pilot; no accounts, ads, quote routing or billing are live. |
 
-## Release checks
+## Recommended launch order
 
-- Browser smoke check: first Tab focuses the skip link; searching “bike shop” returns the category guide and listings; free-admission filter keeps Lowe Mill’s separate $10 parking notice; synthetic contribution draft downloads locally and displays “Nothing was submitted.”
-- Repeatable checks: `python3 scripts/build-index.py --check`, plus `node scripts/test-search.cjs`, `node scripts/test-draft.cjs`, `node scripts/test-home.cjs`, and `node scripts/test-calendar.cjs`.
-- Photo license and credit are displayed beside each reused photo. Approved copies can be stored in Uploadcare; the preview uses verified Wikimedia delivery links where the Uploadcare delivery domain is not confirmed.
-- When the production domain is active, regenerate the sitemap with its base URL and update the absolute fallback links in `404.html`. Do not replace DNS settings blindly or disturb mail records. Re-run verification on the production host before announcing a launch.
+1. **Domain first.** Confirm who can edit DNS and whether the apex or `www` is the preferred address. Use [GitHub’s custom-domain setup and verification guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages). Review the planned DNS changes without touching mail records. Once the destination is approved, use the same base URL in `site.json`, regenerate the event calendar files, 404 links and sitemap, and verify redirects, HTTPS and a nested 404 before announcing the address.
+2. **Corrections next.** Choose the person who will review fixes, then approve an inbox or provider and retention rules. The directory can launch without visitor submissions if the draft-only state remains explicit.
+3. **Newsletter or sponsorship later.** Approve the provider and operating process before collecting email addresses or selling placement. For Uploadcare, supply one public delivery URL to verify; current public images do not rely on it.
+
+## Repeatable release checks
+
+- Run `python3 -B scripts/preflight.py` locally for generated outputs, page metadata and internal links, directory membership and search, calendar expiry and cancellation, and download-only drafts.
+- Run `python3 -B scripts/check-preview.py` after deploy. Its public HTTP checks compare the directory and search profiles with the repository, verify all comparison guides, and test the event calendar, site sitemap, draft-only policy and actual nested HTTP 404. It does not exercise device gestures or submit data.
+- When the custom host is ready, use `--base https://your-approved-host/` for a read-only candidate check. Once `site.json` is updated, rerun without the flag and inspect the hosted links from a phone. See [Operator handoff](OPERATOR-HANDOFF.md) for source review and provider decisions.

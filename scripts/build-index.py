@@ -7,10 +7,10 @@ from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.sax.saxutils import escape
 from directory_records import read_records, search_record
+from site_config import BASE_URL, checked_base
 
 ROOT = Path(__file__).resolve().parents[1]
-PREFIX = "/allabouthuntsville/"
-DEFAULT_BASE = "https://zellusnexus.github.io" + PREFIX
+PREFIX = urlsplit(BASE_URL).path
 
 class Page(HTMLParser):
     def __init__(self, path):
@@ -110,7 +110,7 @@ def build_sitemap(all_pages, base):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--check",action="store_true")
-    parser.add_argument("--base",default=DEFAULT_BASE)
+    parser.add_argument("--base",default=BASE_URL,type=checked_base)
     args=parser.parse_args()
     pp=pages()
     checks=check_links(pp)

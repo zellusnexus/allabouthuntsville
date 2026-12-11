@@ -5,7 +5,7 @@ The [editorial workflow](EDITORIAL.md) covers publication checks and the setup r
 
 ## Search and sitemap maintenance
 
-GitHub Pages still serves the checked-in HTML directly. After changing listings, guides, or events, run `python3 scripts/build-index.py` to regenerate the search index and sitemap. Run `python3 scripts/build-index.py --check` and `node scripts/test-search.cjs` to validate. No packages or build step are required on the host. The sitemap uses the verified GitHub Pages preview base; after the custom domain is live, regenerate with `--base` using that exact URL. Individual event details remain reachable through the calendar but are omitted from the evergreen sitemap.
+GitHub Pages still serves the checked-in HTML directly. After changing listings, guides, or events, run `python3 scripts/build-index.py` to regenerate the search index and sitemap. Run `python3 scripts/build-index.py --check` and `node scripts/test-search.cjs` to validate. No packages or build step are required on the host. The sitemap, event calendar URLs and nested 404 links share the base in `site.json`. After the final host is approved, change this value and run `python3 scripts/build-events.py`, `python3 scripts/build-not-found.py`, and `python3 scripts/build-index.py`, then preflight and the public `python3 scripts/check-preview.py` smoke check. Individual event details remain reachable through the calendar but are omitted from the evergreen sitemap.
 
 See the [launch checklist](LAUNCH.md) for what is live versus still planned.
 

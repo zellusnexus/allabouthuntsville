@@ -57,8 +57,9 @@ def generate(data):
         if ROOT/dest in result:raise ValueError(f"Repeated category path {slug}")
         comparison_only=g.get("comparison_only",False)
         cta="Compare restaurants" if slug == "barbecue" else ("Compare the four options" if comparison_only else "Compare the four picks")
-        methodology=(f"Menu and location details checked on {local_date.isoformat()}. This is a directory comparison, not a review ranking." if comparison_only else
-                     f"How we chose: each spot offers something different for the reader’s plans. We checked official location and menu details on {local_date.isoformat()}. This is an editorial shortlist, not a review ranking or a claim that we visited each place.")
+        checked_subject="Menu and location details" if parent=="food-drink" else "Service and visitor details"
+        methodology=(f"{checked_subject} checked on {local_date.isoformat()}. This is a directory comparison, not a review ranking." if comparison_only else
+                     f"How we chose: each spot offers something different for the reader’s plans. We checked official {('location and menu' if parent == 'food-drink' else 'service and visitor')} details on {local_date.isoformat()}. This is an editorial shortlist, not a review ranking or a claim that we visited each place.")
         footer="Local guide" if comparison_only else "Independent local guide"
         doc=(
             '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'

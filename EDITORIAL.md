@@ -31,3 +31,7 @@ node scripts/test-draft.cjs
 ```
 
 For a source register and review queue, run `python3 scripts/editor-review.py` (use `--format json` for all records). Run `python3 scripts/preflight.py` as the unified release check. See the [operator handoff](OPERATOR-HANDOFF.md) for decisions pending before intake or production publication.
+
+## Directory comparisons
+
+Use a consistent reader-focused basis for selection and order. Describe what each place offers without implying firsthand reviews or objective rankings. Review any proposed relationship-based promotion separately before publishing or presenting it as independent. Never invent a paid placement or sponsorship.

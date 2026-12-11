@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
 from site_navigation import apply_navigation
+from site_config import BASE_URL
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo("America/Chicago")
@@ -159,7 +160,7 @@ def calendar_file(e,s,verified):
             f'UID:{s["uid"]}',"DTSTAMP:"+verified.replace("-","")+"T000000Z",f'SEQUENCE:{s.get("sequence",0)}',
             "STATUS:"+("CANCELLED" if is_cancelled(e,s) else "CONFIRMED"),"DTSTART:"+utc(s["start"]),"DTEND:"+utc(s["end"]),
             "SUMMARY:"+i_text(e["name"]),"DESCRIPTION:"+i_text(e["tip"]+"\nOrganizer: "+e["source"]),
-            "LOCATION:"+i_text(", ".join(e["venue"])),f'URL:https://zellusnexus.github.io/allabouthuntsville/events/{e["id"]}/',"END:VEVENT","END:VCALENDAR"]
+            "LOCATION:"+i_text(", ".join(e["venue"])),f'URL:{BASE_URL}events/{e["id"]}/',"END:VEVENT","END:VCALENDAR"]
     return "\r\n".join(map(fold,fields))+"\r\n"
 def outputs(data):
     events=check_manifest(data)
