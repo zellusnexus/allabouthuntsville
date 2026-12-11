@@ -1,0 +1,11 @@
+"use strict";
+const assert=require("node:assert/strict"), {nextDates}=require("../assets/home-events.js");
+const {events}=require("../events/events.json");
+const friday=nextDates(events,new Date("2026-12-11T20:00:00Z"));
+assert.equal(friday.length,3);
+assert.equal(new Set(friday.map(x=>x.id)).size,3);
+assert.equal(friday[0].id,"christkindlmarket");
+assert.equal(friday[0].next.localDate,"2026-12-11");
+assert.equal(nextDates(events,new Date("2026-12-12T03:00:00Z"))[0].next.localDate,"2026-12-12");
+assert.equal(nextDates(events,new Date("2027-01-01T18:00:00Z")).length,0);
+console.log("6 homepage event-selection assertions passed");

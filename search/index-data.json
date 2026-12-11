@@ -68,6 +68,22 @@
     ]
   },
   {
+    "path": "guides/huntsville-afternoon/",
+    "title": "An afternoon in Huntsville",
+    "summary": "Pair a downtown park walk with working artist studios, or spend the afternoon at the garden instead.",
+    "kind": "Guide",
+    "city": "Huntsville",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "guides/madison-afternoon/",
+    "title": "An afternoon in Madison",
+    "summary": "Choose a paved park outing, a rocky hike, or a library stop, then make time for a local meal.",
+    "kind": "Guide",
+    "city": "Madison",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/arts-learning/",
     "title": "Arts & Learning in Huntsville and Madison",
     "summary": "Explore artist studios at Lowe Mill or find hands-on programs at Madison Public Library.",
@@ -153,6 +169,14 @@
     "summary": "Places and local organizations in Madison, Alabama, organized by category.",
     "kind": "Guide",
     "city": "Madison",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "guides/",
+    "title": "Outing Guides",
+    "summary": "Plan a Huntsville or Madison afternoon with independently written itineraries and official visitor links.",
+    "kind": "Guide",
+    "city": "",
     "keywords": "Huntsville Madison directory calendar"
   },
   {

@@ -105,7 +105,7 @@ def build_index(all_pages):
         if not page.title.strip() or not page.description.strip():
             raise ValueError(f"Missing metadata: {name}")
         title = page.title.split(" | ")[0].strip()
-        city = "Huntsville" if name=="directory/huntsville/index.html" else "Madison" if name=="directory/madison/index.html" else ""
+        city = "Huntsville" if name in ("directory/huntsville/index.html", "guides/huntsville-afternoon/index.html") else "Madison" if name in ("directory/madison/index.html", "guides/madison-afternoon/index.html") else ""
         add({"path": path_url(name), "title": title, "summary": page.description,
              "kind": "Guide", "city": city, "keywords": "Huntsville Madison directory calendar"})
     return sorted(docs,key=lambda x:(x["kind"], x["title"].casefold()))
