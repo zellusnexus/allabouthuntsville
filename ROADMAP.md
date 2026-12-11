@@ -30,3 +30,5 @@ For each increment, check the latest `main`, test the change, merge without rewr
 3. **Publishing boundary:** Pages receives only approved public delivery URLs and media metadata. Never put a secret, signing endpoint without authentication, private asset, or arbitrary public upload form into this repo. A public project key identifies a project and is not proof the caller is authorized. Do not change project-wide upload security settings until existing upload clients and their migration are checked.
 
 Reference: [Uploadcare signed uploads](https://uploadcare.com/docs/security/secure-uploads/).
+
+- [x] Offline editorial review queue, source register, and consolidated release preflight. Scheduled source fetching and public auto-publishing remain off.

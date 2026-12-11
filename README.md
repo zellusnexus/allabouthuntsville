@@ -16,3 +16,5 @@ Edit the approved events in `events/events.json`. Keep each session ID and calen
 Official resource links live in `resources/sources.json`. Verify source links before updating the checked date; run `python3 scripts/build-resources.py` followed by `python3 scripts/build-index.py` after edits, then run both with `--check`. These pages are link-outs, not live feeds.
 
 The site-wide menu is maintained in `scripts/site_navigation.py` and `assets/site-nav.css`. After adding a public page, run `python3 scripts/site_navigation.py` to apply it, and `python3 scripts/site_navigation.py --check` to verify consistency. On small screens, the native Menu control works without JavaScript.
+
+Run `python3 scripts/preflight.py` for all offline release checks. The [operator handoff](OPERATOR-HANDOFF.md) explains the review queue and provider-dependent launch decisions.

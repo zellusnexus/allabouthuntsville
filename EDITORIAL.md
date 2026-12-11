@@ -29,3 +29,5 @@ python3 scripts/build-index.py --check
 node scripts/test-search.cjs
 node scripts/test-draft.cjs
 ```
+
+For a source register and review queue, run `python3 scripts/editor-review.py` (use `--format json` for all records). Run `python3 scripts/preflight.py` as the unified release check. See the [operator handoff](OPERATOR-HANDOFF.md) for decisions pending before intake or production publication.
