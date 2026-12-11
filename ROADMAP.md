@@ -3,8 +3,9 @@
 This is the implementation checklist for All About Huntsville & Madison County. The Homely Huntsville audit informs the feature list, not the design, copy, or listings. Keep the public site buildless on GitHub Pages: root `index.html`, relative internal URLs, no WordPress, and no browser-side secrets. Keep the supplied logo and palette.
 
 - [x] Branded responsive homepage
+- [x] Directory starter: original alphabetical listings, keyword/city/category filters, shareable URLs, and official-source links
+- [ ] Directory expansion (next): verify more businesses independently; add detail pages, category and city indexes, directions, and a correction path
 - [ ] Calendar: original event summaries linked to organizers, event details, date/city/category/free filters, shareable filter URLs, calendar downloads, and expired-event handling
-- [ ] Directory: category and city indexes, listing details, organizer or business website, directions, and a correction path
 - [ ] Huntsville and Madison hubs, original guides, and cross-links among events, places, and guides
 - [ ] Browser-side search with keyboard access and useful empty states
 - [ ] Media across listings, events, and guides, with alt text, rights, and credits
