@@ -1,0 +1,286 @@
+[
+  {
+    "path": "events/christkindlmarket/",
+    "title": "Arts Huntsville’s Christkindlmarket",
+    "summary": "Browse juried artists’ work at The Orion and look for food vendors and live entertainment along the way.",
+    "kind": "Event",
+    "city": "Huntsville",
+    "keywords": "Market The Orion Amphitheater",
+    "ends": [
+      "2026-12-11T20:00:00-06:00",
+      "2026-12-12T17:00:00-06:00",
+      "2026-12-13T16:00:00-06:00"
+    ]
+  },
+  {
+    "path": "events/galaxy-walking-night/",
+    "title": "Galaxy of Lights: December 26 Walking Night",
+    "summary": "Walk through illuminated displays at the garden on one of its scheduled Walking Nights.",
+    "kind": "Event",
+    "city": "Huntsville",
+    "keywords": "Holiday Huntsville Botanical Garden",
+    "ends": [
+      "2026-12-26T20:45:00-06:00"
+    ]
+  },
+  {
+    "path": "events/new-years-at-noon/",
+    "title": "New Year’s at Noon",
+    "summary": "Count down to noon at The Orion’s family celebration, with activities under the Dome.",
+    "kind": "Event",
+    "city": "Huntsville",
+    "keywords": "Holiday The Orion Amphitheater",
+    "ends": [
+      "2026-12-31T13:00:00-06:00"
+    ]
+  },
+  {
+    "path": "events/truth-stranger-fiction/",
+    "title": "Truth Is Stranger Than Fiction",
+    "summary": "A nonfiction book discussion at Madison Public Library. The December selection is A Gentleman and a Thief by Dean Jobb.",
+    "kind": "Event",
+    "city": "Madison",
+    "keywords": "Library Madison Public Library",
+    "ends": [
+      "2026-12-12T15:30:00-06:00"
+    ]
+  },
+  {
+    "path": "events/winter-solstice-market/",
+    "title": "Winter Solstice Artist Market",
+    "summary": "Browse Lowe Mill’s final artist market of the year and visit working studios in the building.",
+    "kind": "Event",
+    "city": "Huntsville",
+    "keywords": "Market Lowe Mill ARTS & Entertainment",
+    "ends": [
+      "2026-12-19T16:00:00-06:00"
+    ]
+  },
+  {
+    "path": "events/yappy-hour/",
+    "title": "Yappy Hour Infodump Party",
+    "summary": "Hear people share a topic they’re excited about. You can attend as a listener without giving a presentation.",
+    "kind": "Event",
+    "city": "Madison",
+    "keywords": "Library Madison Public Library",
+    "ends": [
+      "2026-12-19T16:00:00-06:00"
+    ]
+  },
+  {
+    "path": "directory/arts-learning/",
+    "title": "Arts & Learning in Huntsville and Madison",
+    "summary": "Explore artist studios at Lowe Mill or find hands-on programs at Madison Public Library.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/bike-shops/",
+    "title": "Bike Shops in Huntsville and Madison",
+    "summary": "Compare local bike shops by city and find directions and official service information.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "events/",
+    "title": "Events Calendar for Huntsville and Madison",
+    "summary": "Find selected upcoming events by date, city, event type and admission; see organizer details and calendar downloads.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/food-drink/",
+    "title": "Food and Drink in Madison",
+    "summary": "Choose between barbecue on Hughes Road and a sit-down restaurant in downtown Madison; find branch-specific menus and directions.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/health-wellness/",
+    "title": "Health & Wellness in Huntsville and Madison",
+    "summary": "Find a dental office, public health contact, or recreation program, with verified local details.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/home-services/",
+    "title": "Home Services in Huntsville and Madison",
+    "summary": "Choose the right type of home service, compare verified local businesses and find their contact details.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/huntsville/",
+    "title": "Huntsville Local Directory",
+    "summary": "Places and local organizations in Huntsville, Alabama, organized by category.",
+    "kind": "Guide",
+    "city": "Huntsville",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/",
+    "title": "Local Directory",
+    "summary": "Browse local businesses and places in Huntsville and Madison, Alabama, with links to official sources.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/local-shops/",
+    "title": "Local Shops in Huntsville and Madison",
+    "summary": "Explore an independent bookstore and compare bike shops in Huntsville and Madison.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/madison/",
+    "title": "Madison Local Directory",
+    "summary": "Places and local organizations in Madison, Alabama, organized by category.",
+    "kind": "Guide",
+    "city": "Madison",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/outdoors/",
+    "title": "Parks, Trails and Gardens in Huntsville and Madison",
+    "summary": "Compare Huntsville and Madison parks, rocky trails, and gardens by outing type.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/bicycle-cove-madison/",
+    "title": "Bicycle Cove on Hughes Road",
+    "summary": "A Madison bike shop. Use the shop’s location page to check hours or call about service before bringing in a bike.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Local shops"
+  },
+  {
+    "path": "directory/complete-dental-madison/",
+    "title": "Complete Dental on Madison Boulevard",
+    "summary": "A dental office on Madison Boulevard. Check the branch’s site for appointment information and services.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Health & wellness"
+  },
+  {
+    "path": "directory/conditioned-air-solutions/",
+    "title": "Conditioned Air Solutions",
+    "summary": "A Huntsville contractor offering heating, cooling, plumbing, and electrical service. Check its site for coverage and booking.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
+    "path": "directory/dublin-park/",
+    "title": "Dublin Memorial Park",
+    "summary": "A city park on Madison Pike. Use the city’s facility page to plan a visit.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Outdoors"
+  },
+  {
+    "path": "directory/hogan-family-ymca/",
+    "title": "Hogan Family YMCA",
+    "summary": "A Madison YMCA location with fitness and recreation programs.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Health & wellness"
+  },
+  {
+    "path": "directory/huntsville-botanical-garden/",
+    "title": "Huntsville Botanical Garden",
+    "summary": "Explore the garden’s paths and outdoor exhibits. Check the visitor page for admission and seasonal hours.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Outdoors"
+  },
+  {
+    "path": "directory/huntsville-glass/",
+    "title": "Huntsville Glass Company",
+    "summary": "A local glass shop. Its in-store services page covers the kinds of glass work you can ask about.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
+    "path": "directory/lawlers-hughes/",
+    "title": "LawLers Barbecue on Hughes Road",
+    "summary": "A Madison barbecue location. Its branch page links to local ordering and restaurant information.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Food & drink"
+  },
+  {
+    "path": "directory/lowe-mill/",
+    "title": "Lowe Mill ARTS & Entertainment",
+    "summary": "Visit working artists’ studios in a former textile mill. Check the visitor guide before planning around a particular studio or exhibit.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Arts & learning"
+  },
+  {
+    "path": "directory/madison-county-health-department/",
+    "title": "Madison County Health Department",
+    "summary": "The county health department’s Huntsville office. Its contact page lists separate numbers for different programs.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Health & wellness"
+  },
+  {
+    "path": "directory/madison-library/",
+    "title": "Madison Public Library",
+    "summary": "A public library branch with services and programs for different ages. The branch page is the place to check what’s on.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Arts & learning"
+  },
+  {
+    "path": "directory/old-black-bear/",
+    "title": "Old Black Bear Brewing Company",
+    "summary": "A brewery and restaurant in Madison. Check its Madison menu before visiting.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Food & drink"
+  },
+  {
+    "path": "directory/rainbow-mountain/",
+    "title": "Rainbow Mountain Nature Preserve",
+    "summary": "A place for a trail outing in Madison. Review the Land Trust’s map and choose a route that fits your group.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Outdoors"
+  },
+  {
+    "path": "directory/snail-on-the-wall/",
+    "title": "Snail on the Wall",
+    "summary": "An independent Huntsville bookstore on Wellman Avenue. Check its site for upcoming readings and book clubs.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Local shops"
+  },
+  {
+    "path": "directory/snappy-doors/",
+    "title": "Snappy Doors",
+    "summary": "A garage-door company offering repair and installation in the Huntsville area. Confirm coverage and scheduling directly.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
+    "path": "directory/trailhead/",
+    "title": "Trailhead",
+    "summary": "A Huntsville bicycle shop offering bike sales and service. Use the shop’s site to check workshop services and business hours.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Local shops"
+  }
+]
