@@ -36,3 +36,5 @@ Food expansion: the existing food route now covers Huntsville and Madison, with 
 ## Search-focused category landing pages
 
 Use one clear topic and geography per page; include natural language in the title, heading and introduction. Present four distinct editorial business picks for different needs, not four branches. Give each choice a reason grounded in official menus or services, then link actual locations, related categories, and the broader directory. State review criteria and check date; do not imply customer ratings, sponsor neutrality, personal visits, or a ranking without evidence. Begin with Barbecue and Coffee & brunch; the editable records are in directory/editor-picks.json. Run the category generator, regenerate search, and run preflight after an edit.
+
+When a verified Zellus client is deliberately prioritized, say so adjacent to the pick. Use factual reasons to choose it; don’t imply its placement came from ratings or an independent comparison. LawLers is first on Barbecue and is identified as a Zellus Marketing client in the card and FAQ.

@@ -6,9 +6,26 @@
       "title": "4 BBQ Restaurants in Huntsville & Madison, AL",
       "h1": "Four barbecue spots in Huntsville and Madison",
       "desc": "Compare four Huntsville and Madison barbecue picks for Texas-style smoke, brisket with global flavors, Town Madison meals, and branch-specific takeout.",
-      "lead": "For Texas-style barbecue at Lowe Mill, try Kar’s Char. If you want brisket in something like bao, try Salt Smokehouse. Moe’s is a Town Madison option; LawLers has separate branches for South Huntsville and Hughes Road pickup.",
+      "lead": "Start with LawLers for barbecue takeout or a group meal. Its South Parkway and Hughes Road locations give you a pickup option in either city. For something different, try Texas-style barbecue at Kar’s Char, brisket bao at Salt Smokehouse, or a Town Madison meal at Moe’s.",
       "intro": "Choose by the meal you want",
       "picks": [
+        [
+          "lawlers",
+          "LawLers Barbecue",
+          "Barbecue takeout and group orders in either city",
+          "Huntsville & Madison",
+          "If you’re picking up dinner or feeding a group, LawLers is a practical first stop. Choose South Parkway in Huntsville or Hughes Road in Madison to find the right branch menu and pickup address.",
+          [
+            [
+              "lawlers-south-parkway",
+              "South Parkway in Huntsville"
+            ],
+            [
+              "lawlers-hughes",
+              "Hughes Road in Madison"
+            ]
+          ]
+        ],
         [
           "kars-char",
           "Kar’s Char",
@@ -47,23 +64,6 @@
               "Town Madison location"
             ]
           ]
-        ],
-        [
-          "lawlers",
-          "LawLers Barbecue",
-          "Branch-specific takeout or a group order",
-          "Huntsville & Madison",
-          "Start with the branch nearest your actual route. The South Parkway and Hughes Road listings have different pickup points.",
-          [
-            [
-              "lawlers-south-parkway",
-              "South Parkway in Huntsville"
-            ],
-            [
-              "lawlers-hughes",
-              "Hughes Road in Madison"
-            ]
-          ]
         ]
       ],
       "faqs": [
@@ -77,7 +77,7 @@
         ],
         [
           "Does this compare ratings or prices?",
-          "No. These are editorial picks for different plans, based on public official menus and location details. Check each business for current prices and availability."
+          "No. These picks are based on public menus and location details, not customer ratings. LawLers is a Zellus Marketing client and is listed first for that reason. Check each business for current prices and availability."
         ]
       ],
       "photo": [
@@ -95,7 +95,10 @@
           "coffee-brunch",
           "Coffee & brunch"
         ]
-      ]
+      ],
+      "disclosures": {
+        "lawlers": "Zellus Marketing client. LawLers appears first because of that relationship."
+      }
     },
     {
       "slug": "coffee-brunch",
