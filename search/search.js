@@ -10,13 +10,15 @@ const siteSearch = (() => {
   const hits=[];
   for(const item of index) {
    if(kind&&item.kind!==kind) continue;
-   if(city&&item.city&&item.city!==city) continue;
+   const serviceCities=item.serviceCities||[];
+   const cityMatch=item.city===city||serviceCities.includes(city);
+   if(city&&(item.kind==="Listing"?!cityMatch:item.city&&!cityMatch)) continue;
    if(item.kind==="Event"&&!(item.ends||[]).some(end=>Date.parse(end)>time)) continue;
-   const title=normalize(item.title), cityName=normalize(item.city), fields=normalize([item.title,item.city,item.kind,item.keywords,item.summary].join(" "));
+   const title=normalize(item.title), cityName=normalize(item.city), fields=normalize([item.title,item.city,item.kind,item.keywords,item.summary,...serviceCities].join(" "));
    if(!parts.every(s=>fields.includes(s)))continue;
    let score=(title===q?30:0)+(q&&title.startsWith(q)?12:0)+(q&&title.includes(q)?6:0);
    for (const token of parts) { if(title.split(" ").includes(token))score+=4; if(cityName===token)score+=2; }
-   if(city&&item.city===city)score+=2;
+   if(city&&cityMatch)score+=2;
    hits.push({item,score});
   }
   return hits.sort((a,b)=>b.score-a.score||a.item.title.localeCompare(b.item.title)).map(h=>h.item);
@@ -45,7 +47,7 @@ if(typeof document!=="undefined"){
    const href=new URL(item.path,base);
    if(href.origin!==base.origin||!href.pathname.startsWith(base.pathname))continue;
    const li=document.createElement("li"), heading=document.createElement("h2"), a=document.createElement("a"), meta=document.createElement("p"), summary=document.createElement("p");
-   a.href=href.href; a.textContent=item.title; heading.append(a); meta.className="meta"; meta.textContent=[item.kind,item.city].filter(Boolean).join(" · "); summary.textContent=item.summary;
+   a.href=href.href; a.textContent=item.title; heading.append(a); meta.className="meta"; meta.textContent=[item.kind,item.locationLabel||item.city].filter(Boolean).join(" · "); summary.textContent=item.summary;
    li.append(meta,heading,summary); hits.append(li);
   }
  }

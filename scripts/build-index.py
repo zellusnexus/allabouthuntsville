@@ -2,12 +2,11 @@
 """Generate the buildless search payload and sitemap, and check site links."""
 import argparse
 import json
-import re
-from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
 from xml.sax.saxutils import escape
+from directory_records import read_records, search_record
 
 ROOT = Path(__file__).resolve().parents[1]
 PREFIX = "/allabouthuntsville/"
@@ -35,9 +34,6 @@ class Page(HTMLParser):
     def handle_data(self, text):
         if self.in_title:
             self.title += text
-
-def clean(text):
-    return " ".join(unescape(re.sub("<[^>]+>", "", text)).split())
 
 def pages():
     out = {}
@@ -72,11 +68,7 @@ def check_links(all_pages):
             count += 1
     return count
 
-def build_index(all_pages, manifest=None):
-    raw = (ROOT / "directory/index.html").read_text(encoding="utf-8")
-    cards = re.findall(r'<li class="entry" id="([^"]+)" data-city="([^"]+)" data-category="([^"]+)">([\s\S]*?)</li>', raw)
-    if not cards:
-        raise ValueError("Directory index did not yield listing records")
+def build_index(all_pages, manifest=None, listings=None):
     docs = []
     seen = set()
     def add(x):
@@ -84,13 +76,11 @@ def build_index(all_pages, manifest=None):
             raise ValueError(f"Duplicate indexed URL: {x['path']}")
         seen.add(x["path"])
         docs.append(x)
-    for slug, city, category, card in cards:
-        heading = re.search(r"<h2>([\s\S]*?)</h2>", card)
-        desc = re.findall(r"<p(?:\s[^>]*)?>([\s\S]*?)</p>", card)
-        target = f"directory/{slug}/index.html"
-        add({"path": path_url(target) if target in all_pages else f"directory/#{slug}",
-             "title": clean(heading[1]), "summary": clean(desc[-1]),
-             "kind": "Listing", "city": city, "keywords": unescape(category)})
+    for row in read_records() if listings is None else listings:
+        target = f'directory/{row["slug"]}/index.html'
+        if target not in all_pages:
+            raise ValueError(f"Directory profile missing: {target}")
+        add(search_record(row))
     if manifest is None:
         manifest = json.loads((ROOT / "events/events.json").read_text(encoding="utf-8"))
     for event in manifest["events"]:

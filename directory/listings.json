@@ -1,0 +1,371 @@
+[
+  {
+    "slug": "access-garage-doors",
+    "name": "Access Garage Doors of Huntsville",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "Residential and commercial garage door service with a published high-lift conversion option.",
+    "source": "https://www.accessdoorcompany.com/huntsville-al/",
+    "source_label": "Visit Access Garage Doors of Huntsville"
+  },
+  {
+    "slug": "bicycle-cove-madison",
+    "name": "Bicycle Cove on Hughes Road",
+    "category": "Local shops",
+    "visit_city": "Madison",
+    "summary": "A Madison bike shop. Use the shop’s location page to check hours or call about service before bringing in a bike.",
+    "source": "https://www.bicycle-cove.com/contact-us",
+    "source_label": "Visit Bicycle Cove"
+  },
+  {
+    "slug": "blake-brothers",
+    "name": "Blake Brothers",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "Blake Brothers lists duct testing and sealing in both cities. Ask whether the visit includes a leakage check and how the findings will be explained.",
+    "source": "https://blakebrothers.com/duct-and-air/duct-sealing/",
+    "source_label": "Visit Blake Brothers"
+  },
+  {
+    "slug": "canadian-bakin",
+    "name": "Canadian Bakin",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "A Church Street bakery for bagels and breakfast sandwiches with your coffee.",
+    "source": "https://www.canadianbakinbread.com/",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "complete-dental-madison",
+    "name": "Complete Dental on Madison Boulevard",
+    "category": "Health & wellness",
+    "visit_city": "Madison",
+    "summary": "A dental office on Madison Boulevard. Check the branch’s site for appointment information and services.",
+    "source": "https://www.mycompletedental.com/madison/",
+    "source_label": "Visit Complete Dental"
+  },
+  {
+    "slug": "conditioned-air-solutions",
+    "name": "Conditioned Air Solutions",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "A Huntsville contractor offering heating, cooling, plumbing, and electrical service. Check its site for coverage and booking.",
+    "source": "https://www.conditionedairsolutions.com/",
+    "source_label": "Visit Conditioned Air Solutions"
+  },
+  {
+    "slug": "dublin-park",
+    "name": "Dublin Memorial Park",
+    "category": "Outdoors",
+    "visit_city": "Madison",
+    "summary": "A city park on Madison Pike. Use the city’s facility page to plan a visit.",
+    "source": "https://www.madisonal.gov/facilities/facility/details/Dublin-Memorial-Park-352",
+    "source_label": "Visit City of Madison"
+  },
+  {
+    "slug": "garrison-and-garrison",
+    "name": "Garrison & Garrison",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "The company lists both heat pump repair and replacement. Share the model and when the problem occurs so the team can discuss a service visit.",
+    "source": "https://garrisonandgarrison.com/heat-pump-repair/",
+    "source_label": "Visit Garrison & Garrison"
+  },
+  {
+    "slug": "glass-doctor-huntsville",
+    "name": "Glass Doctor of Huntsville",
+    "category": "Home services",
+    "visit_city": "Huntsville",
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "The Huntsville team lists residential window glass repair and replacement. Its Madison page describes replacing a failed insulated glass unit when the existing frame can take the new unit.",
+    "source": "https://glassdoctor.com/locations/alabama/madison/home-glass",
+    "source_label": "Visit Glass Doctor of Huntsville"
+  },
+  {
+    "slug": "good-company-south",
+    "name": "Good Company Cafe in South Huntsville",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "A South Huntsville cafe for brunch or coffee.",
+    "source": "https://goodcompany-cafe.com/",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "grounded-coffee",
+    "name": "Grounded Coffee",
+    "category": "Food & drink",
+    "visit_city": "Madison",
+    "summary": "A County Line Road coffee stop with brewed coffee and an espresso menu.",
+    "source": "https://grounded.coffee/menu",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "hogan-family-ymca",
+    "name": "Hogan Family YMCA",
+    "category": "Health & wellness",
+    "visit_city": "Madison",
+    "summary": "A Madison YMCA location with fitness and recreation programs.",
+    "source": "https://www.ymca.org/locations/craig-and-steven-hogan-family-ymca",
+    "source_label": "Visit official site"
+  },
+  {
+    "slug": "honest-downtown-huntsville",
+    "name": "Honest Coffee Roasters in Downtown Huntsville",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "A downtown coffee stop on Clinton Avenue.",
+    "source": "https://www.honesthsv.coffee/locations",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "honest-downtown-madison",
+    "name": "Honest Coffee Roasters in Downtown Madison",
+    "category": "Food & drink",
+    "visit_city": "Madison",
+    "summary": "A coffee shop on Shorter Street in downtown Madison.",
+    "source": "https://www.honesthsv.coffee/locations",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "hubs-coop",
+    "name": "HUBS Coop",
+    "category": "Local shops",
+    "visit_city": "Huntsville",
+    "summary": "A Huntsville nonprofit bike shop that refurbishes donated bicycles and sells some to support its work.",
+    "source": "https://www.huntsvilleurbanbikeshare.com/",
+    "source_label": "Visit HUBS Coop"
+  },
+  {
+    "slug": "huntsville-botanical-garden",
+    "name": "Huntsville Botanical Garden",
+    "category": "Outdoors",
+    "visit_city": "Huntsville",
+    "summary": "Explore the garden’s paths and outdoor exhibits. Check the visitor page for admission and seasonal hours.",
+    "source": "https://hsvbg.org/visit/plan-your-visit/",
+    "source_label": "Visit Huntsville Botanical Garden"
+  },
+  {
+    "slug": "huntsville-glass",
+    "name": "Huntsville Glass Company",
+    "category": "Home services",
+    "visit_city": "Huntsville",
+    "summary": "A local glass shop. Its in-store services page covers the kinds of glass work you can ask about.",
+    "source": "https://huntsvilleglass.com/in-store/",
+    "source_label": "Visit Huntsville Glass Company"
+  },
+  {
+    "slug": "kars-char",
+    "name": "Kar’s Char",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "A Texas-style barbecue stop at Lowe Mill. Use the business’s RR5 location details before heading over.",
+    "source": "https://www.karschar.com/location",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "lawlers-hughes",
+    "name": "LawLers Barbecue on Hughes Road",
+    "category": "Food & drink",
+    "visit_city": "Madison",
+    "summary": "A Madison barbecue location. Its branch page links to local ordering and restaurant information.",
+    "source": "https://www.lawlersbarbecue.com/hughes-rd-madison-al/",
+    "source_label": "Visit LawLers Barbecue"
+  },
+  {
+    "slug": "lawlers-south-parkway",
+    "name": "LawLers Barbecue on South Parkway",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "The South Parkway location for barbecue or pickup.",
+    "source": "https://www.lawlersbarbecue.com/south-parkway-hsv-al/",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "lowe-mill",
+    "name": "Lowe Mill ARTS & Entertainment",
+    "category": "Arts & learning",
+    "visit_city": "Huntsville",
+    "summary": "Visit working artists’ studios in a former textile mill. Check the visitor guide before planning around a particular studio or exhibit.",
+    "source": "https://lowemill.art/visit-lowe-mill-a-e/",
+    "source_label": "Visit Lowe Mill"
+  },
+  {
+    "slug": "madison-county-health-department",
+    "name": "Madison County Health Department",
+    "category": "Health & wellness",
+    "visit_city": "Huntsville",
+    "summary": "The county health department’s Huntsville office. Its contact page lists separate numbers for different programs.",
+    "source": "https://www.alabamapublichealth.gov/madison/contact.html",
+    "source_label": "Visit official site"
+  },
+  {
+    "slug": "madison-library",
+    "name": "Madison Public Library",
+    "category": "Arts & learning",
+    "visit_city": "Madison",
+    "summary": "A public library branch with services and programs for different ages. The branch page is the place to check what’s on.",
+    "source": "https://hmcpl.org/madison",
+    "source_label": "Visit Huntsville–Madison County Public Library"
+  },
+  {
+    "slug": "mcneese-glass",
+    "name": "McNeese Glass Co",
+    "category": "Home services",
+    "visit_city": "Huntsville",
+    "summary": "The custom glass service lists tabletops, shelves and cabinet-door inserts. Ask which measurements or templates the shop needs for your piece.",
+    "source": "https://www.mcneeseglass.com/custom-glass",
+    "source_label": "Visit McNeese Glass Co"
+  },
+  {
+    "slug": "moes-town-madison",
+    "name": "Moe’s Original BBQ in Town Madison",
+    "category": "Food & drink",
+    "visit_city": "Madison",
+    "summary": "A barbecue restaurant in Town Madison with its own menu and ordering page.",
+    "source": "https://www.moesoriginalbbq.com/madison",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "north-alabama-glass-madison",
+    "name": "North Alabama Glass in Madison",
+    "category": "Home services",
+    "visit_city": "Madison",
+    "summary": "Compare framed and frameless enclosures, sliding options and hardware finishes with North Alabama Glass. The Madison and Huntsville shops are two locations of the same company.",
+    "source": "https://northalabamaglass.com/showers-mirrors/",
+    "source_label": "Visit North Alabama Glass"
+  },
+  {
+    "slug": "old-black-bear",
+    "name": "Old Black Bear Brewing Company",
+    "category": "Food & drink",
+    "visit_city": "Madison",
+    "summary": "A brewery and restaurant in Madison. Check its Madison menu before visiting.",
+    "source": "https://oldblackbear.com/madison-food",
+    "source_label": "Visit Old Black Bear"
+  },
+  {
+    "slug": "precision-garage-door",
+    "name": "Precision Garage Door Service",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "Garage-door opener repair and replacement, including battery-backup options.",
+    "source": "https://precisiondoorhuntsville.com/garage-door-openers",
+    "source_label": "Visit Precision Garage Door Service"
+  },
+  {
+    "slug": "quality-glass",
+    "name": "Quality Glass Co",
+    "category": "Home services",
+    "visit_city": "Huntsville",
+    "summary": "Quality Glass lists commercial storefront and curtain-wall installation. Describe whether the work is a tenant build-out, new construction or an existing system that needs an assessment.",
+    "source": "https://www.qualityglassco.net/commercial-glass-contractor",
+    "source_label": "Visit Quality Glass Co"
+  },
+  {
+    "slug": "rainbow-mountain",
+    "name": "Rainbow Mountain Nature Preserve",
+    "category": "Outdoors",
+    "visit_city": "Madison",
+    "summary": "A place for a trail outing in Madison. Review the Land Trust’s map and choose a route that fits your group.",
+    "source": "https://landtrustnal.org/explore-our-lands/preserves-north-alabama/rainbow-mountain-preserve/",
+    "source_label": "Visit Land Trust of North Alabama"
+  },
+  {
+    "slug": "salt-smokehouse",
+    "name": "Salt Smokehouse",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "A Meridian Street smokehouse with brisket and dishes that borrow from other cuisines.",
+    "source": "https://saltssmokehouse.toast.site/contact-us",
+    "source_label": "Visit official website"
+  },
+  {
+    "slug": "snail-on-the-wall",
+    "name": "Snail on the Wall",
+    "category": "Local shops",
+    "visit_city": "Huntsville",
+    "summary": "An independent Huntsville bookstore on Wellman Avenue. Check its site for upcoming readings and book clubs.",
+    "source": "https://snailonthewall.com/",
+    "source_label": "Visit The Snail on the Wall"
+  },
+  {
+    "slug": "snappy-doors",
+    "name": "Snappy Doors",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "A garage-door company offering repair and installation in the Huntsville area. Confirm coverage and scheduling directly.",
+    "source": "https://snappydoors.com/",
+    "source_label": "Visit Snappy Doors"
+  },
+  {
+    "slug": "sunset-bicycles",
+    "name": "Sunset Bicycles",
+    "category": "Local shops",
+    "visit_city": "Huntsville",
+    "summary": "Professional bike fitting and cycling gear on Whitesburg Drive.",
+    "source": "https://www.sunsetbicycles.com/",
+    "source_label": "Visit Sunset Bicycles"
+  },
+  {
+    "slug": "thomas-service-company",
+    "name": "Thomas Service Company",
+    "category": "Home services",
+    "visit_city": null,
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "Thomas has a separate commercial HVAC service for repairs, replacement and maintenance. Ask about the equipment at your property and access requirements.",
+    "source": "https://wearethomas.com/hvac/commercial-hvac",
+    "source_label": "Visit Thomas Service Company"
+  },
+  {
+    "slug": "trailhead",
+    "name": "Trailhead",
+    "category": "Local shops",
+    "visit_city": "Huntsville",
+    "summary": "A Huntsville bicycle shop offering bike sales and service. Use the shop’s site to check workshop services and business hours.",
+    "source": "https://www.trailheadinc.net/",
+    "source_label": "Visit Trailhead"
+  },
+  {
+    "slug": "wilson-garage-door",
+    "name": "Wilson Garage Door",
+    "category": "Home services",
+    "visit_city": "Huntsville",
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "summary": "Commercial rolling garage doors and loading dock equipment from a Huntsville provider.",
+    "source": "https://www.wilsongaragedoor.com/",
+    "source_label": "Visit Wilson Garage Door"
+  }
+]

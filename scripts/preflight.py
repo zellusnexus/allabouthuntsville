@@ -8,8 +8,8 @@ ROOT=Path(__file__).resolve().parents[1]
 py=sys.executable
 for name,args in (
     ("site_navigation.py",["--check"]),("test-navigation.py",[]),
-    ("build-events.py",["--check"]),("build-resources.py",["--check"]),("build-category-picks.py",["--check"]),("build-index.py",["--check"]),
-    ("test-directory-guides.py",[]),("test-event-pipeline.py",[]),("test-editor-review.py",[])):
+    ("build-events.py",["--check"]),("build-resources.py",["--check"]),("build-category-picks.py",["--check"]),("build-directory.py",["--check"]),("build-index.py",["--check"]),
+    ("test-directory-guides.py",[]),("test-directory-pipeline.py",[]),("test-event-pipeline.py",[]),("test-editor-review.py",[])):
     subprocess.run([py,"-B","scripts/"+name,*args],cwd=ROOT,check=True)
 for name in ("search","draft","home","calendar","event-picks"):
     subprocess.run(["node",f"scripts/test-{name}.cjs"],cwd=ROOT,check=True)

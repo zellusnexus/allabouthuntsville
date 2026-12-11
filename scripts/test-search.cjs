@@ -13,4 +13,11 @@ assert.ok(result("park","Listing","Madison").some(x=>x.path==="directory/dublin-
 assert.ok(result("market","Event","Huntsville").some(x=>x.path==="events/winter-solstice-market/"));
 assert.equal(result("").length,0);
 assert.ok(!result("snail","Listing","Madison").length);
-console.log("9 site-search assertions passed");
+for (const city of ["Madison","Huntsville"]) {
+  const hit=result("garrison","Listing",city);
+  assert.deepEqual(hit.map(x=>x.path),["directory/garrison-and-garrison/"]);
+  assert.equal(hit[0].city,"");
+  assert.deepEqual(hit[0].serviceCities,["Huntsville","Madison"]);
+}
+assert.ok(!result("north alabama glass in madison","Listing","Huntsville").some(x=>x.path==="directory/north-alabama-glass-madison/"));
+console.log("16 site-search assertions passed");
