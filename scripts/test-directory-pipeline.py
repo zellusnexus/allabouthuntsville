@@ -2,9 +2,10 @@
 """Exercise changed coverage, presentation, counts and search without publishing."""
 from pathlib import Path
 import copy
+import json
 import re
 import runpy
-from directory_records import read_records, render_city, render_main, validate
+from directory_records import read_records, render_city, render_comparisons, render_main, validate
 
 ROOT = Path(__file__).resolve().parents[1]
 directory = ROOT / "directory"
@@ -46,3 +47,25 @@ for bad_rows in (candidate + [edit], [dict(edit, source="http://example.com")], 
     else:
         raise AssertionError(f"Invalid listing accepted: {bad_rows[-1]}")
 print("Synthetic service-area change propagated through cards, both city hubs, counts and search; fixture not published")
+
+guides = json.loads((directory / "editor-picks.json").read_text(encoding="utf-8"))["guides"]
+main_template = html("index.html")
+pattern = r'<section class="comparison-section"[\s\S]*?</section>'
+section = re.search(pattern, render_comparisons(main_template, guides))[0]
+assert len(re.findall(r'<li><a href="./', section)) == len(guides)
+assert section.index("Eat &amp; drink") < section.index("Go out") < section.index("Find local help")
+assert section.index("Barbecue") < section.index("Coffee &amp; brunch")
+assert section.index("Bike shops") < section.index("Indoor family outings") < section.index("Parks, walks")
+assert render_comparisons(main_template, list(reversed(guides))) == render_comparisons(main_template, guides)
+empty = render_comparisons(main_template, [])
+assert 'id="comparison-guides"' not in empty and 'href="#comparison-guides"' not in empty
+sample = {"slug":"synthetic-only","h1":"X < Y","desc":"A & B","parent":["unassigned"]}
+rendered = render_comparisons(main_template, [sample])
+assert 'More local guides' in rendered and 'X &lt; Y' in rendered and 'A &amp; B' in rendered
+try:
+    render_comparisons(main_template, [sample, sample])
+except ValueError:
+    pass
+else:
+    raise AssertionError("Duplicate browse guide was accepted")
+print("Directory comparison index checks passed: coverage, order, escaping, fallback and empty state")

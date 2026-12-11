@@ -96,7 +96,9 @@
           "Coffee & brunch"
         ]
       ],
-      "comparison_only": true
+      "comparison_only": true,
+      "browse_label": "Barbecue",
+      "browse_note": "Takeout, group meals and different styles of barbecue."
     },
     {
       "slug": "coffee-brunch",
@@ -192,7 +194,9 @@
           "barbecue",
           "Barbecue"
         ]
-      ]
+      ],
+      "browse_label": "Coffee & brunch",
+      "browse_note": "Espresso, bagels and places for a sit-down brunch."
     },
     {
       "slug": "bike-shops",
@@ -283,7 +287,9 @@
           "outdoors",
           "Outdoor places and trails"
         ]
-      ]
+      ],
+      "browse_label": "Bike shops",
+      "browse_note": "Tune-ups, professional fitting and refurbished bikes."
     },
     {
       "slug": "garage-doors",
@@ -369,7 +375,9 @@
       "illustration": [
         "../../assets/garage-door-services.svg",
         "Original home-services illustration, not a company photo."
-      ]
+      ],
+      "browse_label": "Garage doors",
+      "browse_note": "Panel repair, opener upgrades and commercial doors."
     },
     {
       "slug": "hvac",
@@ -465,7 +473,9 @@
           "garage-doors",
           "Garage door repair and installation"
         ]
-      ]
+      ],
+      "browse_label": "Heating & cooling",
+      "browse_note": "Heat pumps, mini-splits, ductwork and commercial HVAC."
     },
     {
       "slug": "glass-shower-doors",
@@ -569,7 +579,9 @@
           "garage-doors",
           "Garage door repair and installation"
         ]
-      ]
+      ],
+      "browse_label": "Glass & shower doors",
+      "browse_note": "Shower enclosures, window panes, custom glass and storefronts."
     },
     {
       "slug": "indoor-family",
@@ -665,7 +677,9 @@
           "outdoors",
           "Outdoor places for clear weather"
         ]
-      ]
+      ],
+      "browse_label": "Indoor family outings",
+      "browse_note": "Museums, library storytimes and a reserved team puzzle."
     },
     {
       "slug": "parks-and-walks",
@@ -772,7 +786,9 @@
           "bike-shops",
           "Local bike shops"
         ]
-      ]
+      ],
+      "browse_label": "Parks, walks & hikes",
+      "browse_note": "Short paths, longer greenways and rocky trails."
     }
   ]
 }

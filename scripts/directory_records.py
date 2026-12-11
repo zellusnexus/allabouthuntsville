@@ -112,3 +112,45 @@ def render_city(page, city, rows):
         fragment = "<ul>" + "".join(items) + "</ul>" if items else "<p>No listings in this category yet.</p>"
         page = fill(page, key, fragment)
     return page
+
+
+BROWSE_GROUPS = {
+    "Eat & drink": {"food-drink"},
+    "Go out": {"outdoors", "arts-learning", "local-shops"},
+    "Find local help": {"home-services", "health-wellness"},
+}
+
+
+def render_comparisons(page, guides):
+    grouped = {group: [] for group in BROWSE_GROUPS}
+    fallback = []
+    seen = set()
+    for g in guides:
+        slug = g["slug"]
+        if not SLUG.fullmatch(slug) or slug in seen:
+            raise ValueError(f"Invalid or duplicate comparison link: {slug}")
+        seen.add(slug)
+        parent = g.get("parent", ["food-drink"])[0]
+        group = next((title for title, parents in BROWSE_GROUPS.items() if parent in parents), None)
+        target = grouped[group] if group else fallback
+        target.append((g.get("browse_label", g["h1"]), slug, g.get("browse_note", g["desc"])))
+    if fallback:
+        grouped["More local guides"] = fallback
+    if not seen:
+        return fill(fill(page, "comparison-guides", ""), "comparison-jump", "")
+
+    blocks = []
+    for title, items in grouped.items():
+        if not items:
+            continue
+        lines = "".join(
+            f'<li><a href="./{e(slug)}/">{e(label)}</a><p>{e(note)}</p></li>'
+            for label, slug, note in sorted(items, key=lambda r: (r[0].casefold(), r[1]))
+        )
+        blocks.append(f'<div class="comparison-group"><h3>{e(title)}</h3><ul>{lines}</ul></div>')
+    section = ('<section class="comparison-section" id="comparison-guides" aria-labelledby="comparison-heading">'
+               '<h2 id="comparison-heading">Compare local picks</h2>'
+               '<p>Start with what you want to do. Each guide compares four places or providers.</p>'
+               f'<div class="comparison-grid">{"".join(blocks)}</div></section>')
+    return fill(fill(page, "comparison-guides", section), "comparison-jump",
+                '<li><a href="#comparison-guides">Compare local picks</a></li>')
