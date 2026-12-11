@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse local businesses and places in Huntsville and Madison, Alabama, with links to official sources.">
+<title>Local Directory | All About Huntsville &amp; Madison County</title>
+<style>
+:root{--navy:#0f2f4b;--cream:#f2ecd1;--gold:#c49a6c;--muted:#425466;--border:#d1b798}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:#fffdf6;color:var(--navy);font:1rem/1.55 system-ui,sans-serif}.wrap{width:min(66rem,calc(100% - 2rem));margin:auto}a{color:inherit;text-underline-offset:.22em}:focus-visible{outline:3px solid #874811;outline-offset:4px}.skip{position:absolute;left:1rem;top:1rem;transform:translateY(-200%);background:white;padding:.6rem}.skip:focus{transform:none}.mast{background:#fff}.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.65rem 1.5rem;padding:.65rem 0}.bar img{display:block;width:min(20rem,100%);height:auto}.bar a{font-weight:700}.intro{background:var(--cream);border-block:1px solid var(--border);padding:clamp(1.8rem,6vw,4rem) 0}.eyebrow,.meta{font-size:.9rem;font-weight:740;color:var(--muted);margin:0}.eyebrow{letter-spacing:.08em;text-transform:uppercase}h1{font:700 clamp(2.5rem,7vw,4.6rem)/1.05 Georgia,serif;margin:.3rem 0}.intro p:last-child{margin:.7rem 0 0;max-width:55ch}.content{padding:1.4rem 0 3rem}form{display:grid;grid-template-columns:2fr 1fr 1.3fr;gap:.7rem 1rem;align-items:end;padding:1rem;background:white;border:1px solid var(--border);border-radius:.5rem}label{display:grid;min-width:0;gap:.25rem;font-weight:700}input,select,button{font:inherit;color:inherit;padding:.55rem;border:1px solid #687b8a;border-radius:.25rem;background:#fff;min-width:0}button{font-weight:750;cursor:pointer}.actions{grid-column:1/-1;display:flex;gap:.65rem;flex-wrap:wrap}.actions button:first-child{background:var(--gold);border-color:var(--gold)}#filter-status{color:var(--muted);margin-top:1.3rem}ul{padding:0;margin:0;list-style:none;border-top:1px solid var(--border)}.entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(8rem,15rem);align-items:center;gap:.6rem 2rem;border-bottom:1px solid var(--border);padding:1.15rem .25rem}.entry h2{font:700 1.55rem/1.15 Georgia,serif;margin:.25rem 0}.entry p:last-child{margin:.35rem 0 0}.entry>a{justify-self:start;font-weight:650}.entry:target{background:var(--cream)}footer{padding:1rem 0;color:var(--muted);border-top:1px solid var(--border)}@media(max-width:42rem){form,.entry{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap bar"><a href="../"><img src="../assets/logo.png" width="1780" height="679" alt="All About Huntsville &amp; Madison County home"></a><nav aria-label="Site navigation"><a href="../">Back to home</a></nav></div></header>
+<main id="main">
+<div class="intro"><div class="wrap"><p class="eyebrow">The local directory</p><h1>Find a place or a pro.</h1><p>Start with a neighborhood outing, a bite to eat, or help around the house. Each listing goes to the business or organization directly. Listings are alphabetical, not ranked.</p></div></div>
+<div class="content wrap">
+<form id="filters" aria-label="Filter directory" hidden>
+<label>Find by name or keyword <input name="q" type="search" maxlength="120" placeholder="Try library or barbecue"></label>
+<label>City <select name="city"><option value="">All cities</option><option>Huntsville</option><option>Madison</option></select></label>
+<label>Category <select name="category"><option value="">All categories</option><option>Food &amp; drink</option><option>Home services</option><option>Arts &amp; learning</option><option>Outdoors</option></select></label>
+<div class="actions"><button type="submit">Find listings</button><button type="reset">Reset filters</button></div>
+</form>
+<p id="filter-status" role="status">8 listings</p>
+<ul aria-label="Directory listings">
+<li class="entry" id="dublin-park" data-city="Madison" data-category="Outdoors"><div><p class="meta">Madison · Outdoors</p><h2>Dublin Memorial Park</h2><p>A city park on Madison Pike. Use the city’s facility page to plan a visit.</p></div><a href="https://www.madisonal.gov/facilities/facility/details/Dublin-Memorial-Park-352">Visit City of Madison</a></li>
+<li class="entry" id="huntsville-botanical-garden" data-city="Huntsville" data-category="Outdoors"><div><p class="meta">Huntsville · Outdoors</p><h2>Huntsville Botanical Garden</h2><p>Explore the garden’s paths and outdoor exhibits. Check the visitor page for admission and seasonal hours.</p></div><a href="https://hsvbg.org/visit/plan-your-visit/">Visit Huntsville Botanical Garden</a></li>
+<li class="entry" id="huntsville-glass" data-city="Huntsville" data-category="Home services"><div><p class="meta">Huntsville · Home services</p><h2>Huntsville Glass Company</h2><p>A local glass shop. Its in-store services page covers the kinds of glass work you can ask about.</p></div><a href="https://huntsvilleglass.com/in-store/">Visit Huntsville Glass Company</a></li>
+<li class="entry" id="lawlers-hughes" data-city="Madison" data-category="Food &amp; drink"><div><p class="meta">Madison · Food &amp; drink</p><h2>LawLers Barbecue on Hughes Road</h2><p>A Madison barbecue location. Its branch page links to local ordering and restaurant information.</p></div><a href="https://www.lawlersbarbecue.com/hughes-rd-madison-al/">Visit LawLers Barbecue</a></li>
+<li class="entry" id="lowe-mill" data-city="Huntsville" data-category="Arts &amp; learning"><div><p class="meta">Huntsville · Arts &amp; learning</p><h2>Lowe Mill ARTS &amp; Entertainment</h2><p>Visit working artists’ studios in a former textile mill. Check the visitor guide before planning around a particular studio or exhibit.</p></div><a href="https://lowemill.art/visit-lowe-mill-a-e/">Visit Lowe Mill</a></li>
+<li class="entry" id="madison-library" data-city="Madison" data-category="Arts &amp; learning"><div><p class="meta">Madison · Arts &amp; learning</p><h2>Madison Public Library</h2><p>A public library branch with services and programs for different ages. The branch page is the place to check what’s on.</p></div><a href="https://hmcpl.org/madison">Visit Huntsville–Madison County Public Library</a></li>
+<li class="entry" id="rainbow-mountain" data-city="Madison" data-category="Outdoors"><div><p class="meta">Madison · Outdoors</p><h2>Rainbow Mountain Nature Preserve</h2><p>A place for a trail outing in Madison. Review the Land Trust’s map and choose a route that fits your group.</p></div><a href="https://landtrustnal.org/explore-our-lands/preserves-north-alabama/rainbow-mountain-preserve/">Visit Land Trust of North Alabama</a></li>
+<li class="entry" id="snappy-doors" data-city="Huntsville" data-category="Home services"><div><p class="meta">Huntsville · Home services</p><h2>Snappy Doors</h2><p>A garage-door company offering repair and installation in the Huntsville area. Confirm coverage and scheduling directly.</p></div><a href="https://snappydoors.com/">Visit Snappy Doors</a></li>
+</ul>
+</div>
+</main>
+<footer><div class="wrap">All About Huntsville &amp; Madison County · Independent local guide</div></footer>
+<script>(() => {
+const form = document.querySelector("#filters");
+const status = document.querySelector("#filter-status");
+const entries = Array.from(document.querySelectorAll(".entry"));
+const controls = [form.elements.q, form.elements.city, form.elements.category];
+const names = ["q", "city", "category"];
+const normalize = value => value.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+function syncFromUrl() {
+  const params = new URLSearchParams(location.search);
+  controls.forEach((el, i) => { const v = params.get(names[i]) || ""; el.value = !el.options || Array.from(el.options).some(o => o.value === v) ? v : ""; });
+}
+function apply(write) {
+  const [query, city, category] = controls.map(el => el.value.trim());
+  const terms = normalize(query).split(" ").filter(Boolean);
+  let count = 0;
+  for (const entry of entries) {
+    const haystack = normalize(entry.textContent);
+    entry.hidden = Boolean((city && entry.dataset.city !== city) || (category && entry.dataset.category !== category) || !terms.every(t => haystack.includes(t)));
+    if (!entry.hidden) count++;
+  }
+  status.textContent = count === 0 ? "No matches. Try a different search or reset the filters." : count + (count === 1 ? " listing" : " listings");
+  if (write) {
+    const url = new URL(location.href);
+    [query, city, category].forEach((v, i) => v ? url.searchParams.set(names[i], v) : url.searchParams.delete(names[i]));
+    history.replaceState(null, "", url);
+  }
+}
+form.addEventListener("submit", event => { event.preventDefault(); apply(true); });
+form.addEventListener("change", event => { if (event.target.tagName === "SELECT") apply(true); });
+form.addEventListener("reset", event => { event.preventDefault(); controls.forEach(el => { el.value = ""; }); apply(true); });
+window.addEventListener("popstate", () => { syncFromUrl(); apply(false); });
+syncFromUrl(); apply(false); form.hidden = false;
+})();</script>
+</body>
+</html>
