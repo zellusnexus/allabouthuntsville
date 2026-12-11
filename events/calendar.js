@@ -4,7 +4,7 @@ const eventCalendar = (() => {
  function localDay(date){const o=Object.fromEntries(zone.formatToParts(date).map(p=>[p.type,p.value]));return o.year+"-"+o.month+"-"+o.day;}
  function shift(ymd,days){const d=new Date(ymd+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+days);return d.toISOString().slice(0,10);}
  function match(e,f,now){
-  const expired=Date.parse(e.end)<=now.getTime();
+  const expired=e.status==="cancelled"||Date.parse(e.end)<=now.getTime();
   if(f.date==="past"?!expired:expired)return false;
   if((f.city&&e.city!==f.city)||(f.kind&&e.kind!==f.kind)||(f.admission&&e.admission!==f.admission))return false;
   const today=localDay(now);

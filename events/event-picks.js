@@ -3,7 +3,7 @@ const pickEngine=typeof module!=="undefined"?require("./calendar.js"):eventCalen
 function pickSessions(events, settings, now=new Date()){
  return events.flatMap(e=>{
   if(settings.venue&&e.venue[0]!==settings.venue)return [];
-  return e.times.filter(s=>pickEngine.match({city:e.city,kind:e.kind,admission:e.admission,day:s.localDate,end:s.end},settings,now)).map(s=>({event:e,...s}));
+  return e.times.filter(s=>pickEngine.match({city:e.city,kind:e.kind,admission:e.admission,day:s.localDate,end:s.end,status:e.status==="cancelled"?"cancelled":s.status},settings,now)).map(s=>({event:e,...s}));
  }).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
 }
 if(typeof module!=="undefined")module.exports={pickSessions};

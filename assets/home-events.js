@@ -1,7 +1,7 @@
 "use strict";
 function nextDates(events, now = new Date(), max = 3) {
  return events.map(event=>{
-  const next=event.times.filter(s=>Date.parse(s.end)>now.getTime()).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start))[0];
+  const next=event.times.filter(s=>event.status!=="cancelled"&&s.status!=="cancelled"&&Date.parse(s.end)>now.getTime()).sort((a,b)=>Date.parse(a.start)-Date.parse(b.start))[0];
   return next?{...event,next}:null;
  }).filter(Boolean).sort((a,b)=>Date.parse(a.next.start)-Date.parse(b.next.start)).slice(0,max);
 }

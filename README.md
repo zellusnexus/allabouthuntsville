@@ -8,3 +8,7 @@ The [editorial workflow](EDITORIAL.md) covers publication checks and the setup r
 GitHub Pages still serves the checked-in HTML directly. After changing listings, guides, or events, run `python3 scripts/build-index.py` to regenerate the search index and sitemap. Run `python3 scripts/build-index.py --check` and `node scripts/test-search.cjs` to validate. No packages or build step are required on the host. The sitemap uses the verified GitHub Pages preview base; after the custom domain is live, regenerate with `--base` using that exact URL. Individual event details remain reachable through the calendar but are omitted from the evergreen sitemap.
 
 See the [launch checklist](LAUNCH.md) for what is live versus still planned.
+
+## Updating event dates
+
+Edit the approved events in `events/events.json`. Keep each session ID and calendar UID stable when moving its time; increment its sequence. Mark confirmed cancellations instead of silently deleting the session and keep the official source. Use the time-zone offset that applies on the actual date. Then run `python3 scripts/build-events.py` followed by `python3 scripts/build-index.py`; both support `--check`. Run `python3 scripts/test-event-pipeline.py` to verify a synthetic schedule change and cancellation without publishing either. The checked-in pages still work without a server or hosted build step.

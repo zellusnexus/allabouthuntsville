@@ -8,7 +8,7 @@
 2. Verify the exact branch, address, city, category and public contact independently. For a correction, compare the current site and the primary source before changing the page. Use your own wording. Check for an existing listing before adding another.
 3. For events, verify the organizer, status, location and individual session dates. Store each start and end with the right time-zone offset. Check admission, parking and registration separately. A free-admission event can still charge for parking.
 4. Record photo provenance individually: title or subject, creator, source URL, license or permission, changes made, credit and alt text. Do not copy a competitor’s photos, assume a business website licenses its assets, or present an illustration as a real storefront.
-5. Publish only the approved public copy. For a new event, keep the calendar, session downloads and event manifest in sync. Regenerate search and sitemap, run the checks below, then verify GitHub Pages separately. A merge is not proof that the public site updated.
+5. Publish only the approved public copy. For a new event, edit the canonical manifest, and regenerate the calendar, details, and session downloads. Regenerate search and sitemap, run the checks below, then verify GitHub Pages separately. A merge is not proof that the public site updated.
 
 ## Before opening online intake
 
@@ -21,6 +21,9 @@
 ## Release checks
 
 ```sh
+python3 scripts/build-events.py
+python3 scripts/build-events.py --check
+python3 scripts/test-event-pipeline.py
 python3 scripts/build-index.py
 python3 scripts/build-index.py --check
 node scripts/test-search.cjs

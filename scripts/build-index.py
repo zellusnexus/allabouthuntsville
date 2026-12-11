@@ -72,7 +72,7 @@ def check_links(all_pages):
             count += 1
     return count
 
-def build_index(all_pages):
+def build_index(all_pages, manifest=None):
     raw = (ROOT / "directory/index.html").read_text(encoding="utf-8")
     cards = re.findall(r'<li class="entry" id="([^"]+)" data-city="([^"]+)" data-category="([^"]+)">([\s\S]*?)</li>', raw)
     if not cards:
@@ -91,14 +91,15 @@ def build_index(all_pages):
         add({"path": path_url(target) if target in all_pages else f"directory/#{slug}",
              "title": clean(heading[1]), "summary": clean(desc[-1]),
              "kind": "Listing", "city": city, "keywords": unescape(category)})
-    manifest = json.loads((ROOT / "events/events.json").read_text(encoding="utf-8"))
+    if manifest is None:
+        manifest = json.loads((ROOT / "events/events.json").read_text(encoding="utf-8"))
     for event in manifest["events"]:
         target = f"events/{event['id']}/index.html"
         if target not in all_pages:
             raise ValueError(f"Event detail page missing: {target}")
         add({"path": path_url(target), "title": event["name"], "summary": event["summary"],
              "kind": "Event", "city": event["city"], "keywords": event["kind"]+" "+event["venue"][0],
-             "ends": [s["end"] for s in event["times"]]})
+             "ends": [s["end"] for s in event["times"] if event.get("status")!="cancelled" and s.get("status")!="cancelled"]})
     for name,page in all_pages.items():
         if name in ("index.html","search/index.html","404.html") or path_url(name) in seen:
             continue
