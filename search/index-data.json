@@ -161,8 +161,8 @@
   },
   {
     "path": "directory/bike-shops/",
-    "title": "Bike Shops in Huntsville and Madison",
-    "summary": "Compare local bike shops by city and find directions and official service information.",
+    "title": "Bike Shops in Huntsville and Madison, AL: Repairs, Fitting & Used Bikes",
+    "summary": "Compare four Huntsville and Madison bike shops for fitting, tune-ups, wheel and suspension work, and refurbished bicycles.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -211,6 +211,14 @@
     "path": "events/free/",
     "title": "Free-Admission Events in Huntsville and Madison",
     "summary": "Only events whose organizers list free admission appear here. Parking, optional purchases, or registration may still apply.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/garage-doors/",
+    "title": "Garage Door Repair & Installation in Huntsville and Madison, AL",
+    "summary": "Compare four Huntsville and Madison garage-door companies for damaged panels, opener options, high-lift conversions and commercial doors.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -352,6 +360,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/access-garage-doors/",
+    "title": "Access Garage Doors of Huntsville",
+    "summary": "Residential and commercial garage door service with a published high-lift conversion option.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
     "path": "directory/bicycle-cove-madison/",
     "title": "Bicycle Cove on Hughes Road",
     "summary": "A Madison bike shop. Use the shop’s location page to check hours or call about service before bringing in a bike.",
@@ -430,6 +446,14 @@
     "kind": "Listing",
     "city": "Madison",
     "keywords": "Food & drink"
+  },
+  {
+    "path": "directory/hubs-coop/",
+    "title": "HUBS Coop",
+    "summary": "A Huntsville nonprofit bike shop that refurbishes donated bicycles and sells some to support its work.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Local shops"
   },
   {
     "path": "directory/huntsville-botanical-garden/",
@@ -512,6 +536,14 @@
     "keywords": "Food & drink"
   },
   {
+    "path": "directory/precision-garage-door/",
+    "title": "Precision Garage Door Service",
+    "summary": "Garage-door opener repair and replacement, including battery-backup options.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
     "path": "directory/rainbow-mountain/",
     "title": "Rainbow Mountain Nature Preserve",
     "summary": "A place for a trail outing in Madison. Review the Land Trust’s map and choose a route that fits your group.",
@@ -544,11 +576,27 @@
     "keywords": "Home services"
   },
   {
+    "path": "directory/sunset-bicycles/",
+    "title": "Sunset Bicycles",
+    "summary": "Professional bike fitting and cycling gear on Whitesburg Drive.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Local shops"
+  },
+  {
     "path": "directory/trailhead/",
     "title": "Trailhead",
     "summary": "A Huntsville bicycle shop offering bike sales and service. Use the shop’s site to check workshop services and business hours.",
     "kind": "Listing",
     "city": "Huntsville",
     "keywords": "Local shops"
+  },
+  {
+    "path": "directory/wilson-garage-door/",
+    "title": "Wilson Garage Door",
+    "summary": "Commercial rolling garage doors and loading dock equipment from a Huntsville provider.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
   }
 ]

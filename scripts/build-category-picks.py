@@ -46,6 +46,12 @@ def generate(data):
             src,w,h,alt,caption,creator,file,version=g["photo"]
             image=(f'<figure class="photo" style="margin:1.4rem 0;max-width:42rem"><img src="{e(src)}" width="{int(w)}" height="{int(h)}" loading="lazy" alt="{e(alt)}">'
                    f'<figcaption><a href="{e(file)}">{e(caption)}</a> by {e(creator)}, <a href="https://creativecommons.org/licenses/by-sa/{e(version)}/">CC BY-SA {e(version)}</a>. Resized; a local scene, not a restaurant photo.</figcaption></figure>')
+        if g.get("illustration"):
+            src, caption=g["illustration"]
+            image=(f'<figure class="photo" style="margin:1.4rem 0;max-width:42rem"><img src="{e(src)}" width="480" height="235" loading="lazy" alt="">'
+                   f'<figcaption>{e(caption)}</figcaption></figure>')
+        kicker=g.get("kicker","Restaurant directory")
+        parent,parent_label=g.get("parent",["food-drink","All food and drink"])
         dest=Path("directory")/slug/"index.html"
         if ROOT/dest in result:raise ValueError(f"Repeated category path {slug}")
         comparison_only=g.get("comparison_only",False)
@@ -58,11 +64,11 @@ def generate(data):
             f'<meta name="description" content="{e(g["desc"])}"><title>{e(g["title"])} | All About Huntsville &amp; Madison County</title>'
             '<link rel="stylesheet" href="../../assets/editorial.css"><style>.pick-links{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:1rem 0}.pick-links a{font-weight:700}.pick-faq{display:grid;gap:.55rem}.pick-faq summary{cursor:pointer;font-weight:740}.client-pick{border:2px solid #c49a6c}.pick-disclosure{border-bottom:1px solid #d4c1a8;padding-bottom:.55rem;font-weight:750}.directory-pick ul{padding-left:1.2rem}.directory-pick li+li{margin-top:.4rem}</style></head>'
             '<body><a class="skip" href="#main">Skip to content</a><header>Local guide</header><main id="main">'
-            f'<section class="section band"><div class="wrap"><p class="kicker">Restaurant directory · Huntsville &amp; Madison, Alabama</p><h1>{e(g["h1"])}</h1><p>{e(g["lead"])}</p><a class="cta" href="#four-picks">{e(cta)}</a></div></section>'
+            f'<section class="section band"><div class="wrap"><p class="kicker">{e(kicker)} · Huntsville &amp; Madison, Alabama</p><h1>{e(g["h1"])}</h1><p>{e(g["lead"])}</p><a class="cta" href="#four-picks">{e(cta)}</a></div></section>'
             f'<section class="section wrap" id="four-picks"><h2>{e(g["intro"])}</h2><div class="grid two">{"".join(cards)}</div>{image}'
             f'<p class="note">{e(methodology)}</p>'
             f'<h2>Common questions</h2><div class="pick-faq">{faqs}</div>'
-            '<nav class="pick-links" aria-label="Related directory guides"><a href="../food-drink/">All food and drink</a>'
+            f'<nav class="pick-links" aria-label="Related directory guides"><a href="../{e(parent)}/">{e(parent_label)}</a>'
             f'{related}'
             '<a href="../huntsville/">Huntsville directory</a><a href="../madison/">Madison directory</a></nav>'
             f'</section></main><footer class="wrap foot">All About Huntsville &amp; Madison County · {e(footer)}</footer></body></html>\n'

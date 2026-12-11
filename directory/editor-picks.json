@@ -193,6 +193,183 @@
           "Barbecue"
         ]
       ]
+    },
+    {
+      "slug": "bike-shops",
+      "title": "Bike Shops in Huntsville and Madison, AL: Repairs, Fitting & Used Bikes",
+      "h1": "Bike shops in Huntsville and Madison",
+      "desc": "Compare four Huntsville and Madison bike shops for fitting, tune-ups, wheel and suspension work, and refurbished bicycles.",
+      "lead": "Need a tune-up, a better fit, or a refurbished bike? Compare a Madison tune-up counter, a Lowe Mill repair shop, a South Huntsville fitting shop, and a nonprofit that puts donated bicycles back into use.",
+      "intro": "Where to go for the ride you have in mind",
+      "kicker": "Cycling directory",
+      "parent": [
+        "local-shops",
+        "All local shops"
+      ],
+      "picks": [
+        [
+          "trailhead",
+          "Trailhead",
+          "Suspension work and custom wheels",
+          "Huntsville",
+          "Trailhead lists fork and shock service and custom wheel builds. Its shop is in Studio 1000, in the separate west-side building at Lowe Mill.",
+          [
+            [
+              "trailhead",
+              "Visit Trailhead profile"
+            ]
+          ]
+        ],
+        [
+          "sunset-bicycles",
+          "Sunset Bicycles",
+          "Bike fitting in South Huntsville",
+          "Huntsville",
+          "The Whitesburg Drive shop offers professional fitting and lists several bicycle brands. Ask what a fitting appointment includes and what to bring.",
+          [
+            [
+              "sunset-bicycles",
+              "Visit Sunset Bicycles profile"
+            ]
+          ]
+        ],
+        [
+          "bicycle-cove-madison",
+          "Bicycle Cove",
+          "A Madison tune-up or a specific repair",
+          "Madison",
+          "The Hughes Road location is in Suite 16. Bicycle Cove publishes several tune-up levels and individual services; contact Madison to confirm turnaround.",
+          [
+            [
+              "bicycle-cove-madison",
+              "Visit Bicycle Cove profile"
+            ]
+          ]
+        ],
+        [
+          "hubs-coop",
+          "HUBS Coop",
+          "Refurbished bicycles and donations",
+          "Huntsville",
+          "The nonprofit refurbishes donated bicycles and sells some to support its work. Check its open shop hours and ask what’s available before visiting.",
+          [
+            [
+              "hubs-coop",
+              "Visit HUBS Coop profile"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Where can I get a bike tune-up in Madison?",
+          "Bicycle Cove lists a repair department and a Madison shop at 181 Hughes Road, Suite 16. Contact that location about the service you need."
+        ],
+        [
+          "Where can I look for a refurbished bike or donate one?",
+          "HUBS Coop sells refurbished bikes to help fund its work and accepts bike donations during open shop hours. Check its site before visiting."
+        ],
+        [
+          "What should I tell a shop about my e-bike?",
+          "Share the brand, model and the problem. Before bringing it in, ask whether the shop can work on that motor or battery system."
+        ]
+      ],
+      "illustration": [
+        "../../assets/local-cycling.svg",
+        "Original cycling illustration, not a shop photo."
+      ],
+      "related": [
+        [
+          "outdoors",
+          "Outdoor places and trails"
+        ]
+      ]
+    },
+    {
+      "slug": "garage-doors",
+      "title": "Garage Door Repair & Installation in Huntsville and Madison, AL",
+      "h1": "Garage door repair and installation in Huntsville and Madison",
+      "desc": "Compare four Huntsville and Madison garage-door companies for damaged panels, opener options, high-lift conversions and commercial doors.",
+      "lead": "A damaged panel, a failing opener, and a commercial rolling door are different jobs. Compare four companies by the work they publish, then confirm service at your address before booking.",
+      "intro": "Compare providers by the work you need",
+      "kicker": "Home services directory",
+      "parent": [
+        "home-services",
+        "All home services"
+      ],
+      "comparison_only": true,
+      "picks": [
+        [
+          "snappy-doors",
+          "Snappy Doors",
+          "Damaged panel or section",
+          "Huntsville & Madison service area",
+          "Snappy has a dedicated panel replacement service and accepts photos by text. Ask whether a matching section is available and whether damage extends beyond the panel.",
+          [
+            [
+              "snappy-doors",
+              "Visit Snappy Doors profile"
+            ]
+          ]
+        ],
+        [
+          "precision-garage-door",
+          "Precision Garage Door Service",
+          "An opener with battery backup",
+          "Huntsville & Madison service area",
+          "Precision publishes opener repair and replacement options, including models with battery backup. Ask which options fit your existing door.",
+          [
+            [
+              "precision-garage-door",
+              "Visit Precision Garage Door Service profile"
+            ]
+          ]
+        ],
+        [
+          "access-garage-doors",
+          "Access Garage Doors of Huntsville",
+          "More overhead clearance",
+          "Huntsville & Madison service area",
+          "The Huntsville team publishes a guide to high-lift conversions. Ask whether your ceiling, existing door and opener can support that layout.",
+          [
+            [
+              "access-garage-doors",
+              "Visit Access Garage Doors of Huntsville profile"
+            ]
+          ]
+        ],
+        [
+          "wilson-garage-door",
+          "Wilson Garage Door",
+          "Commercial rolling doors and loading docks",
+          "Huntsville & Madison service area",
+          "Wilson publishes options for commercial rolling doors and lists loading dock equipment. Tell the commercial team what the opening is used for.",
+          [
+            [
+              "wilson-garage-door",
+              "Visit Wilson Garage Door profile"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Can a single garage-door panel be replaced?",
+          "Sometimes. It depends on the door, compatible parts and whether other components were damaged. Ask the provider to check whether a section match is available."
+        ],
+        [
+          "Do these companies serve Madison as well as Huntsville?",
+          "The four companies list both cities. Confirm whether the specific service is available at your address before you book."
+        ],
+        [
+          "What should I have ready before contacting a provider?",
+          "Have your city or ZIP code, a description of the problem and the door or opener model if you know it. For a replacement quote, ask what the quote includes."
+        ]
+      ],
+      "illustration": [
+        "../../assets/garage-door-services.svg",
+        "Original home-services illustration, not a company photo."
+      ]
     }
   ]
 }
