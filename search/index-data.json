@@ -112,6 +112,22 @@
     ]
   },
   {
+    "path": "directory/barbecue/",
+    "title": "4 BBQ Restaurants in Huntsville & Madison, AL",
+    "summary": "Compare four Huntsville and Madison barbecue picks for Texas-style smoke, brisket with global flavors, Town Madison meals, and branch-specific takeout.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/coffee-brunch/",
+    "title": "4 Coffee & Brunch Spots in Huntsville & Madison, AL",
+    "summary": "Compare four Huntsville and Madison coffee and brunch picks for bagels, a sit-down meal, downtown coffee, or espresso near County Line Road.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "guides/huntsville-afternoon/",
     "title": "An afternoon in Huntsville",
     "summary": "Pair a downtown park walk with working artist studios, or spend the afternoon at the garden instead.",
@@ -131,14 +147,6 @@
     "path": "directory/arts-learning/",
     "title": "Arts & Learning in Huntsville and Madison",
     "summary": "Explore artist studios at Lowe Mill or find hands-on programs at Madison Public Library.",
-    "kind": "Guide",
-    "city": "",
-    "keywords": "Huntsville Madison directory calendar"
-  },
-  {
-    "path": "directory/barbecue/",
-    "title": "Barbecue in Huntsville and Madison",
-    "summary": "Find a barbecue stop by side of town and confirm the right location before ordering.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -171,14 +179,6 @@
     "path": "resources/services/",
     "title": "City and county services",
     "summary": "Start with the government responsible for the service at your address. Huntsville, the City of Madison, and Madison County have different service links.",
-    "kind": "Guide",
-    "city": "",
-    "keywords": "Huntsville Madison directory calendar"
-  },
-  {
-    "path": "directory/coffee-brunch/",
-    "title": "Coffee and Brunch in Huntsville and Madison",
-    "summary": "Find a downtown coffee break or a South Huntsville brunch spot with first-party menu links.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -360,6 +360,14 @@
     "keywords": "Local shops"
   },
   {
+    "path": "directory/canadian-bakin/",
+    "title": "Canadian Bakin",
+    "summary": "A Church Street bakery for bagels and breakfast sandwiches with your coffee.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Food & drink"
+  },
+  {
     "path": "directory/complete-dental-madison/",
     "title": "Complete Dental on Madison Boulevard",
     "summary": "A dental office on Madison Boulevard. Check the branch’s site for appointment information and services.",
@@ -389,6 +397,14 @@
     "summary": "A South Huntsville cafe for brunch or coffee.",
     "kind": "Listing",
     "city": "Huntsville",
+    "keywords": "Food & drink"
+  },
+  {
+    "path": "directory/grounded-coffee/",
+    "title": "Grounded Coffee",
+    "summary": "A County Line Road coffee stop with brewed coffee and an espresso menu.",
+    "kind": "Listing",
+    "city": "Madison",
     "keywords": "Food & drink"
   },
   {
@@ -430,6 +446,14 @@
     "kind": "Listing",
     "city": "Huntsville",
     "keywords": "Home services"
+  },
+  {
+    "path": "directory/kars-char/",
+    "title": "Kar’s Char",
+    "summary": "A Texas-style barbecue stop at Lowe Mill. Use the business’s RR5 location details before heading over.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Food & drink"
   },
   {
     "path": "directory/lawlers-hughes/",
@@ -494,6 +518,14 @@
     "kind": "Listing",
     "city": "Madison",
     "keywords": "Outdoors"
+  },
+  {
+    "path": "directory/salt-smokehouse/",
+    "title": "Salt Smokehouse",
+    "summary": "A Meridian Street smokehouse with brisket and dishes that borrow from other cuisines.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Food & drink"
   },
   {
     "path": "directory/snail-on-the-wall/",

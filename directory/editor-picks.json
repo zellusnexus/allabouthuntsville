@@ -1,0 +1,197 @@
+{
+  "verified": "2026-12-11",
+  "guides": [
+    {
+      "slug": "barbecue",
+      "title": "4 BBQ Restaurants in Huntsville & Madison, AL",
+      "h1": "Four barbecue spots in Huntsville and Madison",
+      "desc": "Compare four Huntsville and Madison barbecue picks for Texas-style smoke, brisket with global flavors, Town Madison meals, and branch-specific takeout.",
+      "lead": "For Texas-style barbecue at Lowe Mill, try Kar’s Char. If you want brisket in something like bao, try Salt Smokehouse. Moe’s is a Town Madison option; LawLers has separate branches for South Huntsville and Hughes Road pickup.",
+      "intro": "Choose by the meal you want",
+      "picks": [
+        [
+          "kars-char",
+          "Kar’s Char",
+          "Texas-style barbecue at Lowe Mill",
+          "Huntsville",
+          "Pair your meal with a Lowe Mill visit. The shop publishes an RR5 location, which matters because several businesses share the same street address.",
+          [
+            [
+              "kars-char",
+              "Lowe Mill location"
+            ]
+          ]
+        ],
+        [
+          "salt-smokehouse",
+          "Salt Smokehouse",
+          "A smokehouse menu that goes beyond a sandwich",
+          "Huntsville",
+          "Choose Salt if smoked brisket with bold accompaniments sounds good. Its menu includes brisket bao as well as more familiar brisket plates.",
+          [
+            [
+              "salt-smokehouse",
+              "Meridian Street location"
+            ]
+          ]
+        ],
+        [
+          "moes",
+          "Moe’s Original BBQ",
+          "A barbecue stop in Town Madison",
+          "Madison",
+          "Use this branch for a Town Madison visit. Its own page links to the restaurant menu and separate catering information.",
+          [
+            [
+              "moes-town-madison",
+              "Town Madison location"
+            ]
+          ]
+        ],
+        [
+          "lawlers",
+          "LawLers Barbecue",
+          "Branch-specific takeout or a group order",
+          "Huntsville & Madison",
+          "Start with the branch nearest your actual route. The South Parkway and Hughes Road listings have different pickup points.",
+          [
+            [
+              "lawlers-south-parkway",
+              "South Parkway in Huntsville"
+            ],
+            [
+              "lawlers-hughes",
+              "Hughes Road in Madison"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Where can I get Texas-style barbecue near Lowe Mill?",
+          "Kar’s Char is at Lowe Mill. Use the RR5 location information and check current hours on the restaurant’s site."
+        ],
+        [
+          "Which options are in Madison?",
+          "Moe’s is in Town Madison, and LawLers has a Hughes Road branch. Their profiles link to the right directions and menu."
+        ],
+        [
+          "Does this compare ratings or prices?",
+          "No. These are editorial picks for different plans, based on public official menus and location details. Check each business for current prices and availability."
+        ]
+      ],
+      "photo": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lowe_Mill_Huntsville_Oct_2011_01.jpg/960px-Lowe_Mill_Huntsville_Oct_2011_01.jpg",
+        960,
+        720,
+        "Red brick buildings and the water tower at Lowe Mill",
+        "Historic Lowe Mill exterior, 2011",
+        "Chris Pruitt",
+        "https://commons.wikimedia.org/wiki/File:Lowe_Mill_Huntsville_Oct_2011_01.jpg",
+        "3.0"
+      ],
+      "related": [
+        [
+          "coffee-brunch",
+          "Coffee & brunch"
+        ]
+      ]
+    },
+    {
+      "slug": "coffee-brunch",
+      "title": "4 Coffee & Brunch Spots in Huntsville & Madison, AL",
+      "h1": "Four coffee and brunch picks in Huntsville and Madison",
+      "desc": "Compare four Huntsville and Madison coffee and brunch picks for bagels, a sit-down meal, downtown coffee, or espresso near County Line Road.",
+      "lead": "Go to Canadian Bakin for coffee and a bagel, Good Company for brunch, Honest for a downtown coffee stop in either city, or Grounded for espresso near County Line Road.",
+      "intro": "Match your coffee stop to the morning",
+      "picks": [
+        [
+          "canadian-bakin",
+          "Canadian Bakin",
+          "A bagel breakfast",
+          "Huntsville",
+          "The Church Street bakery is the pick when breakfast matters as much as the coffee. Check the shop’s posted bagels and sandwiches first.",
+          [
+            [
+              "canadian-bakin",
+              "Church Street location"
+            ]
+          ]
+        ],
+        [
+          "good-company",
+          "Good Company Cafe",
+          "A sit-down brunch",
+          "Huntsville",
+          "Use the South Huntsville cafe’s official brunch menu when you want a meal rather than just a quick coffee stop.",
+          [
+            [
+              "good-company-south",
+              "South Huntsville location"
+            ]
+          ]
+        ],
+        [
+          "honest",
+          "Honest Coffee Roasters",
+          "A downtown coffee stop in either city",
+          "Huntsville & Madison",
+          "The same business has two distinct downtown locations: Clinton Avenue in Huntsville and Shorter Street in Madison.",
+          [
+            [
+              "honest-downtown-huntsville",
+              "Downtown Huntsville"
+            ],
+            [
+              "honest-downtown-madison",
+              "Downtown Madison"
+            ]
+          ]
+        ],
+        [
+          "grounded",
+          "Grounded Coffee",
+          "Espresso near County Line Road",
+          "Madison",
+          "Grounded’s menu lists espresso drinks such as cortados and flat whites. It’s an option when your plans already take you toward County Line Road.",
+          [
+            [
+              "grounded-coffee",
+              "County Line Road location"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Where can I get coffee with a bagel in Huntsville?",
+          "Start with Canadian Bakin on Church Street. Its official ordering page lists the current options."
+        ],
+        [
+          "Which places are in Madison?",
+          "Honest has a Shorter Street shop downtown, while Grounded is on County Line Road. Use the exact branch address before heading out."
+        ],
+        [
+          "Where should I start for a sit-down brunch?",
+          "Start with Good Company Cafe’s South Huntsville branch and check the official menu and hours first."
+        ]
+      ],
+      "photo": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Madison_Alabama_Downtown_2024.jpg/960px-Madison_Alabama_Downtown_2024.jpg",
+        960,
+        713,
+        "Brick storefronts on a downtown Madison street",
+        "Downtown Madison, 2024",
+        "Republic of Selmaria",
+        "https://commons.wikimedia.org/wiki/File:Madison_Alabama_Downtown_2024.jpg",
+        "4.0"
+      ],
+      "related": [
+        [
+          "barbecue",
+          "Barbecue"
+        ]
+      ]
+    }
+  ]
+}
