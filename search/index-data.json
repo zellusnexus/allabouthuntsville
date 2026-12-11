@@ -84,6 +84,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "contribute/",
+    "title": "Contribute a Listing or Event",
+    "summary": "Prepare a local business listing, correction, or event draft for All About Huntsville and Madison County.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "events/",
     "title": "Events Calendar for Huntsville and Madison",
     "summary": "Find selected upcoming events by date, city, event type and admission; see organizer details and calendar downloads.",
