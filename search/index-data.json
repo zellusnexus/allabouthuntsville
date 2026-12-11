@@ -136,6 +136,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/barbecue/",
+    "title": "Barbecue in Huntsville and Madison",
+    "summary": "Find a barbecue stop by side of town and confirm the right location before ordering.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "events/big-spring-park/",
     "title": "Big Spring Park Visitor Guide",
     "summary": "Plan a downtown Huntsville park visit and check the city’s current arrival information.",
@@ -168,6 +176,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/coffee-brunch/",
+    "title": "Coffee and Brunch in Huntsville and Madison",
+    "summary": "Find a downtown coffee break or a South Huntsville brunch spot with first-party menu links.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "contribute/",
     "title": "Contribute a Listing or Event",
     "summary": "Prepare a local business listing, correction, or event draft for All About Huntsville and Madison County.",
@@ -185,8 +201,8 @@
   },
   {
     "path": "directory/food-drink/",
-    "title": "Food and Drink in Madison",
-    "summary": "Choose between barbecue on Hughes Road and a sit-down restaurant in downtown Madison; find branch-specific menus and directions.",
+    "title": "Food and Drink in Huntsville and Madison",
+    "summary": "Pick barbecue, coffee, brunch, or a downtown meal, then find the right branch for your plans.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -368,12 +384,36 @@
     "keywords": "Outdoors"
   },
   {
+    "path": "directory/good-company-south/",
+    "title": "Good Company Cafe in South Huntsville",
+    "summary": "A South Huntsville cafe for brunch or coffee.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Food & drink"
+  },
+  {
     "path": "directory/hogan-family-ymca/",
     "title": "Hogan Family YMCA",
     "summary": "A Madison YMCA location with fitness and recreation programs.",
     "kind": "Listing",
     "city": "Madison",
     "keywords": "Health & wellness"
+  },
+  {
+    "path": "directory/honest-downtown-huntsville/",
+    "title": "Honest Coffee Roasters in Downtown Huntsville",
+    "summary": "A downtown coffee stop on Clinton Avenue.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Food & drink"
+  },
+  {
+    "path": "directory/honest-downtown-madison/",
+    "title": "Honest Coffee Roasters in Downtown Madison",
+    "summary": "A coffee shop on Shorter Street in downtown Madison.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Food & drink"
   },
   {
     "path": "directory/huntsville-botanical-garden/",
@@ -400,6 +440,14 @@
     "keywords": "Food & drink"
   },
   {
+    "path": "directory/lawlers-south-parkway/",
+    "title": "LawLers Barbecue on South Parkway",
+    "summary": "The South Parkway location for barbecue or pickup.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Food & drink"
+  },
+  {
     "path": "directory/lowe-mill/",
     "title": "Lowe Mill ARTS & Entertainment",
     "summary": "Visit working artists’ studios in a former textile mill. Check the visitor guide before planning around a particular studio or exhibit.",
@@ -422,6 +470,14 @@
     "kind": "Listing",
     "city": "Madison",
     "keywords": "Arts & learning"
+  },
+  {
+    "path": "directory/moes-town-madison/",
+    "title": "Moe’s Original BBQ in Town Madison",
+    "summary": "A barbecue restaurant in Town Madison with its own menu and ordering page.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Food & drink"
   },
   {
     "path": "directory/old-black-bear/",
