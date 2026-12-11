@@ -1,0 +1,20 @@
+# Directory patterns and implementation
+
+Reviewed on December 11, 2026. The aim is to reproduce a useful visitor journey, not another publisher’s layout, ranking or assets.
+
+| Reference | Observed strategy | Our implementation |
+| --- | --- | --- |
+| [Business gateway](https://homelyhuntsville.com/business/) | Search and popular categories help visitors choose a service. A quote-matching route sits alongside directory discovery. | Put category browsing ahead of the searchable index. Show site-owned art and route each developed topic to an editorial category page. No quotes or personal information collection yet. |
+| [Bike-shop guide](https://homelyhuntsville.com/business/shopping/bike-shops-huntsville-alabama/) | Mixes rankings, area, comparison, tips, and the underlying list. | Offer a short, unranked comparison by city and practical questions to ask; link to individual profiles and related categories. |
+| [Home-service archive](https://homelyhuntsville.com/single-category/home-service/?directory_type=general) | Filterable inventory complements editorial guides. | Preserve a keyword/city/category index with linkable filters. Do not add radius, pricing, ratings or hours without a reliable data source. |
+| [Individual profile](https://homelyhuntsville.com/directory/trailhead/) | Gives a business its own page separate from the broad topic. | Put factual address, directions, official website and a clear route back to the category on a distinct URL. Make the profile useful on its own. |
+
+## Acceptance checks for each category
+
+- Start from the directory and reach the category without searching. A category guide must not be merely a renamed index.
+- From the category, open every displayed profile. Verify directions and first-party sources, and link back to both the category and directory.
+- Add an original comparison, practical visitor guidance, or a locally relevant explanation. Keep any paid placement labeled and do not imply rankings or endorsements.
+- Use only owner-supplied, licensed, or otherwise permission-cleared business photos. Record source, rights, credit, and alt text with the asset. Until then, label illustrations; never imply one is a shop photo.
+- Check all project-relative links on GitHub Pages. Keep the user’s saved branding and keep the site buildless.
+
+Pilot: local shops → bike shops → Bicycle Cove and Trailhead. The other gateway tiles lead to working filtered views until their category guides are ready. The pilot contains original SVG illustration, not third-party photography.
