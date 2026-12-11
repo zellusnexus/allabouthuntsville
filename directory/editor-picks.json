@@ -5,8 +5,8 @@
       "slug": "barbecue",
       "title": "4 BBQ Restaurants in Huntsville & Madison, AL",
       "h1": "Four barbecue spots in Huntsville and Madison",
-      "desc": "Compare four Huntsville and Madison barbecue picks for Texas-style smoke, brisket with global flavors, Town Madison meals, and branch-specific takeout.",
-      "lead": "Start with LawLers for barbecue takeout or a group meal. Its South Parkway and Hughes Road locations give you a pickup option in either city. For something different, try Texas-style barbecue at Kar’s Char, brisket bao at Salt Smokehouse, or a Town Madison meal at Moe’s.",
+      "desc": "Compare menus and locations for four BBQ restaurants in Huntsville and Madison, including LawLers takeout and group orders.",
+      "lead": "LawLers Barbecue offers takeout and group orders, with pickup locations on South Parkway in Huntsville and Hughes Road in Madison. This guide also links to Kar’s Char at Lowe Mill, Salt Smokehouse on Meridian Street, and Moe’s Original BBQ in Town Madison.",
       "intro": "Choose by the meal you want",
       "picks": [
         [
@@ -14,7 +14,7 @@
           "LawLers Barbecue",
           "Barbecue takeout and group orders in either city",
           "Huntsville & Madison",
-          "If you’re picking up dinner or feeding a group, LawLers is a practical first stop. Choose South Parkway in Huntsville or Hughes Road in Madison to find the right branch menu and pickup address.",
+          "Find the branch menu and pickup address for South Parkway in Huntsville or Hughes Road in Madison.",
           [
             [
               "lawlers-south-parkway",
@@ -31,7 +31,7 @@
           "Kar’s Char",
           "Texas-style barbecue at Lowe Mill",
           "Huntsville",
-          "Pair your meal with a Lowe Mill visit. The shop publishes an RR5 location, which matters because several businesses share the same street address.",
+          "Kar’s Char lists its Lowe Mill location as RR5. Several businesses share the same street address, so check the studio number before you go.",
           [
             [
               "kars-char",
@@ -44,7 +44,7 @@
           "Salt Smokehouse",
           "A smokehouse menu that goes beyond a sandwich",
           "Huntsville",
-          "Choose Salt if smoked brisket with bold accompaniments sounds good. Its menu includes brisket bao as well as more familiar brisket plates.",
+          "The Meridian Street menu includes brisket bao and brisket plates.",
           [
             [
               "salt-smokehouse",
@@ -57,7 +57,7 @@
           "Moe’s Original BBQ",
           "A barbecue stop in Town Madison",
           "Madison",
-          "Use this branch for a Town Madison visit. Its own page links to the restaurant menu and separate catering information.",
+          "The Town Madison location page links to the restaurant menu and separate catering information.",
           [
             [
               "moes-town-madison",
@@ -77,7 +77,7 @@
         ],
         [
           "Does this compare ratings or prices?",
-          "No. These picks are based on public menus and location details, not customer ratings. LawLers is a Zellus Marketing client and is listed first for that reason. Check each business for current prices and availability."
+          "No. This page compares menu options and locations, not customer ratings or prices. Check each restaurant for current pricing and availability."
         ]
       ],
       "photo": [
@@ -96,9 +96,7 @@
           "Coffee & brunch"
         ]
       ],
-      "disclosures": {
-        "lawlers": "Zellus Marketing client. LawLers appears first because of that relationship."
-      }
+      "comparison_only": true
     },
     {
       "slug": "coffee-brunch",

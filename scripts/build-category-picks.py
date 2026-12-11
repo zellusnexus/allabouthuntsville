@@ -48,19 +48,24 @@ def generate(data):
                    f'<figcaption><a href="{e(file)}">{e(caption)}</a> by {e(creator)}, <a href="https://creativecommons.org/licenses/by-sa/{e(version)}/">CC BY-SA {e(version)}</a>. Resized; a local scene, not a restaurant photo.</figcaption></figure>')
         dest=Path("directory")/slug/"index.html"
         if ROOT/dest in result:raise ValueError(f"Repeated category path {slug}")
+        comparison_only=g.get("comparison_only",False)
+        cta="Compare restaurants" if comparison_only else "Compare the four picks"
+        methodology=(f"Menu and location details checked on {local_date.isoformat()}. This is a directory comparison, not a review ranking." if comparison_only else
+                     f"How we chose: each spot offers something different for the reader’s plans. We checked official location and menu details on {local_date.isoformat()}. This is an editorial shortlist, not a review ranking or a claim that we visited each place.")
+        footer="Local guide" if comparison_only else "Independent local guide"
         doc=(
             '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="description" content="{e(g["desc"])}"><title>{e(g["title"])} | All About Huntsville &amp; Madison County</title>'
             '<link rel="stylesheet" href="../../assets/editorial.css"><style>.pick-links{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:1rem 0}.pick-links a{font-weight:700}.pick-faq{display:grid;gap:.55rem}.pick-faq summary{cursor:pointer;font-weight:740}.client-pick{border:2px solid #c49a6c}.pick-disclosure{border-bottom:1px solid #d4c1a8;padding-bottom:.55rem;font-weight:750}.directory-pick ul{padding-left:1.2rem}.directory-pick li+li{margin-top:.4rem}</style></head>'
             '<body><a class="skip" href="#main">Skip to content</a><header>Local guide</header><main id="main">'
-            f'<section class="section band"><div class="wrap"><p class="kicker">Restaurant directory · Huntsville &amp; Madison, Alabama</p><h1>{e(g["h1"])}</h1><p>{e(g["lead"])}</p><a class="cta" href="#four-picks">Compare the four picks</a></div></section>'
+            f'<section class="section band"><div class="wrap"><p class="kicker">Restaurant directory · Huntsville &amp; Madison, Alabama</p><h1>{e(g["h1"])}</h1><p>{e(g["lead"])}</p><a class="cta" href="#four-picks">{e(cta)}</a></div></section>'
             f'<section class="section wrap" id="four-picks"><h2>{e(g["intro"])}</h2><div class="grid two">{"".join(cards)}</div>{image}'
-            f'<p class="note">How we chose: each spot offers something different for the reader’s plans. We checked official location and menu details on {local_date.isoformat()}. This is an editorial shortlist, not a review ranking or a claim that we visited each place.</p>'
+            f'<p class="note">{e(methodology)}</p>'
             f'<h2>Common questions</h2><div class="pick-faq">{faqs}</div>'
             '<nav class="pick-links" aria-label="Related directory guides"><a href="../food-drink/">All food and drink</a>'
             f'{related}'
             '<a href="../huntsville/">Huntsville directory</a><a href="../madison/">Madison directory</a></nav>'
-            '</section></main><footer class="wrap foot">All About Huntsville &amp; Madison County · Independent local guide</footer></body></html>\n'
+            f'</section></main><footer class="wrap foot">All About Huntsville &amp; Madison County · {e(footer)}</footer></body></html>\n'
         )
         result[ROOT/dest]=apply_navigation(doc,dest)
     return result
