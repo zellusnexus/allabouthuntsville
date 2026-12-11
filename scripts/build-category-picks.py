@@ -44,8 +44,9 @@ def generate(data):
         image=""
         if g.get("photo"):
             src,w,h,alt,caption,creator,file,version=g["photo"]
+            photo_note=g.get("photo_note","Resized; a local scene, not a restaurant photo.")
             image=(f'<figure class="photo" style="margin:1.4rem 0;max-width:42rem"><img src="{e(src)}" width="{int(w)}" height="{int(h)}" loading="lazy" alt="{e(alt)}">'
-                   f'<figcaption><a href="{e(file)}">{e(caption)}</a> by {e(creator)}, <a href="https://creativecommons.org/licenses/by-sa/{e(version)}/">CC BY-SA {e(version)}</a>. Resized; a local scene, not a restaurant photo.</figcaption></figure>')
+                   f'<figcaption><a href="{e(file)}">{e(caption)}</a> by {e(creator)}, <a href="https://creativecommons.org/licenses/by-sa/{e(version)}/">CC BY-SA {e(version)}</a>. {e(photo_note)}</figcaption></figure>')
         if g.get("illustration"):
             src, caption=g["illustration"]
             image=(f'<figure class="photo" style="margin:1.4rem 0;max-width:42rem"><img src="{e(src)}" width="480" height="235" loading="lazy" alt="">'

@@ -336,6 +336,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/parks-and-walks/",
+    "title": "Parks, Walking Paths & Hikes in Huntsville and Madison, AL",
+    "summary": "Compare four Huntsville and Madison outdoor spots by surface, distance, parking, and whether you want a playground, garden visit, or rocky hike.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "events/orion/",
     "title": "The Orion Amphitheater Visitor Guide",
     "summary": "Plan an Orion Amphitheater visit with official parking, rideshare, accessibility and box office information.",
@@ -395,6 +403,16 @@
     ],
     "locationLabel": "Serves Huntsville & Madison",
     "keywords": "Home services"
+  },
+  {
+    "path": "directory/aldridge-creek-greenway/",
+    "title": "Aldridge Creek Greenway",
+    "summary": "Start from Ken Johnston Park or Ditto Landing. You do not have to walk the full route; use the city map to choose a turnaround that fits your time.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Outdoors"
   },
   {
     "path": "directory/bicycle-cove-madison/",

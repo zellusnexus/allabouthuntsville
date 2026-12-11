@@ -13,6 +13,15 @@
     "source_label": "Visit Access Garage Doors of Huntsville"
   },
   {
+    "slug": "aldridge-creek-greenway",
+    "name": "Aldridge Creek Greenway",
+    "category": "Outdoors",
+    "visit_city": "Huntsville",
+    "summary": "Start from Ken Johnston Park or Ditto Landing. You do not have to walk the full route; use the city map to choose a turnaround that fits your time.",
+    "source": "https://www.huntsvilleal.gov/locations/aldridge-creek-greenway/",
+    "source_label": "Visit City of Huntsville"
+  },
+  {
     "slug": "bicycle-cove-madison",
     "name": "Bicycle Cove on Hughes Road",
     "category": "Local shops",

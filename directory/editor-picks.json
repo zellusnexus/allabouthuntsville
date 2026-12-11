@@ -666,6 +666,113 @@
           "Outdoor places for clear weather"
         ]
       ]
+    },
+    {
+      "slug": "parks-and-walks",
+      "title": "Parks, Walking Paths & Hikes in Huntsville and Madison, AL",
+      "h1": "Parks, walks, and hikes in Huntsville and Madison",
+      "desc": "Compare four Huntsville and Madison outdoor spots by surface, distance, parking, and whether you want a playground, garden visit, or rocky hike.",
+      "lead": "Start with Dublin Park for a short paved walk and a playground, or choose Aldridge Creek for a longer route you can turn back from. The botanical garden is a ticketed stroll with varied surfaces. Save Rainbow Mountain for a day when your group wants rocky terrain.",
+      "intro": "Pick a place that fits your time and terrain",
+      "kicker": "Outdoor outings",
+      "parent": [
+        "outdoors",
+        "All outdoor places"
+      ],
+      "comparison_only": true,
+      "picks": [
+        [
+          "dublin-park",
+          "Dublin Memorial Park",
+          "Short paved walk and playground",
+          "Madison",
+          "The City of Madison describes the outdoor path as about half a mile with a gentle rise. Combine it with a stop at Kid’s Kingdom if you want a playground as well as a walk.",
+          [
+            [
+              "dublin-park",
+              "Plan a visit to Dublin Memorial Park"
+            ]
+          ]
+        ],
+        [
+          "aldridge-creek-greenway",
+          "Aldridge Creek Greenway",
+          "Longer greenway with a flexible turnaround",
+          "Huntsville",
+          "Start from Ken Johnston Park or Ditto Landing. You do not have to walk the full route; use the city map to choose a turnaround that fits your time.",
+          [
+            [
+              "aldridge-creek-greenway",
+              "Plan a visit to Aldridge Creek Greenway"
+            ]
+          ]
+        ],
+        [
+          "huntsville-botanical-garden",
+          "Huntsville Botanical Garden",
+          "Ticketed garden walk with a path map",
+          "Huntsville",
+          "The garden identifies its main paths as paved and notes that some connecting paths use gravel or mulch. Check current general admission and plan your route from the map.",
+          [
+            [
+              "huntsville-botanical-garden",
+              "Plan a visit to Huntsville Botanical Garden"
+            ]
+          ]
+        ],
+        [
+          "rainbow-mountain",
+          "Rainbow Mountain Nature Preserve",
+          "Rocky woodland hike, not a paved stroll",
+          "Madison",
+          "Choose this one when you want a real hike. The Land Trust describes rocky terrain and steeper sections on some routes. Use the official map and check which trailhead your route starts from.",
+          [
+            [
+              "rainbow-mountain",
+              "Plan a visit to Rainbow Mountain Nature Preserve"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Where can we take a short paved walk in Madison?",
+          "The City of Madison describes Dublin Park’s outdoor path as about half a mile and slightly uphill. The park also has a playground. The outdoor path is separate from the indoor track."
+        ],
+        [
+          "Where do we park for Aldridge Creek Greenway?",
+          "The City of Huntsville lists Ken Johnston Park and Ditto Landing. Use the city trail map to choose an entry point and plan how far to walk before turning back."
+        ],
+        [
+          "Which option is not a paved stroll?",
+          "Rainbow Mountain is a natural-surface preserve. Some routes are steep or rocky. Check the Land Trust map for terrain and trailhead details before choosing a route."
+        ],
+        [
+          "Does paved mean every part of a route is step-free?",
+          "No. Check the entrance, crossings and any temporary detours, not just the path surface. The botanical garden publishes an accessibility page and map with surface details."
+        ]
+      ],
+      "photo": [
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Huntsville_Botanical_Garden.jpg/960px-Huntsville_Botanical_Garden.jpg",
+        960,
+        1280,
+        "Rocks and plants beside a winding path under the butterfly garden’s glass roof",
+        "Historic view of the Huntsville Botanical Garden",
+        "Scott (2008)",
+        "https://commons.wikimedia.org/wiki/File:Huntsville_Botanical_Garden.jpg",
+        "2.0"
+      ],
+      "photo_note": "Resized from the original. This historic image does not indicate current path conditions.",
+      "related": [
+        [
+          "indoor-family",
+          "Indoor family outings for rainy days"
+        ],
+        [
+          "bike-shops",
+          "Local bike shops"
+        ]
+      ]
     }
   ]
 }
