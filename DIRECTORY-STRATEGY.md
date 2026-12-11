@@ -18,3 +18,5 @@ Reviewed on December 11, 2026. The aim is to reproduce a useful visitor journey,
 - Check all project-relative links on GitHub Pages. Keep the user’s saved branding and keep the site buildless.
 
 Pilot: local shops → bike shops → Bicycle Cove and Trailhead. The other gateway tiles lead to working filtered views until their category guides are ready. The pilot contains original SVG illustration, not third-party photography.
+
+Second path: [Outdoors](directory/outdoors/) contrasts a garden, a recreation park and a rocky preserve instead of repeating the directory list. [Photo source](https://commons.wikimedia.org/wiki/File:Huntsville_Botanical_Garden.jpg): Scott (2008), CC BY-SA 2.0. The displayed photograph is Wikimedia’s 960px derivative, not a new photo or evidence that an exhibit is currently open. The photo and credits are present on the category and garden profile.
