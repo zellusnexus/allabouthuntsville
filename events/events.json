@@ -1,0 +1,152 @@
+{
+  "verified": "2026-12-11",
+  "timeZone": "America/Chicago",
+  "editorial": "Curated snapshot, not a feed. All seeded sessions use UTC-06:00. Add explicit offsets for any new sessions. Update calendar, profiles and .ics together; never infer admission from parking.",
+  "events": [
+    {
+      "id": "christkindlmarket",
+      "name": "Arts Huntsville’s Christkindlmarket",
+      "city": "Huntsville",
+      "kind": "Market",
+      "venue": [
+        "The Orion Amphitheater",
+        "701 Amphitheater Drive NW, Huntsville, AL 35806"
+      ],
+      "admission": "free",
+      "parking": "Free parking listed by the venue.",
+      "source": "https://theorionhuntsville.com/event/redstone-federal-credit-union-presents-christkindlmarket/",
+      "summary": "Browse juried artists’ work at The Orion and look for food vendors and live entertainment along the way.",
+      "tip": "Hours differ each day. Save just the session you’re planning to attend.",
+      "times": [
+        {
+          "localDate": "2026-12-11",
+          "start": "2026-12-11T17:00:00-06:00",
+          "end": "2026-12-11T20:00:00-06:00"
+        },
+        {
+          "localDate": "2026-12-12",
+          "start": "2026-12-12T11:00:00-06:00",
+          "end": "2026-12-12T17:00:00-06:00"
+        },
+        {
+          "localDate": "2026-12-13",
+          "start": "2026-12-13T11:00:00-06:00",
+          "end": "2026-12-13T16:00:00-06:00"
+        }
+      ]
+    },
+    {
+      "id": "truth-stranger-fiction",
+      "name": "Truth Is Stranger Than Fiction",
+      "city": "Madison",
+      "kind": "Library",
+      "venue": [
+        "Madison Public Library",
+        "142 Plaza Boulevard, Madison, AL 35758"
+      ],
+      "profile": "madison-library",
+      "admission": "unknown",
+      "source": "https://events.hmcpl.org/event/2026-12-12/truth-stranger-fiction",
+      "summary": "A nonfiction book discussion at Madison Public Library. The December selection is A Gentleman and a Thief by Dean Jobb.",
+      "tip": "The library lists Auditorium 2. Check its event page for details before attending.",
+      "times": [
+        {
+          "localDate": "2026-12-12",
+          "start": "2026-12-12T14:00:00-06:00",
+          "end": "2026-12-12T15:30:00-06:00"
+        }
+      ]
+    },
+    {
+      "id": "winter-solstice-market",
+      "name": "Winter Solstice Artist Market",
+      "city": "Huntsville",
+      "kind": "Market",
+      "venue": [
+        "Lowe Mill ARTS & Entertainment",
+        "2211 Seminole Drive SW, Huntsville, AL 35805"
+      ],
+      "profile": "lowe-mill",
+      "admission": "free",
+      "parking": "The organizer lists $10 parking.",
+      "source": "https://lowemill.art/event/winter-solstice-market-3/",
+      "costSource": "https://lowemill.art/events/2026-12-19/",
+      "summary": "Browse Lowe Mill’s final artist market of the year and visit working studios in the building.",
+      "tip": "The organizer’s calendar lists free admission; the individual event page separately lists a parking charge.",
+      "times": [
+        {
+          "localDate": "2026-12-19",
+          "start": "2026-12-19T11:00:00-06:00",
+          "end": "2026-12-19T16:00:00-06:00"
+        }
+      ]
+    },
+    {
+      "id": "yappy-hour",
+      "name": "Yappy Hour Infodump Party",
+      "city": "Madison",
+      "kind": "Library",
+      "venue": [
+        "Madison Public Library",
+        "142 Plaza Boulevard, Madison, AL 35758"
+      ],
+      "profile": "madison-library",
+      "admission": "unknown",
+      "source": "https://events.hmcpl.org/event/2026-12-19/yappy-hour-infodump-party",
+      "summary": "Hear people share a topic they’re excited about. You can attend as a listener without giving a presentation.",
+      "tip": "Registration is for presenters. See the library’s listing for how to sign up or attend.",
+      "times": [
+        {
+          "localDate": "2026-12-19",
+          "start": "2026-12-19T13:00:00-06:00",
+          "end": "2026-12-19T16:00:00-06:00"
+        }
+      ]
+    },
+    {
+      "id": "galaxy-walking-night",
+      "name": "Galaxy of Lights: December 26 Walking Night",
+      "city": "Huntsville",
+      "kind": "Holiday",
+      "venue": [
+        "Huntsville Botanical Garden",
+        "4747 Bob Wallace Avenue, Huntsville, AL 35805"
+      ],
+      "profile": "huntsville-botanical-garden",
+      "admission": "paid",
+      "source": "https://hsvbg.org/visit/exhibits/galaxy-of-lights/",
+      "summary": "Walk through illuminated displays at the garden on one of its scheduled Walking Nights.",
+      "tip": "The hours below are the entry window, not the length of a visit. Choose your timed ticket with the garden; the calendar file is a reminder, not a reservation.",
+      "window": true,
+      "times": [
+        {
+          "localDate": "2026-12-26",
+          "start": "2026-12-26T16:30:00-06:00",
+          "end": "2026-12-26T20:45:00-06:00"
+        }
+      ]
+    },
+    {
+      "id": "new-years-at-noon",
+      "name": "New Year’s at Noon",
+      "city": "Huntsville",
+      "kind": "Holiday",
+      "venue": [
+        "The Orion Amphitheater",
+        "701 Amphitheater Drive NW, Huntsville, AL 35806"
+      ],
+      "admission": "unknown",
+      "parking": "Free parking listed by the venue.",
+      "source": "https://theorionhuntsville.com/event/new-years-at-noon-2/",
+      "summary": "Count down to noon at The Orion’s family celebration, with activities under the Dome.",
+      "tip": "The venue lists free parking. Check its event page for any admission or access changes.",
+      "times": [
+        {
+          "localDate": "2026-12-31",
+          "start": "2026-12-31T11:00:00-06:00",
+          "end": "2026-12-31T13:00:00-06:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:christkindlmarket-12-11@zellusnexus.github.io
+DTSTAMP:20261211T202831Z
+DTSTART:20261211T230000Z
+DTEND:20261212T020000Z
+SUMMARY:Arts Huntsville’s Christkindlmarket
+DESCRIPTION:Hours differ each day. Save just the session you’re planning 
+ to attend.\nOrganizer: https://theorionhuntsville.com/event/redstone-feder
+ al-credit-union-presents-christkindlmarket/
+LOCATION:The Orion Amphitheater\, 701 Amphitheater Drive NW\, Huntsville\, 
+ AL 35806
+URL:https://zellusnexus.github.io/allabouthuntsville/events/christkindlmark
+ et/
+END:VEVENT
+END:VCALENDAR

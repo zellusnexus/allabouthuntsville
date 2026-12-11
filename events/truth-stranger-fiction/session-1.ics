@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:truth-stranger-fiction-12-12@zellusnexus.github.io
+DTSTAMP:20261211T202831Z
+DTSTART:20261212T200000Z
+DTEND:20261212T213000Z
+SUMMARY:Truth Is Stranger Than Fiction
+DESCRIPTION:The library lists Auditorium 2. Check its event page for detail
+ s before attending.\nOrganizer: https://events.hmcpl.org/event/2026-12-12/
+ truth-stranger-fiction
+LOCATION:Madison Public Library\, 142 Plaza Boulevard\, Madison\, AL 35758
+URL:https://zellusnexus.github.io/allabouthuntsville/events/truth-stranger-
+ fiction/
+END:VEVENT
+END:VCALENDAR

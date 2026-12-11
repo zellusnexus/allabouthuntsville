@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:winter-solstice-market-12-19@zellusnexus.github.io
+DTSTAMP:20261211T202831Z
+DTSTART:20261219T170000Z
+DTEND:20261219T220000Z
+SUMMARY:Winter Solstice Artist Market
+DESCRIPTION:The organizer’s calendar lists free admission\; the individua
+ l event page separately lists a parking charge.\nOrganizer: https://lowemi
+ ll.art/event/winter-solstice-market-3/
+LOCATION:Lowe Mill ARTS & Entertainment\, 2211 Seminole Drive SW\, Huntsvil
+ le\, AL 35805
+URL:https://zellusnexus.github.io/allabouthuntsville/events/winter-solstice
+ -market/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-years-at-noon-12-31@zellusnexus.github.io
+DTSTAMP:20261211T202831Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:New Year’s at Noon
+DESCRIPTION:The venue lists free parking. Check its event page for any admi
+ ssion or access changes.\nOrganizer: https://theorionhuntsville.com/event/
+ new-years-at-noon-2/
+LOCATION:The Orion Amphitheater\, 701 Amphitheater Drive NW\, Huntsville\, 
+ AL 35806
+URL:https://zellusnexus.github.io/allabouthuntsville/events/new-years-at-no
+ on/
+END:VEVENT
+END:VCALENDAR

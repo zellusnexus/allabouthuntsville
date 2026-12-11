@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:yappy-hour-12-19@zellusnexus.github.io
+DTSTAMP:20261211T202831Z
+DTSTART:20261219T190000Z
+DTEND:20261219T220000Z
+SUMMARY:Yappy Hour Infodump Party
+DESCRIPTION:Registration is for presenters. See the library’s listing for
+  how to sign up or attend.\nOrganizer: https://events.hmcpl.org/event/2026
+ -12-19/yappy-hour-infodump-party
+LOCATION:Madison Public Library\, 142 Plaza Boulevard\, Madison\, AL 35758
+URL:https://zellusnexus.github.io/allabouthuntsville/events/yappy-hour/
+END:VEVENT
+END:VCALENDAR
