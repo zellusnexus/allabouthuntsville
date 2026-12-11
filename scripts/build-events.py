@@ -8,6 +8,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 from zoneinfo import ZoneInfo
+from site_navigation import apply_navigation
 
 ROOT = Path(__file__).resolve().parents[1]
 ZONE = ZoneInfo("America/Chicago")
@@ -172,7 +173,8 @@ def outputs(data):
     template=(ROOT/"scripts/templates/event-detail.tmpl").read_text(encoding="utf-8")
     for e in events:
         folder=ROOT/"events"/e["id"]
-        outs[folder/"index.html"]=detail_page(e,template,data["verified"])
+        path=folder/"index.html"
+        outs[path]=apply_navigation(detail_page(e,template,data["verified"]),path.relative_to(ROOT))
         for s in e["times"]:
             outs[folder/(s["id"]+".ics")]=calendar_file(e,s,data["verified"])
     return outs

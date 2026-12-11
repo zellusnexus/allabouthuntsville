@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
+from site_navigation import apply_navigation
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "resources/sources.json"
@@ -48,7 +49,7 @@ def generate(data):
         out[ROOT/"resources"/key/"index.html"]=wrap(title,lead,"../../",content)
     out[ROOT/"resources/index.html"]=wrap("Local resources","Start with official sources for weather, visiting, public services, work, and housing.","../",
         '<h2>Go directly to the source</h2><div class="grid two">'+"".join(tiles)+f'</div><p><small>Source links last checked {checked}. No live feed or application portal is provided here.</small></p>')
-    return out
+    return {p:apply_navigation(body,p.relative_to(ROOT)) for p,body in out.items()}
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("--check",action="store_true");a=ap.parse_args()
     data=json.loads(DATA.read_text(encoding="utf-8")); results=generate(data)

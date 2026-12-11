@@ -1,0 +1,55 @@
+"""Apply a single static site menu with relative links at any page depth."""
+import argparse
+import html
+from pathlib import Path
+import re
+
+ROOT=Path(__file__).resolve().parents[1]
+DESTINATIONS=(("","Home"),("directory","Directory"),("events","Events"),("guides","Guides"),("resources","Resources"),("search","Search"),("contribute","Contribute"))
+HEADER=re.compile(r"<header\b[^>]*>[\s\S]*?</header>")
+CSS=re.compile(r'<link rel="stylesheet" href="[^"]*assets/site-nav\.css" data-site-nav>')
+
+def apply_navigation(body,path):
+    path=Path(path)
+    if path.name=="404.html":
+        return body
+    depth=len(path.parts)-1
+    pre="../"*depth if depth else "./"
+    section=path.parts[0] if depth else ""
+    links=[]
+    for slug,label in DESTINATIONS:
+        href=pre+(slug+"/" if slug else "")
+        current="" if section!=slug else ' aria-current="'+("page" if depth<=1 else "location")+'"'
+        links.append(f'<li><a href="{href}"{current}>{label}</a></li>')
+    line="".join(links)
+    logo=f'<a class="site-brand" href="{pre}"><img src="{pre}assets/logo.png" width="1780" height="679" alt="All About Huntsville &amp; Madison County home"></a>'
+    crumb=""
+    if depth>1 and section in dict(DESTINATIONS):
+        crumb=(f'<nav class="site-breadcrumb" aria-label="Breadcrumb"><div class="site-nav-inner">'
+               f'<a href="{pre}{section}/">Back to {html.escape(dict(DESTINATIONS)[section])}</a></div></nav>')
+    head=(f'<header class="site-header"><div class="site-navbar site-nav-inner">{logo}'
+          f'<nav class="site-desktop-nav" aria-label="Main menu"><ul>{line}</ul></nav>'
+          '<details class="site-mobile-menu"><summary><span class="site-menu-icon" aria-hidden="true"></span>Menu</summary>'
+          f'<nav aria-label="Main menu"><ul>{line}</ul></nav></details></div>{crumb}</header>')
+    out,count=HEADER.subn(lambda _:head,body)
+    if count!=1 or out.count("</head>")!=1:
+        raise ValueError(f"Cannot apply standard header to {path}")
+    out=CSS.sub("",out)
+    return out.replace("</head>",f'<link rel="stylesheet" href="{pre}assets/site-nav.css" data-site-nav></head>')
+
+def main():
+    cli=argparse.ArgumentParser();cli.add_argument("--check",action="store_true");args=cli.parse_args()
+    n=0
+    for p in sorted(ROOT.rglob("index.html")):
+        rel=p.relative_to(ROOT)
+        if any(s.startswith(".") for s in rel.parts):continue
+        original=p.read_text(encoding="utf-8")
+        updated=apply_navigation(original,rel)
+        if args.check:
+            if updated!=original:raise SystemExit(f"Outdated shared menu: {rel}")
+        elif updated!=original:
+            p.write_text(updated,encoding="utf-8")
+        n+=1
+    print(f"{n} pages share the desktop and mobile menu")
+if __name__=="__main__":
+    main()
