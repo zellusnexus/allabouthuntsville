@@ -124,6 +124,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "events/free/",
+    "title": "Free-Admission Events in Huntsville and Madison",
+    "summary": "Only events whose organizers list free admission appear here. Parking, optional purchases, or registration may still apply.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/health-wellness/",
     "title": "Health & Wellness in Huntsville and Madison",
     "summary": "Find a dental office, public health contact, or recreation program, with verified local details.",
@@ -183,6 +191,30 @@
     "path": "directory/outdoors/",
     "title": "Parks, Trails and Gardens in Huntsville and Madison",
     "summary": "Compare Huntsville and Madison parks, rocky trails, and gardens by outing type.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "events/orion/",
+    "title": "The Orion Amphitheater Visitor Guide",
+    "summary": "Plan an Orion Amphitheater visit with official parking, rideshare, accessibility and box office information.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "events/weekend/",
+    "title": "Things to Do This Weekend in Huntsville and Madison",
+    "summary": "Browse the remaining Friday–Sunday dates for this weekend, or the next weekend when you’re planning midweek.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "events/today/",
+    "title": "Things to Do Today in Huntsville and Madison",
+    "summary": "A short list of verified local event dates that haven’t ended yet. Times are Central.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"

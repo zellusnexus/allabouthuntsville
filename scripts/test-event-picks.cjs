@@ -1,0 +1,10 @@
+"use strict";
+const assert=require("node:assert/strict"), {pickSessions}=require("../events/event-picks.js"), {events}=require("../events/events.json");
+const fri=new Date("2026-12-11T20:00:00Z");
+assert.equal(pickSessions(events,{date:"today"},fri).length,1);
+assert.equal(pickSessions(events,{date:"weekend"},fri).length,4);
+assert.ok(pickSessions(events,{admission:"free"},fri).every(x=>x.event.admission==="free"));
+assert.match(pickSessions(events,{admission:"free"},fri).find(x=>x.event.id==="winter-solstice-market").event.parking,/\$10/);
+assert.equal(pickSessions(events,{venue:"The Orion Amphitheater"},fri).length,4);
+assert.equal(pickSessions(events,{venue:"The Orion Amphitheater"},new Date("2027-01-01T19:00:00Z")).length,0);
+console.log("6 event collection and venue assertions passed");

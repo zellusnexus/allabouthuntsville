@@ -113,7 +113,7 @@ def build_index(all_pages):
 def build_sitemap(all_pages, base):
     prefix = base.rstrip("/") + "/"
     urls = [prefix + path_url(x) for x in sorted(all_pages)
-            if x not in ("search/index.html", "404.html") and (not x.startswith("events/") or x=="events/index.html")]
+            if x not in ("search/index.html", "404.html") and (not x.startswith("events/") or x in ("events/index.html","events/today/index.html","events/weekend/index.html","events/free/index.html","events/orion/index.html"))]
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
 
 def main():

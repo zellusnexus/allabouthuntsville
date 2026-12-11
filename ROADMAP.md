@@ -8,6 +8,7 @@ This is the implementation checklist for All About Huntsville & Madison County. 
 - [x] Public contribution guidance and device-only draft downloads for listings, corrections, and events; editorial review checklist
 - [ ] Directory operations: activate approved private intake, add independently verified listings, and source more cleared photos
 - [x] Calendar launch: organizer-verified sessions, date/city/type/admission filters, shareable URL state, detail pages, calendar downloads and expired dates archive
+- [x] Event discovery: Today, Weekend and Free admission pages, plus an Orion arrival guide tied to the same event data
 - [ ] Calendar operations: source intake, regular refresh and deduplication, corrections, and monitoring for event changes
 - [x] Editorial homepage and Huntsville and Madison guide hubs, with original itineraries, upcoming event highlights, and links from both city directories
 - [x] Browser-side search across listings, guides, and active events; keyboard controls, filters, empty states, and expired-event exclusion
