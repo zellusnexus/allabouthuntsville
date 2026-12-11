@@ -272,6 +272,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/indoor-family/",
+    "title": "Indoor Things to Do with Kids in Huntsville and Madison, AL",
+    "summary": "Four rainy-day family outings: hands-on exhibits at EarlyWorks, the indoor Saturn V Hall, Madison library storytimes, and private escape rooms in Town Madison.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/",
     "title": "Local Directory",
     "summary": "Browse local businesses and places in Huntsville and Madison, Alabama, with links to official sources.",
@@ -453,6 +461,26 @@
     "serviceCities": [],
     "locationLabel": "Madison",
     "keywords": "Outdoors"
+  },
+  {
+    "path": "directory/earlyworks-childrens-museum/",
+    "title": "EarlyWorks Children’s Museum",
+    "summary": "An interactive museum for children, with hands-on science and history exhibits. Check which exhibits and special activities are open on your chosen day.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Arts & learning"
+  },
+  {
+    "path": "directory/escapology-town-madison/",
+    "title": "Escapology in Town Madison",
+    "summary": "The venue advertises private, hour-long escape games and offers Kids Mode for ages 7–14. Check the selected room’s theme and choose Kids Mode where available.",
+    "kind": "Listing",
+    "city": "Madison",
+    "serviceCities": [],
+    "locationLabel": "Madison",
+    "keywords": "Arts & learning"
   },
   {
     "path": "directory/garrison-and-garrison/",
@@ -758,6 +786,16 @@
     "serviceCities": [],
     "locationLabel": "Huntsville",
     "keywords": "Local shops"
+  },
+  {
+    "path": "directory/space-and-rocket-center/",
+    "title": "U.S. Space & Rocket Center",
+    "summary": "The Davidson Center’s Saturn V Hall is an indoor stop for a space-focused visit. The museum’s day planner distinguishes included exhibits from optional experiences.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Arts & learning"
   },
   {
     "path": "directory/wilson-garage-door/",

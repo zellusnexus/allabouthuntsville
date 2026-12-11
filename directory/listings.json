@@ -75,6 +75,24 @@
     "source_label": "Visit City of Madison"
   },
   {
+    "slug": "earlyworks-childrens-museum",
+    "name": "EarlyWorks Children’s Museum",
+    "category": "Arts & learning",
+    "visit_city": "Huntsville",
+    "summary": "An interactive museum for children, with hands-on science and history exhibits. Check which exhibits and special activities are open on your chosen day.",
+    "source": "https://earlyworks.com/earlyworks-childrens-museum/",
+    "source_label": "Visit the official site"
+  },
+  {
+    "slug": "escapology-town-madison",
+    "name": "Escapology in Town Madison",
+    "category": "Arts & learning",
+    "visit_city": "Madison",
+    "summary": "The venue advertises private, hour-long escape games and offers Kids Mode for ages 7–14. Check the selected room’s theme and choose Kids Mode where available.",
+    "source": "https://www.escapology.com/en/madison-al",
+    "source_label": "Visit the official site"
+  },
+  {
     "slug": "garrison-and-garrison",
     "name": "Garrison & Garrison",
     "category": "Home services",
@@ -354,6 +372,15 @@
     "summary": "A Huntsville bicycle shop offering bike sales and service. Use the shop’s site to check workshop services and business hours.",
     "source": "https://www.trailheadinc.net/",
     "source_label": "Visit Trailhead"
+  },
+  {
+    "slug": "space-and-rocket-center",
+    "name": "U.S. Space & Rocket Center",
+    "category": "Arts & learning",
+    "visit_city": "Huntsville",
+    "summary": "The Davidson Center’s Saturn V Hall is an indoor stop for a space-focused visit. The museum’s day planner distinguishes included exhibits from optional experiences.",
+    "source": "https://rocketcenter.com/plan-your-day/",
+    "source_label": "Visit the official site"
   },
   {
     "slug": "wilson-garage-door",

@@ -570,6 +570,102 @@
           "Garage door repair and installation"
         ]
       ]
+    },
+    {
+      "slug": "indoor-family",
+      "title": "Indoor Things to Do with Kids in Huntsville and Madison, AL",
+      "h1": "Indoor family outings in Huntsville and Madison",
+      "desc": "Four rainy-day family outings: hands-on exhibits at EarlyWorks, the indoor Saturn V Hall, Madison library storytimes, and private escape rooms in Town Madison.",
+      "lead": "Start with the sort of outing that fits your family. Younger kids can explore hands-on exhibits or head to storytime. For a longer indoor visit, see the Saturn V, or reserve a group puzzle in Town Madison.",
+      "intro": "Four ways to spend a rainy afternoon",
+      "kicker": "Family outings",
+      "parent": [
+        "arts-learning",
+        "All arts and learning"
+      ],
+      "comparison_only": true,
+      "picks": [
+        [
+          "earlyworks-childrens-museum",
+          "EarlyWorks Children’s Museum",
+          "Hands-on play and exhibits",
+          "Huntsville",
+          "An interactive museum for children, with hands-on science and history exhibits. Check which exhibits and special activities are open on your chosen day.",
+          [
+            [
+              "earlyworks-childrens-museum",
+              "Plan a visit to EarlyWorks Children’s Museum"
+            ]
+          ]
+        ],
+        [
+          "space-and-rocket-center",
+          "U.S. Space & Rocket Center",
+          "Space history and the indoor Saturn V Hall",
+          "Huntsville",
+          "The Davidson Center’s Saturn V Hall is an indoor stop for a space-focused visit. The museum’s day planner distinguishes included exhibits from optional experiences.",
+          [
+            [
+              "space-and-rocket-center",
+              "Plan a visit to U.S. Space & Rocket Center"
+            ]
+          ]
+        ],
+        [
+          "madison-library",
+          "Madison Public Library",
+          "Storytime or a quieter book stop",
+          "Madison",
+          "Choose the library for books or use the branch calendar to plan around a storytime. Check the specific listing for the intended ages, time and any registration.",
+          [
+            [
+              "madison-library",
+              "Plan a visit to Madison Public Library"
+            ]
+          ]
+        ],
+        [
+          "escapology-town-madison",
+          "Escapology in Town Madison",
+          "A private team puzzle with a reserved start time",
+          "Madison",
+          "The venue advertises private, hour-long escape games and offers Kids Mode for ages 7–14. Check the selected room’s theme and choose Kids Mode where available.",
+          [
+            [
+              "escapology-town-madison",
+              "Plan a visit to Escapology in Town Madison"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "What can we do indoors with a preschooler?",
+          "Check EarlyWorks for hands-on exhibits or the Madison Public Library calendar for a storytime that matches your child’s age. They are different kinds of visits, so check hours and the program before leaving."
+        ],
+        [
+          "Where can we see the Saturn V indoors?",
+          "Start with the Davidson Center at the U.S. Space & Rocket Center. Check the museum’s day planner for included exhibits and any additional tickets you want."
+        ],
+        [
+          "Which outing should we book ahead?",
+          "Choose a start time if you’re doing an escape room. For a museum add-on or a library program, follow the specific ticket or registration instructions."
+        ],
+        [
+          "Is Kids Mode the same as the venue’s age rule?",
+          "No. Escapology Madison describes Kids Mode as a format for ages 7–14. The venue separately says children 12 and younger must be accompanied by an adult."
+        ]
+      ],
+      "illustration": [
+        "../../assets/indoor-family.svg",
+        "Original book, exhibit and puzzle illustration, not a venue photo."
+      ],
+      "related": [
+        [
+          "outdoors",
+          "Outdoor places for clear weather"
+        ]
+      ]
     }
   ]
 }
