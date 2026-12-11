@@ -12,8 +12,8 @@ const eventCalendar = (() => {
   if(f.date==="week")return e.day>=today&&e.day<=shift(today,6);
   if(f.date==="weekend"){
     const weekday=new Date(today+"T12:00:00Z").getUTCDay();
-    const sat=shift(today,weekday===0?-1:(6-weekday));
-    return e.day>=sat&&e.day<=shift(sat,1);
+    const fri=shift(today,weekday===0?-2:weekday===6?-1:(5-weekday));
+    return e.day>=fri&&e.day<=shift(fri,2);
   }
   return true;
  }
@@ -27,6 +27,7 @@ if(typeof document!=="undefined"){
   function readUrl(){const p=new URLSearchParams(location.search);for(const n of names){const e=form.elements[n],v=p.get(n)||"";e.value=[...e.options].some(x=>x.value===v)?v:"";}}
   function draw(save){const f=Object.fromEntries(names.map(n=>[n,form.elements[n].value]));const now=new Date();let count=0;
    for(const c of cards){c.hidden=!eventCalendar.match(c.dataset,f,now);if(!c.hidden)count++;}
+   document.querySelector("#calendar-heading").textContent=f.date==="past"?"Past dates":"Upcoming dates";
    status.textContent=count?count+(count===1?" date":" dates")+(f.date==="past"?" in the archive":" found"):"No dates match. Try another filter or choose Past dates.";
    if(save){const url=new URL(location.href);for(const n of names){if(f[n])url.searchParams.set(n,f[n]);else url.searchParams.delete(n);}history.replaceState(null,"",url);}
   }
