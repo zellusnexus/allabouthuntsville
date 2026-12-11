@@ -173,6 +173,105 @@
         }
       ],
       "venueGuide": "orion"
+    },
+    {
+      "id": "big-spring-jingle",
+      "name": "Big Spring Jingle",
+      "city": "Huntsville",
+      "kind": "Holiday",
+      "venue": [
+        "Big Spring Park",
+        "200 Church Street, Huntsville, AL 35801"
+      ],
+      "venueGuide": "big-spring-park",
+      "admission": "free",
+      "source": "https://www.huntsvilleal.gov/city-calendar-event/big-spring-jingle/",
+      "summary": "Huntsville Parks & Recreation hosts a Friday evening holiday gathering at Big Spring Park.",
+      "tip": "Check the city’s event page and nearby street notices before choosing where to park.",
+      "times": [
+        {
+          "localDate": "2026-12-18",
+          "start": "2026-12-18T17:00:00-06:00",
+          "end": "2026-12-18T20:00:00-06:00",
+          "id": "session-1",
+          "uid": "big-spring-jingle-1@zellusnexus.github.io",
+          "sequence": 0
+        }
+      ]
+    },
+    {
+      "id": "burritt-sanders-family-matinee",
+      "name": "Sanders Family Christmas Play at Burritt",
+      "city": "Huntsville",
+      "kind": "Holiday",
+      "venue": [
+        "Burritt on the Mountain",
+        "3101 Burritt Drive SE, Huntsville, AL 35801"
+      ],
+      "venueGuide": "burritt-on-the-mountain",
+      "admission": "paid",
+      "source": "https://burrittonthemountain.com/event/2026-sanders-family-christmas-play-december-20th-230pm/",
+      "summary": "A Sunday matinee in Burritt’s Old Country Church, presented with Southern Rogue Theatre Company.",
+      "tip": "This listing is for the Sunday matinee only. The organizer lists $30 tickets; check remaining availability before visiting.",
+      "times": [
+        {
+          "localDate": "2026-12-20",
+          "start": "2026-12-20T14:30:00-06:00",
+          "end": "2026-12-20T17:00:00-06:00",
+          "id": "session-1",
+          "uid": "burritt-sanders-family-matinee-1@zellusnexus.github.io",
+          "sequence": 0
+        }
+      ]
+    },
+    {
+      "id": "stitch-in-time-book-club",
+      "name": "A Stitch in Time Book Club",
+      "city": "Huntsville",
+      "kind": "Library",
+      "venue": [
+        "Downtown Huntsville Library",
+        "915 Monroe Street SW, Huntsville, AL 35801"
+      ],
+      "admission": "unknown",
+      "source": "https://events.hmcpl.org/index.php/event/2026-12-19/stitch-time-book-club",
+      "summary": "The downtown library group discusses The Book Club for Troublesome Women by Marie Bostwick.",
+      "tip": "Check the library’s event listing for the meeting room and participation details.",
+      "times": [
+        {
+          "localDate": "2026-12-19",
+          "start": "2026-12-19T14:00:00-06:00",
+          "end": "2026-12-19T15:30:00-06:00",
+          "id": "session-1",
+          "uid": "stitch-in-time-book-club-1@zellusnexus.github.io",
+          "sequence": 0
+        }
+      ]
+    },
+    {
+      "id": "madison-holiday-crafts",
+      "name": "Holiday Crafts at Madison Public Library",
+      "city": "Madison",
+      "kind": "Library",
+      "venue": [
+        "Madison Public Library",
+        "142 Plaza Boulevard, Madison, AL 35758"
+      ],
+      "profile": "madison-library",
+      "admission": "unknown",
+      "source": "https://events.hmcpl.org/index.php/event/2026-12-17/holidays-crafts",
+      "summary": "A Thursday holiday craft program at the Madison branch, listed for school-age children.",
+      "tip": "The library lists ages 6–12. Check the event page for details before taking your group.",
+      "times": [
+        {
+          "localDate": "2026-12-17",
+          "start": "2026-12-17T16:00:00-06:00",
+          "end": "2026-12-17T17:00:00-06:00",
+          "id": "session-1",
+          "uid": "madison-holiday-crafts-1@zellusnexus.github.io",
+          "sequence": 0
+        }
+      ]
     }
   ]
 }

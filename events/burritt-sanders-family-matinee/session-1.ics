@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:burritt-sanders-family-matinee-1@zellusnexus.github.io
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTART:20261220T203000Z
+DTEND:20261220T230000Z
+SUMMARY:Sanders Family Christmas Play at Burritt
+DESCRIPTION:This listing is for the Sunday matinee only. The organizer list
+ s $30 tickets\; check remaining availability before visiting.\nOrganizer: 
+ https://burrittonthemountain.com/event/2026-sanders-family-christmas-play-
+ december-20th-230pm/
+LOCATION:Burritt on the Mountain\, 3101 Burritt Drive SE\, Huntsville\, AL 
+ 35801
+URL:https://zellusnexus.github.io/allabouthuntsville/events/burritt-sanders
+ -family-matinee/
+END:VEVENT
+END:VCALENDAR

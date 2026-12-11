@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//All About Huntsville and Madison County//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:stitch-in-time-book-club-1@zellusnexus.github.io
+DTSTAMP:20261211T000000Z
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTART:20261219T200000Z
+DTEND:20261219T213000Z
+SUMMARY:A Stitch in Time Book Club
+DESCRIPTION:Check the library’s event listing for the meeting room and pa
+ rticipation details.\nOrganizer: https://events.hmcpl.org/index.php/event/
+ 2026-12-19/stitch-time-book-club
+LOCATION:Downtown Huntsville Library\, 915 Monroe Street SW\, Huntsville\, 
+ AL 35801
+URL:https://zellusnexus.github.io/allabouthuntsville/events/stitch-in-time-
+ book-club/
+END:VEVENT
+END:VCALENDAR

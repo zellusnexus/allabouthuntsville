@@ -8,7 +8,7 @@ assert.deepEqual([...new Set(visible({date:"weekend"},"2026-12-11T20:00:00Z").ma
 assert.equal(visible({date:"weekend"},"2026-12-12T04:00:00Z").some(e=>e.day==="2026-12-11"),false);
 assert.equal(visible({date:"weekend",admission:"free"},"2026-12-14T17:00:00Z").some(e=>e.id==="winter-solstice-market"),true);
 assert.equal(visible({date:"weekend"},"2026-12-13T15:00:00Z").length,1);
-assert.equal(visible({date:"past"},"2027-01-01T12:00:00Z").length,8);
+assert.equal(visible({date:"past"},"2027-01-01T12:00:00Z").length,values.length);
 assert.equal(visible({},"2027-01-01T12:00:00Z").length,0);
 assert.equal(localDay(new Date("2027-03-14T05:59:00Z")),"2027-03-13");
 assert.equal(localDay(new Date("2027-03-14T06:01:00Z")),"2027-03-14");
