@@ -466,6 +466,110 @@
           "Garage door repair and installation"
         ]
       ]
+    },
+    {
+      "slug": "glass-shower-doors",
+      "title": "Glass & Shower Doors in Huntsville and Madison, AL",
+      "h1": "Glass and shower-door services in Huntsville and Madison",
+      "desc": "Compare four local glass companies for custom shower enclosures, insulated window panes, tabletop glass, and commercial storefront glazing.",
+      "lead": "A new shower enclosure, moisture between window panes, and a storefront project are different jobs. These four local glass companies give you a place to start based on what you need done.",
+      "intro": "Choose the right type of glass service",
+      "kicker": "Home services directory",
+      "parent": [
+        "home-services",
+        "All home services"
+      ],
+      "comparison_only": true,
+      "picks": [
+        [
+          "north-alabama-glass",
+          "North Alabama Glass",
+          "Shower enclosures",
+          "Madison & Huntsville locations",
+          "Compare framed and frameless enclosures, sliding options and hardware finishes with North Alabama Glass. The Madison and Huntsville shops are two locations of the same company.",
+          [
+            [
+              "north-alabama-glass-madison",
+              "Madison location"
+            ],
+            [
+              "huntsville-glass",
+              "Huntsville retail store"
+            ]
+          ]
+        ],
+        [
+          "glass-doctor-huntsville",
+          "Glass Doctor of Huntsville",
+          "Fogged or cracked window panes",
+          "Huntsville",
+          "The Huntsville team lists residential window glass repair and replacement. Its Madison page describes replacing a failed insulated glass unit when the existing frame can take the new unit.",
+          [
+            [
+              "glass-doctor-huntsville",
+              "See service details for Glass Doctor of Huntsville"
+            ]
+          ]
+        ],
+        [
+          "mcneese-glass",
+          "McNeese Glass Co",
+          "Cut-to-size tabletop and cabinet glass",
+          "Huntsville",
+          "The custom glass service lists tabletops, shelves and cabinet-door inserts. Ask which measurements or templates the shop needs for your piece.",
+          [
+            [
+              "mcneese-glass",
+              "See service details for McNeese Glass Co"
+            ]
+          ]
+        ],
+        [
+          "quality-glass",
+          "Quality Glass Co",
+          "Commercial storefronts and curtain walls",
+          "Huntsville",
+          "Quality Glass lists commercial storefront and curtain-wall installation. Describe whether the work is a tenant build-out, new construction or an existing system that needs an assessment.",
+          [
+            [
+              "quality-glass",
+              "See service details for Quality Glass Co"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "What should I ask about a hinged versus sliding shower door?",
+          "A hinged door needs swing clearance. Tell the installer where the nearby vanity, wall and toilet are, and ask what works for your opening."
+        ],
+        [
+          "Does a fogged double-pane window need a whole new frame?",
+          "Not always. Ask whether the provider can replace the sealed glass unit in your existing frame and what damage would make full replacement necessary."
+        ],
+        [
+          "Where can I get glass cut for a table or cabinet?",
+          "McNeese publishes a custom glass service for those items. Ask whether the job requires a template and what edge options are available."
+        ],
+        [
+          "Are Huntsville Glass and North Alabama Glass separate companies?",
+          "No. Huntsville Glass identifies itself as North Alabama Glass’s Huntsville retail store. This guide lists their Madison and Huntsville locations together."
+        ]
+      ],
+      "illustration": [
+        "../../assets/glass-services.svg",
+        "Original illustration of a shower panel and window, not a business photo."
+      ],
+      "related": [
+        [
+          "hvac",
+          "Heating and cooling services"
+        ],
+        [
+          "garage-doors",
+          "Garage door repair and installation"
+        ]
+      ]
     }
   ]
 }

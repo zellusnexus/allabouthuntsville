@@ -224,6 +224,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/glass-shower-doors/",
+    "title": "Glass & Shower Doors in Huntsville and Madison, AL",
+    "summary": "Compare four local glass companies for custom shower enclosures, insulated window panes, tabletop glass, and commercial storefront glazing.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/health-wellness/",
     "title": "Health & Wellness in Huntsville and Madison",
     "summary": "Find a dental office, public health contact, or recreation program, with verified local details.",
@@ -432,6 +440,14 @@
     "keywords": "Home services"
   },
   {
+    "path": "directory/glass-doctor-huntsville/",
+    "title": "Glass Doctor of Huntsville",
+    "summary": "The Huntsville team lists residential window glass repair and replacement. Its Madison page describes replacing a failed insulated glass unit when the existing frame can take the new unit.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
     "path": "directory/good-company-south/",
     "title": "Good Company Cafe in South Huntsville",
     "summary": "A South Huntsville cafe for brunch or coffee.",
@@ -544,12 +560,28 @@
     "keywords": "Arts & learning"
   },
   {
+    "path": "directory/mcneese-glass/",
+    "title": "McNeese Glass Co",
+    "summary": "The custom glass service lists tabletops, shelves and cabinet-door inserts. Ask which measurements or templates the shop needs for your piece.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
     "path": "directory/moes-town-madison/",
     "title": "Moe’s Original BBQ in Town Madison",
     "summary": "A barbecue restaurant in Town Madison with its own menu and ordering page.",
     "kind": "Listing",
     "city": "Madison",
     "keywords": "Food & drink"
+  },
+  {
+    "path": "directory/north-alabama-glass-madison/",
+    "title": "North Alabama Glass in Madison",
+    "summary": "Compare framed and frameless enclosures, sliding options and hardware finishes with North Alabama Glass. The Madison and Huntsville shops are two locations of the same company.",
+    "kind": "Listing",
+    "city": "Madison",
+    "keywords": "Home services"
   },
   {
     "path": "directory/old-black-bear/",
@@ -563,6 +595,14 @@
     "path": "directory/precision-garage-door/",
     "title": "Precision Garage Door Service",
     "summary": "Garage-door opener repair and replacement, including battery-backup options.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
+    "path": "directory/quality-glass/",
+    "title": "Quality Glass Co",
+    "summary": "Quality Glass lists commercial storefront and curtain-wall installation. Describe whether the work is a tenant build-out, new construction or an existing system that needs an assessment.",
     "kind": "Listing",
     "city": "Huntsville",
     "keywords": "Home services"
