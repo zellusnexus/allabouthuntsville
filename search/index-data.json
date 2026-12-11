@@ -232,6 +232,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/hvac/",
+    "title": "Heating & Cooling in Huntsville and Madison, AL",
+    "summary": "Compare four HVAC providers for heat pump repair, ductless mini-splits, duct testing and commercial heating and cooling in Huntsville and Madison, Alabama.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/home-services/",
     "title": "Home Services in Huntsville and Madison",
     "summary": "Choose the right type of home service, compare verified local businesses and find their contact details.",
@@ -376,6 +384,14 @@
     "keywords": "Local shops"
   },
   {
+    "path": "directory/blake-brothers/",
+    "title": "Blake Brothers",
+    "summary": "Blake Brothers lists duct testing and sealing in both cities. Ask whether the visit includes a leakage check and how the findings will be explained.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
+  },
+  {
     "path": "directory/canadian-bakin/",
     "title": "Canadian Bakin",
     "summary": "A Church Street bakery for bagels and breakfast sandwiches with your coffee.",
@@ -406,6 +422,14 @@
     "kind": "Listing",
     "city": "Madison",
     "keywords": "Outdoors"
+  },
+  {
+    "path": "directory/garrison-and-garrison/",
+    "title": "Garrison & Garrison",
+    "summary": "The company lists both heat pump repair and replacement. Share the model and when the problem occurs so the team can discuss a service visit.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
   },
   {
     "path": "directory/good-company-south/",
@@ -582,6 +606,14 @@
     "kind": "Listing",
     "city": "Huntsville",
     "keywords": "Local shops"
+  },
+  {
+    "path": "directory/thomas-service-company/",
+    "title": "Thomas Service Company",
+    "summary": "Thomas has a separate commercial HVAC service for repairs, replacement and maintenance. Ask about the equipment at your property and access requirements.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "keywords": "Home services"
   },
   {
     "path": "directory/trailhead/",

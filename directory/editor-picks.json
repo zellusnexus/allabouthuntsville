@@ -370,6 +370,102 @@
         "../../assets/garage-door-services.svg",
         "Original home-services illustration, not a company photo."
       ]
+    },
+    {
+      "slug": "hvac",
+      "title": "Heating & Cooling in Huntsville and Madison, AL | HVAC Comparison",
+      "h1": "Heating and cooling services in Huntsville and Madison",
+      "desc": "Compare four HVAC providers for heat pump repair, ductless mini-splits, duct testing and commercial heating and cooling in Huntsville and Madison, Alabama.",
+      "lead": "A heat pump that stops heating, an addition without ducts and uneven airflow call for different questions. Compare four Huntsville and Madison area providers by the services they publish, then contact the business directly to confirm coverage and availability.",
+      "intro": "Choose by the heating or cooling job",
+      "kicker": "Home services directory",
+      "parent": [
+        "home-services",
+        "All home services"
+      ],
+      "comparison_only": true,
+      "picks": [
+        [
+          "conditioned-air-solutions",
+          "Conditioned Air Solutions",
+          "Heating or cooling an addition without extending ducts",
+          "Huntsville & Madison service area",
+          "The company publishes a ductless mini-split installation and replacement service. Ask whether a single-room unit or a multi-zone layout is appropriate.",
+          [
+            [
+              "conditioned-air-solutions",
+              "See service details for Conditioned Air Solutions"
+            ]
+          ]
+        ],
+        [
+          "garrison-and-garrison",
+          "Garrison & Garrison",
+          "Repairing or replacing an existing heat pump",
+          "Huntsville & Madison service area",
+          "The company lists both heat pump repair and replacement. Share the model and when the problem occurs so the team can discuss a service visit.",
+          [
+            [
+              "garrison-and-garrison",
+              "See service details for Garrison & Garrison"
+            ]
+          ]
+        ],
+        [
+          "blake-brothers",
+          "Blake Brothers",
+          "Checking ducts when rooms get uneven airflow",
+          "Huntsville & Madison service area",
+          "Blake Brothers lists duct testing and sealing in both cities. Ask whether the visit includes a leakage check and how the findings will be explained.",
+          [
+            [
+              "blake-brothers",
+              "See service details for Blake Brothers"
+            ]
+          ]
+        ],
+        [
+          "thomas-service-company",
+          "Thomas Service Company",
+          "HVAC for a commercial building",
+          "Huntsville & Madison service area",
+          "Thomas has a separate commercial HVAC service for repairs, replacement and maintenance. Ask about the equipment at your property and access requirements.",
+          [
+            [
+              "thomas-service-company",
+              "See service details for Thomas Service Company"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Who offers ductless mini-split installation?",
+          "Conditioned Air Solutions lists installation and replacement. Tell the provider whether you’re conditioning one room or several, and whether the home already has ductwork."
+        ],
+        [
+          "Can uneven temperatures mean a duct problem?",
+          "They can have several causes. Ask whether the visit can distinguish a duct issue from an equipment, thermostat or airflow issue before you agree to a repair."
+        ],
+        [
+          "What should I ask when comparing HVAC quotes?",
+          "Ask about the diagnostic fee, what the quote includes and whether it covers any proposed ductwork, controls or electrical work. Confirm warranty terms and what is excluded in writing."
+        ],
+        [
+          "Does the directory book service for me?",
+          "No. The profiles link to the providers. Contact the company to confirm your address, equipment, availability and pricing."
+        ]
+      ],
+      "illustration": [
+        "../../assets/garage-door-services.svg",
+        "Original home-services illustration, not a business photo."
+      ],
+      "related": [
+        [
+          "garage-doors",
+          "Garage door repair and installation"
+        ]
+      ]
     }
   ]
 }
