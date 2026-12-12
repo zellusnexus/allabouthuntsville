@@ -403,5 +403,230 @@
     "summary": "Commercial rolling garage doors and loading dock equipment from a Huntsville provider.",
     "source": "https://www.wilsongaragedoor.com/",
     "source_label": "Visit Wilson Garage Door"
+  },
+  {
+    "slug": "earth-and-stone",
+    "name": "Earth and Stone Wood Fired Pizza",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "Wood-fired pizza inside Yellowhammer Brewing on Clinton Avenue West.",
+    "source": "https://earthandstonepizza.com/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Navigate to Yellowhammer Brewing; the pizzeria is in its main taproom, not a separate stop on the block.",
+      "address": "2600 Clinton Avenue West, Huntsville, AL",
+      "phone": "256-489-9539",
+      "details": [
+        "Taproom location",
+        "https://www.yellowhammerbrewery.com/earth-stone-pizza"
+      ],
+      "art": "pizza"
+    }
+  },
+  {
+    "slug": "big-eds-pizza",
+    "name": "Big Ed’s Pizza",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "Hand-tossed pizzas and calzones on Pratt Avenue, with dough and sauce made in-house.",
+    "source": "https://www.bigedspizza.com/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Compare the calzones and pizza sizes on the restaurant’s menu before ordering for a group.",
+      "address": "255 Pratt Avenue NE, Huntsville, AL",
+      "phone": "256-489-3374",
+      "art": "pizza"
+    }
+  },
+  {
+    "slug": "valentinas-pizzeria",
+    "name": "Valentina’s Pizzeria & Wine Bar",
+    "category": "Food & drink",
+    "visit_city": "Madison",
+    "summary": "A pizzeria and wine bar with reservations and online ordering on Huntsville Brownsferry Road.",
+    "source": "https://valentinaspizzeria.com/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Use the reservation link if you want to sit down; use the separate online-ordering link for pickup.",
+      "address": "25783 Huntsville Brownsferry Road, Madison, AL 35756",
+      "phone": "256-325-2240",
+      "art": "pizza"
+    }
+  },
+  {
+    "slug": "venice-pizza",
+    "name": "Venice Pizza",
+    "category": "Food & drink",
+    "visit_city": "Huntsville",
+    "summary": "Stone-deck pizza, calzones and pasta on Old Madison Pike.",
+    "source": "https://venicepizzahsv.com/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "If ordering for a group, the same menu has pasta and sandwiches for anyone who wants something other than pizza.",
+      "address": "6610 Old Madison Pike, Huntsville, AL 35806",
+      "phone": "256-270-8584",
+      "art": "pizza"
+    }
+  },
+  {
+    "slug": "scott-plumbing",
+    "name": "Scott Plumbing",
+    "category": "Home services",
+    "visit_city": null,
+    "summary": "Residential plumbing services including water heaters, fixtures and repiping in Huntsville and Madison.",
+    "source": "https://scottplumbing.biz/services/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "For a water-heater call, have the heater type and model handy if you can read the label safely. Ask whether the appointment covers diagnosis as well as a replacement estimate.",
+      "phone": "256-701-6181",
+      "details": [
+        "Madison service details",
+        "https://scottplumbing.biz/madison-plumber/"
+      ],
+      "art": "plumbing"
+    },
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ]
+  },
+  {
+    "slug": "bc-plumbing",
+    "name": "B&C Plumbing",
+    "category": "Home services",
+    "visit_city": null,
+    "summary": "Residential and commercial plumbing, from line work and drain cleaning to plumbing for remodels.",
+    "source": "https://bcplumbinghsv.com/services/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Tell the company whether the job is for an existing home, a commercial property or a remodel so it can confirm the right service.",
+      "phone": "256-382-0825",
+      "art": "plumbing"
+    },
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ]
+  },
+  {
+    "slug": "hiller-plumbing",
+    "name": "Hiller Plumbing, Heating, Cooling & Electrical",
+    "category": "Home services",
+    "visit_city": null,
+    "summary": "Regional provider listing drain cleaning, pipe work and water-heater service from its local branch.",
+    "source": "https://happyhiller.com/locations/huntsville/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "When booking from the branch page, choose plumbing rather than HVAC or electrical and confirm availability for your ZIP code.",
+      "phone": "256-539-2167",
+      "art": "plumbing"
+    },
+    "service_cities": [
+      "Huntsville",
+      "Madison"
+    ]
+  },
+  {
+    "slug": "blue-apple-books",
+    "name": "Blue Apple Books",
+    "category": "Local shops",
+    "visit_city": "Madison",
+    "summary": "An independent bookstore next to its sister home-goods shop South & Pine on Main Street.",
+    "source": "https://shopsouthandpine.com/pages/contact-us",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "The two shops share contact information. Check the store site for book selections and current events before a visit.",
+      "address": "14 Main Street, Suites B & C, Madison, AL 35758",
+      "phone": "256-325-1822",
+      "details": [
+        "About the two shops",
+        "https://shopsouthandpine.com/pages/about"
+      ],
+      "art": "books"
+    }
+  },
+  {
+    "slug": "all-in-books",
+    "name": "All In Books",
+    "category": "Local shops",
+    "visit_city": "Madison",
+    "summary": "A used bookstore on Slaughter Road with rotating stock and a book trade-in program.",
+    "source": "https://www.allinbookshsv.com/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Check the shop’s trade-in rules before bringing a box. Call ahead if you’re looking for one particular title.",
+      "address": "1689 Slaughter Road, Suite A5, Madison, AL 35758",
+      "phone": "256-384-4767",
+      "art": "books"
+    }
+  },
+  {
+    "slug": "booklegger",
+    "name": "Booklegger Used Books",
+    "category": "Local shops",
+    "visit_city": "Huntsville",
+    "summary": "An independent used bookstore on Holmes Avenue in northwest Huntsville.",
+    "source": "https://www.booklegger.net/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "If you’re hunting for a particular edition rather than browsing, ask about the title before making the trip.",
+      "address": "4001 Holmes Avenue NW, Suite A, Huntsville, AL 35816",
+      "phone": "256-469-3043",
+      "details": [
+        "Store contact information",
+        "https://www.booklegger.net/contact"
+      ],
+      "art": "books"
+    }
+  },
+  {
+    "slug": "huntsville-museum-of-art",
+    "name": "Huntsville Museum of Art",
+    "category": "Arts & learning",
+    "visit_city": "Huntsville",
+    "summary": "Rotating art exhibitions next to Big Spring Park, with a collection emphasizing American and Southeastern art.",
+    "source": "https://hsvmuseum.org/visit/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Admission is cashless. If parking in the museum lot, follow the posted registration steps and finish validation at the front desk.",
+      "address": "300 Church Street S, Huntsville, AL 35801",
+      "phone": "256-535-4350",
+      "details": [
+        "Current exhibitions",
+        "https://hsvmuseum.org/art/"
+      ],
+      "art": "art-museum-photo"
+    }
+  },
+  {
+    "slug": "burritt-on-the-mountain",
+    "name": "Burritt on the Mountain",
+    "category": "Arts & learning",
+    "visit_city": "Huntsville",
+    "summary": "A mountaintop museum with a mansion, historic buildings and designated trails.",
+    "source": "https://burrittonthemountain.com/about/location-hours-admission/",
+    "source_label": "Official website",
+    "profile": {
+      "checked": "2026-12-11",
+      "tip": "Most regular admission includes more than the mansion. Check the seasonal schedule, weather and terrain if the outdoor historic park is the main reason for your visit.",
+      "address": "3101 Burritt Drive SE, Huntsville, AL 35801",
+      "phone": "256-536-2882",
+      "details": [
+        "What general admission includes",
+        "https://burrittonthemountain.com/frequently-asked-questions/"
+      ],
+      "art": "museums"
+    }
   }
 ]

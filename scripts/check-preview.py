@@ -49,6 +49,10 @@ def main():
         calendar: "BEGIN:VCALENDAR",
         "not-a-real-page-release-check/nested/": "We couldn’t find that page.",
     }
+    checks["directory/home-services/"] = "Explore this category"
+    checks["directory/blue-apple-books/"] = "14 Main Street"
+    checks["directory/scott-plumbing/"] = 'href="tel:+12567016181"'
+    checks["directory/huntsville-museum-of-art/"] = "CC BY-SA 4.0"
     checks.update({f'directory/{g["slug"]}/': 'class="grid two"' for g in guides})
     with ThreadPoolExecutor(max_workers=3) as workers:
         pending = {path: workers.submit(fetch, base, path, 404 if path.startswith("not-a-real-") else 200)

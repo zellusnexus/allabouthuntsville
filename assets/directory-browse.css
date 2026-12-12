@@ -1,0 +1,35 @@
+/* Responsive directory components for the index, guide and detail pages. */
+.dir-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;border:0;margin:.75rem 0 0;padding:0}
+.dir-grid .entry{border:1px solid #d4c1a8;border-radius:.65rem;display:flex;flex-direction:column;align-items:stretch;gap:.7rem;padding:1rem 1.05rem;background:white;min-width:0}
+.dir-grid .entry:target{outline:3px solid #9a6434;scroll-margin-top:1rem}
+.dir-grid .entry h3{font:700 1.45rem/1.15 Georgia,serif;margin:.35rem 0 .5rem}
+.dir-grid .entry p{margin:.25rem 0}
+.dir-grid .entry .dir-actions{margin-top:auto}
+.dir-grid .entry .dir-address{font-size:.92rem;color:#425466;margin-top:.55rem}
+.dir-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .9rem}
+.dir-actions a{font-weight:730;display:inline-block;padding:.25rem 0}
+.dir-actions .dir-main-action{padding:.4rem .6rem;background:#0f2f4b;color:white;border-radius:.25rem}
+.dir-mast{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0 0}
+.dir-chip{display:inline-block;background:#fffdf6;border:1px solid #a48665;border-radius:2rem;padding:.38rem .72rem;font-weight:700}
+.dir-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.85rem}
+.dir-facts dl,.dir-facts article{border:1px solid #d4c1a8;background:white;padding:1rem 1.15rem;border-radius:.65rem;margin:0;min-width:0}
+.dir-facts dt{font-weight:750}.dir-facts dd{margin:0 0 .75rem}.dir-facts dd:last-child{margin-bottom:0}
+.dir-facts article h2{font-size:1.6rem}.dir-facts article p{margin:.35rem 0}
+.dir-continue{border-top:1px solid #d4c1a8;margin:0 auto;padding:1.5rem 0 2rem}
+.dir-continue h2{font-size:1.65rem;margin:0 0 .35rem}
+.dir-continue p{margin:.2rem 0 .6rem}
+.dir-crumbs{padding-top:.8rem;font-size:.93rem}
+.dir-crumbs a{display:inline;padding:0}
+.dir-detail .hero h1{font-size:clamp(2.3rem,5vw,4.2rem)}
+.dir-detail .hero p{max-width:56ch}
+.dir-detail .hero .dir-chip{color:#0f2f4b}
+.dir-spotlight{margin:1.3rem 0 2.15rem}
+.dir-spotlight h2{margin:0 0 .35rem}
+.dir-spotlight .dir-grid .entry{padding:0;overflow:hidden;gap:0}
+.dir-spotlight img{display:block;width:100%;height:auto;aspect-ratio:2.05;object-fit:cover;background:#f2ecd1}
+.dir-spotlight .entry>div{padding:.9rem 1rem 1.1rem}
+.dir-spotlight .entry .meta{font-size:.83rem}
+.dir-spotlight .entry h3{margin:.2rem 0 .35rem}
+.directory-pick .dir-actions{margin-top:.5rem}
+@media(max-width:42rem){.dir-detail .section{padding:1.45rem 0}.dir-spotlight{margin-bottom:1.5rem}}
+.dir-category-members{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.55rem 1.4rem;padding-left:1.15rem}.dir-category-members small{display:block;color:#425466}

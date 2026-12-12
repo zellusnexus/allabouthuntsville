@@ -4,7 +4,8 @@ from html import escape as e
 import json
 from pathlib import Path
 import re
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlencode
+from site_navigation import apply_navigation
 
 ROOT = Path(__file__).resolve().parents[1]
 CITY = ("Huntsville", "Madison")
@@ -39,6 +40,11 @@ def validate(rows, root=ROOT):
         source = urlsplit(r["source"])
         if source.scheme != "https" or not source.hostname or source.username or source.password:
             raise ValueError(f"{slug}: expected a public HTTPS source")
+        profile = r.get("profile")
+        if profile and profile.get("details"):
+            details = urlsplit(profile["details"][1])
+            if details.scheme != "https" or not details.hostname or details.username or details.password:
+                raise ValueError(f"{slug}: expected a public HTTPS detail link")
         visit = r["visit_city"]
         coverage = r.get("service_cities", [])
         if (r["category"] not in CATEGORIES or visit not in (None, *CITY) or not isinstance(coverage, list)
@@ -64,7 +70,7 @@ def search_record(r):
     return {
         "path": f'directory/{r["slug"]}/', "title": r["name"], "summary": r["summary"], "kind": "Listing",
         "city": r["visit_city"] or "", "serviceCities": r.get("service_cities", []),
-        "locationLabel": place_label(r), "keywords": r["category"],
+        "locationLabel": place_label(r), "keywords": r["category"] + " " + r.get("profile", {}).get("address", ""),
     }
 
 
@@ -75,19 +81,31 @@ def fill(page, key, fragment):
     return page[: page.index(start) + len(start)] + fragment + page[page.index(end):]
 
 
-def card(r):
+def card(r, topics=()):
     name, slug, category = e(r["name"]), e(r["slug"]), e(r["category"])
     cities = e("|".join(places(r)))
-    return (f'<li class="entry" id="{slug}" data-cities="{cities}" data-category="{category}">'
-            f'<div><p class="meta">{e(place_label(r))} · {category}</p><h2><a href="./{slug}/">{name}</a></h2>'
-            f'<p>{e(r["summary"])}</p></div><a href="{e(r["source"])}">{e(r["source_label"])}</a></li>')
+    profile = r.get("profile", {})
+    loc = f'<p class="dir-address">{e(profile["address"])}</p>' if profile.get("address") else ""
+    label = f'<p class="meta">{e(place_label(r))} · {category}</p>'
+    if profile.get("address"):
+        url = "https://www.google.com/maps/dir/?" + urlencode({"api": "1", "destination": profile["address"]})
+        direct = f'<a href="{e(url)}" aria-label="Directions to {name}">Directions</a>'
+    elif profile.get("phone"):
+        phone = profile["phone"]
+        direct = f'<a href="tel:+1{phone.replace("-", "")}" aria-label="Call {name}">Call</a>'
+    else:
+        direct = f'<a href="{e(r["source"])}" aria-label="Official website for {name}">Website</a>'
+    return (f'<li class="entry" id="{slug}" data-cities="{cities}" data-category="{category}" data-topics="{e(" ".join(topics))}">'
+            f'<div>{label}<h3><a href="./{slug}/">{name}</a></h3><p>{e(r["summary"])}</p>{loc}</div>'
+            f'<div class="dir-actions"><a class="dir-main-action" href="./{slug}/" aria-label="Full listing for {name}">Full listing</a>{direct}</div></li>')
+
 
 
 def summary_count(n):
     return f'{n} listing{"s" if n != 1 else ""}'
 
 
-def render_main(page, rows):
+def render_main(page, rows, guides=()):
     city = Counter(c for row in rows for c in places(row))
     category = Counter(r["category"] for r in rows)
 
@@ -99,7 +117,13 @@ def render_main(page, rows):
     page = fill(page, "cities", options(CITY, city, "cities"))
     page = fill(page, "categories", options(CATEGORIES, category, "categories"))
     page = fill(page, "count", f'<p id="filter-status" role="status">{summary_count(len(rows))}</p>')
-    return fill(page, "cards", '\n<ul aria-label="Directory listings">\n' + "\n".join(card(r) for r in rows) + '\n</ul>\n')
+    topics = {r["slug"]: [] for r in rows}
+    for g in guides:
+        for p in g["picks"]:
+            for branch, _ in p[-1]:
+                if branch in topics:
+                    topics[branch].append(g.get("browse_label", g["h1"]))
+    return fill(page, "cards", '\n<ul class="dir-grid" aria-label="Directory listings">\n' + "\n".join(card(r, topics[r["slug"]]) for r in rows) + '\n</ul>\n')
 
 
 def render_city(page, city, rows):
@@ -154,3 +178,37 @@ def render_comparisons(page, guides):
                f'<div class="comparison-grid">{"".join(blocks)}</div></section>')
     return fill(fill(page, "comparison-guides", section), "comparison-jump",
                 '<li><a href="#comparison-guides">Compare local picks</a></li>')
+
+def render_spotlight(page, guides):
+    featured = (("pizza", "pizza"), ("plumbers", "plumbing"), ("bookstores", "books"), ("museums", "museums"))
+    by_slug = {g["slug"]: g for g in guides}
+    cards = []
+    for slug, art in featured:
+        if slug not in by_slug:
+            continue
+        g = by_slug[slug]
+        name = e(g["browse_label"])
+        cards.append(f'<li class="entry"><img src="../assets/directory-{art}.svg" width="480" height="235" alt="">'
+                     f'<div><p class="meta">Four local options</p><h3><a href="./{slug}/">{name}</a></h3>'
+                     f'<p>{e(g["browse_note"])}</p></div></li>')
+    fragment = ('<section class="dir-spotlight" aria-labelledby="spotlight-heading"><h2 id="spotlight-heading">Start with a specialty</h2>'
+                '<p>Compare four options, then open a listing for practical details.</p><ul class="dir-grid">'
+                + "".join(cards) + '</ul></section>') if cards else ""
+    return fill(page, "spotlight", fragment)
+
+
+def render_parent(page, category, slug, guides, rows):
+    matches = [(g["slug"], g.get("browse_label", g["h1"])) for g in guides if g.get("parent", ["food-drink"])[0] == slug]
+    links = "".join(f'<a class="dir-chip" href="../{e(path)}/">{e(label)}</a>' for path,label in sorted(matches, key=lambda x: x[1].casefold()))
+    query = urlencode({"category": category})
+    members = [r for r in rows if r["category"] == category]
+    listing = "".join(f'<li><a href="../{e(r["slug"])}/">{e(r["name"])}</a> <small>{e(place_label(r))}</small></li>' for r in members)
+    territory = f'<ul class="dir-category-members">{listing}</ul>' if members else "<p>No listings in this category yet.</p>"
+    fragment = (f'<section class="wrap dir-continue" aria-labelledby="explore-directory-category"><h2 id="explore-directory-category">Explore this category</h2>'
+                f'<div class="dir-actions">{links}<a href="../?{e(query)}#all-listings">Filter the full directory</a></div>'
+                f'<h3>{e(category)} listings ({len(members)})</h3>{territory}</section>')
+    if "assets/directory-browse.css" not in page:
+        page = page.replace("</head>", '<link rel="stylesheet" href="../../assets/directory-browse.css"></head>', 1)
+    if "<!-- directory:parent-browse:start -->" not in page:
+        page = page.replace("</main>", '<!-- directory:parent-browse:start --><!-- directory:parent-browse:end --></main>', 1)
+    return apply_navigation(fill(page, "parent-browse", fragment), Path("directory")/slug/"index.html")

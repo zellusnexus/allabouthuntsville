@@ -7,6 +7,8 @@ import json
 from pathlib import Path
 import re
 from site_navigation import apply_navigation
+from directory_records import read_records
+from directory_profiles import directions, tel
 
 ROOT=Path(__file__).resolve().parents[1]
 VALID=re.compile(r"^[a-z0-9][a-z0-9-]*$")
@@ -15,6 +17,7 @@ def e(v):
 
 def generate(data):
     local_date=date.fromisoformat(data["verified"])
+    records={r["slug"]:r for r in read_records()}
     result={}
     for g in data["guides"]:
         slug=g["slug"]
@@ -35,10 +38,20 @@ def generate(data):
                     raise ValueError(f"{slug}: duplicate or missing profile {branch}")
                 all_branches.add(branch)
                 actions.append(f'<li><a href="../{branch}/">{e(label)}</a></li>')
+            shortcuts=""
+            if len(branches)==1 and branches[0][0] in records:
+                row=records[branches[0][0]]
+                profile=row.get("profile",{})
+                shortcuts=f'<a href="{e(row["source"])}">Official website</a>'
+                if profile.get("address"):
+                    shortcuts+=f'<a href="{e(directions(profile["address"]))}">Directions</a>'
+                elif profile.get("phone"):
+                    shortcuts+=f'<a href="{tel(profile["phone"])}">Call</a>'
+                shortcuts=f'<div class="dir-actions">{shortcuts}</div>'
             disclosure=disclosures.get(brand)
             featured=" client-pick" if disclosure else ""
             notice=f'<p class="pick-disclosure">{e(disclosure)}</p>' if disclosure else ""
-            cards.append(f'<article class="card directory-pick{featured}" data-business="{e(brand)}">{notice}<p class="meta">{e(area)} · {e(occasion)}</p><h3>{e(name)}</h3><p>{e(reason)}</p><ul>{"".join(actions)}</ul></article>')
+            cards.append(f'<article class="card directory-pick{featured}" data-business="{e(brand)}">{notice}<p class="meta">{e(area)} · {e(occasion)}</p><h3>{e(name)}</h3><p>{e(reason)}</p><ul>{"".join(actions)}</ul>{shortcuts}</article>')
         faqs="".join(f'<details class="card"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q,a in g["faqs"])
         related="".join(f'<a href="../{e(path)}/">{e(label)}</a>' for path,label in g.get("related",[]))
         image=""
@@ -64,7 +77,7 @@ def generate(data):
         doc=(
             '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<meta name="description" content="{e(g["desc"])}"><title>{e(g["title"])} | All About Huntsville &amp; Madison County</title>'
-            '<link rel="stylesheet" href="../../assets/editorial.css"><style>.pick-links{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:1rem 0}.pick-links a{font-weight:700}.pick-faq{display:grid;gap:.55rem}.pick-faq summary{cursor:pointer;font-weight:740}.client-pick{border:2px solid #c49a6c}.pick-disclosure{border-bottom:1px solid #d4c1a8;padding-bottom:.55rem;font-weight:750}.directory-pick ul{padding-left:1.2rem}.directory-pick li+li{margin-top:.4rem}</style></head>'
+            '<link rel="stylesheet" href="../../assets/editorial.css"><link rel="stylesheet" href="../../assets/directory-browse.css"><style>.pick-links{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:1rem 0}.pick-links a{font-weight:700}.pick-faq{display:grid;gap:.55rem}.pick-faq summary{cursor:pointer;font-weight:740}.client-pick{border:2px solid #c49a6c}.pick-disclosure{border-bottom:1px solid #d4c1a8;padding-bottom:.55rem;font-weight:750}.directory-pick ul{padding-left:1.2rem}.directory-pick li+li{margin-top:.4rem}</style></head>'
             '<body><a class="skip" href="#main">Skip to content</a><header>Local guide</header><main id="main">'
             f'<section class="section band"><div class="wrap"><p class="kicker">{e(kicker)} · Huntsville &amp; Madison, Alabama</p><h1>{e(g["h1"])}</h1><p>{e(g["lead"])}</p><a class="cta" href="#four-picks">{e(cta)}</a></div></section>'
             f'<section class="section wrap" id="four-picks"><h2>{e(g["intro"])}</h2><div class="grid two">{"".join(cards)}</div>{image}'

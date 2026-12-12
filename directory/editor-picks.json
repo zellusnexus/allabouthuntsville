@@ -789,6 +789,390 @@
       ],
       "browse_label": "Parks, walks & hikes",
       "browse_note": "Short paths, longer greenways and rocky trails."
+    },
+    {
+      "slug": "pizza",
+      "title": "Pizza in Huntsville and Madison, AL",
+      "h1": "Pizza in Huntsville and Madison, AL",
+      "desc": "Compare four local pizza spots by location and how you want to eat: at a taproom, over a reserved dinner, or with a simple pickup order.",
+      "lead": "Compare four local pizza spots by location and how you want to eat: at a taproom, over a reserved dinner, or with a simple pickup order.",
+      "browse_label": "Pizza",
+      "browse_note": "Wood-fired, hand-tossed, wine-bar and stone-deck pizza.",
+      "kicker": "Local directory",
+      "parent": [
+        "food-drink",
+        "All food & drink"
+      ],
+      "intro": "Four places to start",
+      "picks": [
+        [
+          "earth-and-stone",
+          "Earth and Stone",
+          "Wood-fired pizza in a taproom",
+          "West Huntsville",
+          "Find the restaurant inside Yellowhammer Brewing on Clinton Avenue West.",
+          [
+            [
+              "earth-and-stone",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "big-eds-pizza",
+          "Big Ed’s Pizza",
+          "Hand-tossed pies and calzones",
+          "Five Points",
+          "A Pratt Avenue choice when you want scratch-made dough and a menu that includes calzones.",
+          [
+            [
+              "big-eds-pizza",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "valentinas-pizzeria",
+          "Valentina’s Pizzeria & Wine Bar",
+          "A sit-down pizza dinner",
+          "Madison",
+          "The restaurant takes reservations and offers online ordering separately.",
+          [
+            [
+              "valentinas-pizzeria",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "venice-pizza",
+          "Venice Pizza",
+          "Pizza with pasta and sandwich options",
+          "West Huntsville",
+          "Look here if your group wants a stone-deck pie plus a mix of other dishes.",
+          [
+            [
+              "venice-pizza",
+              "Full listing and contact details"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Which pizzeria takes reservations?",
+          "Valentina’s has a reservation link on its website. Check availability for your date before you go."
+        ],
+        [
+          "Are all four in Huntsville?",
+          "Valentina’s is on Huntsville Brownsferry Road in Madison. The other three listings here are in Huntsville."
+        ]
+      ],
+      "related": [
+        [
+          "barbecue",
+          "Barbecue"
+        ],
+        [
+          "coffee-brunch",
+          "Coffee & brunch"
+        ]
+      ],
+      "comparison_only": true,
+      "illustration": [
+        "../../assets/directory-pizza.svg",
+        "Original category illustration."
+      ]
+    },
+    {
+      "slug": "plumbers",
+      "title": "Plumbers serving Huntsville and Madison, AL",
+      "h1": "Plumbers serving Huntsville and Madison, AL",
+      "desc": "Start with the plumbing job: a water heater, a renovation, a clogged drain, or work that needs coordination with heating and cooling.",
+      "lead": "Start with the plumbing job: a water heater, a renovation, a clogged drain, or work that needs coordination with heating and cooling.",
+      "browse_label": "Plumbers",
+      "browse_note": "Compare drain, water-heater, line and remodeling services.",
+      "kicker": "Local directory",
+      "parent": [
+        "home-services",
+        "All home services"
+      ],
+      "intro": "Four companies to compare",
+      "picks": [
+        [
+          "bc-plumbing",
+          "B&C Plumbing",
+          "Remodel or construction plumbing",
+          "Huntsville & Madison service area",
+          "The company publishes separate plumbing services for remodeling, new construction and sewer or water lines.",
+          [
+            [
+              "bc-plumbing",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "scott-plumbing",
+          "Scott Plumbing",
+          "Water heaters and fixtures",
+          "Huntsville & Madison service area",
+          "Compare its water-heater, fixture and repiping services if you are deciding between repair and replacement.",
+          [
+            [
+              "scott-plumbing",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "conditioned-air-solutions",
+          "Conditioned Air Solutions",
+          "Plumbing and related home systems",
+          "Huntsville & Madison service area",
+          "Its local plumbing offerings sit alongside heating, cooling and electrical services. Ask whether separate trades need separate appointments.",
+          [
+            [
+              "conditioned-air-solutions",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "hiller-plumbing",
+          "Hiller",
+          "Drain or pipe diagnostics",
+          "Huntsville & Madison service area",
+          "The local branch lists drain cleaning, pipe work and water-heater options. Confirm dispatch to your ZIP code.",
+          [
+            [
+              "hiller-plumbing",
+              "Full listing and contact details"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "What should I ask before booking?",
+          "Describe what you see, when it started and how many fixtures are affected. Ask about the diagnostic or dispatch fee and what the estimate includes."
+        ],
+        [
+          "Can I visit these businesses without an appointment?",
+          "This page lists service-area providers. Use each site or phone number to request service; don’t assume a dispatch office is open to walk-ins."
+        ]
+      ],
+      "related": [
+        [
+          "hvac",
+          "Heating & cooling"
+        ],
+        [
+          "garage-doors",
+          "Garage door services"
+        ]
+      ],
+      "comparison_only": true,
+      "illustration": [
+        "../../assets/directory-plumbing.svg",
+        "Original category illustration."
+      ]
+    },
+    {
+      "slug": "bookstores",
+      "title": "Independent bookstores in Huntsville and Madison, AL",
+      "h1": "Independent bookstores in Huntsville and Madison, AL",
+      "desc": "Find a new read, browse secondhand shelves, or check a local shop’s book calendar. These four independent bookshops cover both cities.",
+      "lead": "Find a new read, browse secondhand shelves, or check a local shop’s book calendar. These four independent bookshops cover both cities.",
+      "browse_label": "Bookstores",
+      "browse_note": "New releases, used books and trade-in options.",
+      "kicker": "Local directory",
+      "parent": [
+        "local-shops",
+        "All local shops"
+      ],
+      "intro": "Four places to start",
+      "picks": [
+        [
+          "blue-apple-books",
+          "Blue Apple Books",
+          "New books and Main Street browsing",
+          "Downtown Madison",
+          "Combine a bookstore stop with a browse through its sister shop South & Pine.",
+          [
+            [
+              "blue-apple-books",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "snail-on-the-wall",
+          "The Snail on the Wall",
+          "Book recommendations and gifts",
+          "Five Points",
+          "The Wellman Avenue store stocks selections from its booksellers and bookish gifts.",
+          [
+            [
+              "snail-on-the-wall",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "all-in-books",
+          "All In Books",
+          "Used books and trade-ins",
+          "Madison",
+          "A Slaughter Road shop with changing secondhand inventory and published trade-in information.",
+          [
+            [
+              "all-in-books",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "booklegger",
+          "Booklegger Used Books",
+          "Secondhand shelf browsing",
+          "Northwest Huntsville",
+          "The Holmes Avenue shop offers a local option for used books and lists current hours online.",
+          [
+            [
+              "booklegger",
+              "Full listing and contact details"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Which stores sell used books?",
+          "All In Books and Booklegger are used bookstores. Contact either store about specific titles, since stock changes."
+        ],
+        [
+          "Where can I look for a bookstore in downtown Madison?",
+          "Blue Apple Books is on Main Street next to South & Pine. Check its contact page for current hours."
+        ]
+      ],
+      "related": [
+        [
+          "bike-shops",
+          "Bike shops"
+        ],
+        [
+          "museums",
+          "Museums"
+        ]
+      ],
+      "comparison_only": true,
+      "illustration": [
+        "../../assets/directory-books.svg",
+        "Original category illustration."
+      ]
+    },
+    {
+      "slug": "museums",
+      "title": "Museums in Huntsville, AL",
+      "h1": "Museums in Huntsville, AL",
+      "desc": "Pick a Huntsville museum by what you want to see: art near Big Spring Park, hands-on history, spaceflight exhibits, or a historic park on the mountain.",
+      "lead": "Pick a Huntsville museum by what you want to see: art near Big Spring Park, hands-on history, spaceflight exhibits, or a historic park on the mountain.",
+      "browse_label": "Museums",
+      "browse_note": "Art, spaceflight, hands-on history and a mountaintop historic park.",
+      "kicker": "Local directory",
+      "parent": [
+        "arts-learning",
+        "All arts & learning"
+      ],
+      "intro": "Four places to start",
+      "picks": [
+        [
+          "huntsville-museum-of-art",
+          "Huntsville Museum of Art",
+          "Art galleries by Big Spring Park",
+          "Downtown Huntsville",
+          "Check the changing exhibition schedule and the museum’s parking instructions before visiting.",
+          [
+            [
+              "huntsville-museum-of-art",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "earlyworks-childrens-museum",
+          "EarlyWorks Children’s Museum",
+          "Hands-on play for younger visitors",
+          "Downtown Huntsville",
+          "Look at the exhibit list and day-of programming before choosing activities for your group.",
+          [
+            [
+              "earlyworks-childrens-museum",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "space-and-rocket-center",
+          "U.S. Space & Rocket Center",
+          "Spaceflight and engineering exhibits",
+          "West Huntsville",
+          "Check current exhibits and whether an add-on experience needs a separate ticket.",
+          [
+            [
+              "space-and-rocket-center",
+              "Full listing and contact details"
+            ]
+          ]
+        ],
+        [
+          "burritt-on-the-mountain",
+          "Burritt on the Mountain",
+          "Mansion and outdoor historic park",
+          "Round Top Mountain",
+          "Best suited to a visit that takes in both a building and outdoor grounds; check seasonal hours.",
+          [
+            [
+              "burritt-on-the-mountain",
+              "Full listing and contact details"
+            ]
+          ]
+        ]
+      ],
+      "faqs": [
+        [
+          "Which museum should I pick if it rains?",
+          "The art museum or EarlyWorks are indoor options. Burritt combines indoor and outdoor areas, so wet weather changes that visit more."
+        ],
+        [
+          "Are tickets and parking the same at every museum?",
+          "No. Start with each venue’s official visit page for admission, parking, accessibility and holiday hours."
+        ]
+      ],
+      "related": [
+        [
+          "indoor-family",
+          "Indoor family outings"
+        ],
+        [
+          "parks-and-walks",
+          "Parks, walks & hikes"
+        ]
+      ],
+      "comparison_only": true,
+      "illustration": null,
+      "photo": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Huntsville_Art_Museum_-_front_fa%C3%A7ade_and_stairs_2023.jpg/960px-Huntsville_Art_Museum_-_front_fa%C3%A7ade_and_stairs_2023.jpg",
+        960,
+        720,
+        "Main steps and facade of the Huntsville Museum of Art",
+        "Huntsville Museum of Art, 2023",
+        "American Diabetio",
+        "https://commons.wikimedia.org/wiki/File:Huntsville_Art_Museum_-_front_fa%C3%A7ade_and_stairs_2023.jpg",
+        "4.0"
+      ],
+      "photo_note": "Resized."
     }
   ]
 }

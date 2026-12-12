@@ -272,6 +272,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/bookstores/",
+    "title": "Independent bookstores in Huntsville and Madison, AL",
+    "summary": "Find a new read, browse secondhand shelves, or check a local shop’s book calendar. These four independent bookshops cover both cities.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/indoor-family/",
     "title": "Indoor Things to Do with Kids in Huntsville and Madison, AL",
     "summary": "Four rainy-day family outings: hands-on exhibits at EarlyWorks, the indoor Saturn V Hall, Madison library storytimes, and private escape rooms in Town Madison.",
@@ -320,6 +328,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "directory/museums/",
+    "title": "Museums in Huntsville, AL",
+    "summary": "Pick a Huntsville museum by what you want to see: art near Big Spring Park, hands-on history, spaceflight exhibits, or a historic park on the mountain.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "guides/",
     "title": "Outing Guides",
     "summary": "Plan a Huntsville or Madison afternoon with independently written itineraries and official visitor links.",
@@ -339,6 +355,22 @@
     "path": "directory/parks-and-walks/",
     "title": "Parks, Walking Paths & Hikes in Huntsville and Madison, AL",
     "summary": "Compare four Huntsville and Madison outdoor spots by surface, distance, parking, and whether you want a playground, garden visit, or rocky hike.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/pizza/",
+    "title": "Pizza in Huntsville and Madison, AL",
+    "summary": "Compare four local pizza spots by location and how you want to eat: at a taproom, over a reserved dinner, or with a simple pickup order.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "directory/plumbers/",
+    "title": "Plumbers serving Huntsville and Madison, AL",
+    "summary": "Start with the plumbing job: a water heater, a renovation, a clogged drain, or work that needs coordination with heating and cooling.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -402,7 +434,7 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/aldridge-creek-greenway/",
@@ -412,7 +444,30 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Outdoors"
+    "keywords": "Outdoors "
+  },
+  {
+    "path": "directory/all-in-books/",
+    "title": "All In Books",
+    "summary": "A used bookstore on Slaughter Road with rotating stock and a book trade-in program.",
+    "kind": "Listing",
+    "city": "Madison",
+    "serviceCities": [],
+    "locationLabel": "Madison",
+    "keywords": "Local shops 1689 Slaughter Road, Suite A5, Madison, AL 35758"
+  },
+  {
+    "path": "directory/bc-plumbing/",
+    "title": "B&C Plumbing",
+    "summary": "Residential and commercial plumbing, from line work and drain cleaning to plumbing for remodels.",
+    "kind": "Listing",
+    "city": "",
+    "serviceCities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "locationLabel": "Serves Huntsville & Madison",
+    "keywords": "Home services "
   },
   {
     "path": "directory/bicycle-cove-madison/",
@@ -422,7 +477,17 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Local shops"
+    "keywords": "Local shops "
+  },
+  {
+    "path": "directory/big-eds-pizza/",
+    "title": "Big Ed’s Pizza",
+    "summary": "Hand-tossed pizzas and calzones on Pratt Avenue, with dough and sauce made in-house.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Food & drink 255 Pratt Avenue NE, Huntsville, AL"
   },
   {
     "path": "directory/blake-brothers/",
@@ -435,7 +500,37 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
+  },
+  {
+    "path": "directory/blue-apple-books/",
+    "title": "Blue Apple Books",
+    "summary": "An independent bookstore next to its sister home-goods shop South & Pine on Main Street.",
+    "kind": "Listing",
+    "city": "Madison",
+    "serviceCities": [],
+    "locationLabel": "Madison",
+    "keywords": "Local shops 14 Main Street, Suites B & C, Madison, AL 35758"
+  },
+  {
+    "path": "directory/booklegger/",
+    "title": "Booklegger Used Books",
+    "summary": "An independent used bookstore on Holmes Avenue in northwest Huntsville.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Local shops 4001 Holmes Avenue NW, Suite A, Huntsville, AL 35816"
+  },
+  {
+    "path": "directory/burritt-on-the-mountain/",
+    "title": "Burritt on the Mountain",
+    "summary": "A mountaintop museum with a mansion, historic buildings and designated trails.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Arts & learning 3101 Burritt Drive SE, Huntsville, AL 35801"
   },
   {
     "path": "directory/canadian-bakin/",
@@ -445,7 +540,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/complete-dental-madison/",
@@ -455,7 +550,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Health & wellness"
+    "keywords": "Health & wellness "
   },
   {
     "path": "directory/conditioned-air-solutions/",
@@ -468,7 +563,7 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/dublin-park/",
@@ -478,7 +573,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Outdoors"
+    "keywords": "Outdoors "
   },
   {
     "path": "directory/earlyworks-childrens-museum/",
@@ -488,7 +583,17 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Arts & learning"
+    "keywords": "Arts & learning "
+  },
+  {
+    "path": "directory/earth-and-stone/",
+    "title": "Earth and Stone Wood Fired Pizza",
+    "summary": "Wood-fired pizza inside Yellowhammer Brewing on Clinton Avenue West.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Food & drink 2600 Clinton Avenue West, Huntsville, AL"
   },
   {
     "path": "directory/escapology-town-madison/",
@@ -498,7 +603,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Arts & learning"
+    "keywords": "Arts & learning "
   },
   {
     "path": "directory/garrison-and-garrison/",
@@ -511,7 +616,7 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/glass-doctor-huntsville/",
@@ -524,7 +629,7 @@
       "Madison"
     ],
     "locationLabel": "Huntsville · Also serves Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/good-company-south/",
@@ -534,7 +639,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/grounded-coffee/",
@@ -544,7 +649,20 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
+  },
+  {
+    "path": "directory/hiller-plumbing/",
+    "title": "Hiller Plumbing, Heating, Cooling & Electrical",
+    "summary": "Regional provider listing drain cleaning, pipe work and water-heater service from its local branch.",
+    "kind": "Listing",
+    "city": "",
+    "serviceCities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "locationLabel": "Serves Huntsville & Madison",
+    "keywords": "Home services "
   },
   {
     "path": "directory/hogan-family-ymca/",
@@ -554,7 +672,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Health & wellness"
+    "keywords": "Health & wellness "
   },
   {
     "path": "directory/honest-downtown-huntsville/",
@@ -564,7 +682,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/honest-downtown-madison/",
@@ -574,7 +692,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/hubs-coop/",
@@ -584,7 +702,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Local shops"
+    "keywords": "Local shops "
   },
   {
     "path": "directory/huntsville-botanical-garden/",
@@ -594,7 +712,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Outdoors"
+    "keywords": "Outdoors "
   },
   {
     "path": "directory/huntsville-glass/",
@@ -604,7 +722,17 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Home services"
+    "keywords": "Home services "
+  },
+  {
+    "path": "directory/huntsville-museum-of-art/",
+    "title": "Huntsville Museum of Art",
+    "summary": "Rotating art exhibitions next to Big Spring Park, with a collection emphasizing American and Southeastern art.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Arts & learning 300 Church Street S, Huntsville, AL 35801"
   },
   {
     "path": "directory/kars-char/",
@@ -614,7 +742,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/lawlers-hughes/",
@@ -624,7 +752,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/lawlers-south-parkway/",
@@ -634,7 +762,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/lowe-mill/",
@@ -644,7 +772,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Arts & learning"
+    "keywords": "Arts & learning "
   },
   {
     "path": "directory/madison-county-health-department/",
@@ -654,7 +782,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Health & wellness"
+    "keywords": "Health & wellness "
   },
   {
     "path": "directory/madison-library/",
@@ -664,7 +792,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Arts & learning"
+    "keywords": "Arts & learning "
   },
   {
     "path": "directory/mcneese-glass/",
@@ -674,7 +802,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/moes-town-madison/",
@@ -684,7 +812,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/north-alabama-glass-madison/",
@@ -694,7 +822,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/old-black-bear/",
@@ -704,7 +832,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
   },
   {
     "path": "directory/precision-garage-door/",
@@ -717,7 +845,7 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/quality-glass/",
@@ -727,7 +855,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/rainbow-mountain/",
@@ -737,7 +865,7 @@
     "city": "Madison",
     "serviceCities": [],
     "locationLabel": "Madison",
-    "keywords": "Outdoors"
+    "keywords": "Outdoors "
   },
   {
     "path": "directory/salt-smokehouse/",
@@ -747,7 +875,20 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Food & drink"
+    "keywords": "Food & drink "
+  },
+  {
+    "path": "directory/scott-plumbing/",
+    "title": "Scott Plumbing",
+    "summary": "Residential plumbing services including water heaters, fixtures and repiping in Huntsville and Madison.",
+    "kind": "Listing",
+    "city": "",
+    "serviceCities": [
+      "Huntsville",
+      "Madison"
+    ],
+    "locationLabel": "Serves Huntsville & Madison",
+    "keywords": "Home services "
   },
   {
     "path": "directory/snail-on-the-wall/",
@@ -757,7 +898,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Local shops"
+    "keywords": "Local shops "
   },
   {
     "path": "directory/snappy-doors/",
@@ -770,7 +911,7 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/sunset-bicycles/",
@@ -780,7 +921,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Local shops"
+    "keywords": "Local shops "
   },
   {
     "path": "directory/thomas-service-company/",
@@ -793,7 +934,7 @@
       "Madison"
     ],
     "locationLabel": "Serves Huntsville & Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   },
   {
     "path": "directory/trailhead/",
@@ -803,7 +944,7 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Local shops"
+    "keywords": "Local shops "
   },
   {
     "path": "directory/space-and-rocket-center/",
@@ -813,7 +954,27 @@
     "city": "Huntsville",
     "serviceCities": [],
     "locationLabel": "Huntsville",
-    "keywords": "Arts & learning"
+    "keywords": "Arts & learning "
+  },
+  {
+    "path": "directory/valentinas-pizzeria/",
+    "title": "Valentina’s Pizzeria & Wine Bar",
+    "summary": "A pizzeria and wine bar with reservations and online ordering on Huntsville Brownsferry Road.",
+    "kind": "Listing",
+    "city": "Madison",
+    "serviceCities": [],
+    "locationLabel": "Madison",
+    "keywords": "Food & drink 25783 Huntsville Brownsferry Road, Madison, AL 35756"
+  },
+  {
+    "path": "directory/venice-pizza/",
+    "title": "Venice Pizza",
+    "summary": "Stone-deck pizza, calzones and pasta on Old Madison Pike.",
+    "kind": "Listing",
+    "city": "Huntsville",
+    "serviceCities": [],
+    "locationLabel": "Huntsville",
+    "keywords": "Food & drink 6610 Old Madison Pike, Huntsville, AL 35806"
   },
   {
     "path": "directory/wilson-garage-door/",
@@ -826,6 +987,6 @@
       "Madison"
     ],
     "locationLabel": "Huntsville · Also serves Madison",
-    "keywords": "Home services"
+    "keywords": "Home services "
   }
 ]
