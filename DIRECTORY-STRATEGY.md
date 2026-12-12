@@ -38,3 +38,22 @@ Food expansion: the existing food route now covers Huntsville and Madison, with 
 Use one clear topic and geography per page; include natural language in the title, heading and introduction. Present four distinct editorial business picks for different needs, not four branches. Give each choice a reason grounded in official menus or services, then link actual locations, related categories, and the broader directory. State review criteria and check date; do not imply customer ratings, sponsor neutrality, personal visits, or a ranking without evidence. Begin with Barbecue and Coffee & brunch; the editable records are in directory/editor-picks.json. Run the category generator, regenerate search, and run preflight after an edit.
 
 When a verified Zellus client is deliberately prioritized, say so adjacent to the pick. Use factual reasons to choose it; don’t imply its placement came from ratings or an independent comparison. LawLers is first on Barbecue and is identified as a Zellus Marketing client in the card and FAQ.
+
+## Business category pages (SEO URL structure)
+
+Reviewed December 12, 2026 against the reference site's homepage. We follow its **URL and page structure**, not its text, styling, rankings, ratings or images:
+
+| Reference pattern | Our pages |
+| --- | --- |
+| `/business/` hub with search, stats, grouped category columns with counts, and a “list your business” call to action | [`business/`](business/) |
+| Home services at `/business/<service>/` (e.g. `plumber`, `hvac`, `garage-door-repair-huntsville-alabama`) | `business/plumber/`, `business/hvac/`, `business/garage-door-repair-huntsville-alabama/`, `business/glass-shower-doors-huntsville-alabama/` |
+| Groups at `/business/<group>/<service>-huntsville-alabama/` | `business/shopping/…`, `business/activities/…` |
+| Food at `/food/<dish>-huntsville-alabama/` | `food/bbq-…`, `food/pizza-…`, `food/coffee-shops-…` |
+| City hubs at `/business/<city>-al/` | `business/huntsville-al/`, `business/madison-al/` |
+| One page per business at `/directory/<slug>/` | already in place |
+
+Each category page has a keyword title and H1 ("Plumbers in Huntsville, AL"), visible breadcrumbs, business cards, an at-a-glance table, a "How we chose" note, FAQs, related categories and a full category browser. Pages carry a canonical URL, Open Graph tags and JSON-LD: CollectionPage, ItemList of LocalBusiness subtypes, FAQPage and BreadcrumbList. Profiles carry LocalBusiness and BreadcrumbList data. The homepage declares WebSite with SearchAction plus Organization.
+
+The older `directory/<guide>/` comparisons stay online, but point their canonical URL at the matching business page and are left out of the sitemap, so search engines see one URL per topic. Order is editorial, not a rating. Do not add star ratings or review counts without a licensed data source.
+
+Edit categories in `business/categories.json`, then run `python3 scripts/build-business.py`. Canonical URLs use `site.json`, so regenerate after the domain changes.

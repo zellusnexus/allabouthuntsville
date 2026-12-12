@@ -152,6 +152,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "food/bbq-huntsville-alabama/",
+    "title": "BBQ in Huntsville, AL",
+    "summary": "Compare four barbecue restaurants in Huntsville and Madison, AL: takeout and group orders, Texas-style BBQ at Lowe Mill, smokehouse plates and Town Madison.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "events/big-spring-park/",
     "title": "Big Spring Park Visitor Guide",
     "summary": "Plan a downtown Huntsville park visit and check the city’s current arrival information.",
@@ -168,6 +176,22 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "business/shopping/bike-shops-huntsville-alabama/",
+    "title": "Bike Shops in Huntsville, AL",
+    "summary": "Compare four bike shops in Huntsville and Madison, AL, for suspension work, bike fitting, tune-ups and refurbished bicycles.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/shopping/bookstores-huntsville-alabama/",
+    "title": "Bookstores in Huntsville, AL",
+    "summary": "Compare four independent bookstores in Huntsville and Madison, AL: new books on Main Street, gifts in Five Points, used books and trade-ins.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "events/burritt-on-the-mountain/",
     "title": "Burritt on the Mountain Visitor Guide",
     "summary": "Find the mountain-site address, official visitor details, and upcoming events in our calendar.",
@@ -179,6 +203,14 @@
     "path": "resources/services/",
     "title": "City and county services",
     "summary": "Start with the government responsible for the service at your address. Huntsville, the City of Madison, and Madison County have different service links.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "food/coffee-shops-huntsville-alabama/",
+    "title": "Coffee Shops in Huntsville, AL",
+    "summary": "Compare four coffee and brunch spots in Huntsville and Madison, AL: bagel breakfast, sit-down brunch, downtown coffee in either city and espresso in Madison.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -208,6 +240,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "food/",
+    "title": "Food Guides for Huntsville & Madison, AL",
+    "summary": "Find barbecue, pizza, coffee and brunch in Huntsville and Madison, AL. Each food guide compares four local restaurants with menus, addresses and directions.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "events/free/",
     "title": "Free-Admission Events in Huntsville and Madison",
     "summary": "Only events whose organizers list free admission appear here. Parking, optional purchases, or registration may still apply.",
@@ -219,6 +259,22 @@
     "path": "directory/garage-doors/",
     "title": "Garage Door Repair & Installation in Huntsville and Madison, AL",
     "summary": "Compare four Huntsville and Madison garage-door companies for damaged panels, opener options, high-lift conversions and commercial doors.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/garage-door-repair-huntsville-alabama/",
+    "title": "Garage Door Repair in Huntsville, AL",
+    "summary": "Compare four garage door repair and installation companies serving Huntsville and Madison, AL: panel repair, openers with battery backup, high-lift and commercial doors.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/glass-shower-doors-huntsville-alabama/",
+    "title": "Glass & Shower Door Companies in Huntsville, AL",
+    "summary": "Compare four glass companies in Huntsville and Madison, AL, for shower enclosures, foggy window panes, cut-to-size tabletops and commercial storefront glass.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -264,6 +320,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "business/",
+    "title": "Huntsville Business Directory",
+    "summary": "Browse 53 local businesses in Huntsville and Madison, AL, by category: plumbers, HVAC, garage doors, restaurants, shops, museums and more.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/huntsville/",
     "title": "Huntsville Local Directory",
     "summary": "Places and local organizations in Huntsville, Alabama, organized by category.",
@@ -272,9 +336,33 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "business/huntsville-al/",
+    "title": "Huntsville, AL Businesses",
+    "summary": "Every business we list in Huntsville, AL, grouped by category: restaurants, shops, museums, parks and home-service pros that serve the city.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/hvac/",
+    "title": "HVAC Companies in Huntsville, AL",
+    "summary": "Compare four heating and cooling companies serving Huntsville and Madison, AL: heat pump repair, ductless additions, duct checks and commercial HVAC.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/bookstores/",
     "title": "Independent bookstores in Huntsville and Madison, AL",
     "summary": "Find a new read, browse secondhand shelves, or check a local shop’s book calendar. These four independent bookshops cover both cities.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/activities/kid-activities-huntsville-alabama/",
+    "title": "Indoor Kids Activities in Huntsville, AL",
+    "summary": "Compare four indoor things to do with kids in Huntsville and Madison, AL: a children's museum, the Saturn V Hall, library storytime and an escape room.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -312,6 +400,14 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "business/shopping/",
+    "title": "Local Shops in Huntsville & Madison, AL",
+    "summary": "Browse independent bookstores and bike shops in Huntsville and Madison, AL, with addresses, phone numbers and what each store is known for.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/local-shops/",
     "title": "Local Shops in Huntsville and Madison",
     "summary": "Explore an independent bookstore and compare bike shops in Huntsville and Madison.",
@@ -328,6 +424,22 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "business/madison-al/",
+    "title": "Madison, AL Businesses",
+    "summary": "Every business we list in Madison, AL, grouped by category: restaurants, shops, family outings, parks and home-service pros that serve the city.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/activities/huntsville-museums/",
+    "title": "Museums in Huntsville, AL",
+    "summary": "Compare four Huntsville, AL museums: the Museum of Art, EarlyWorks Children's Museum, the U.S. Space & Rocket Center and Burritt on the Mountain.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/museums/",
     "title": "Museums in Huntsville, AL",
     "summary": "Pick a Huntsville museum by what you want to see: art near Big Spring Park, hands-on history, spaceflight exhibits, or a historic park on the mountain.",
@@ -339,6 +451,14 @@
     "path": "guides/",
     "title": "Outing Guides",
     "summary": "Plan a Huntsville or Madison afternoon with independently written itineraries and official visitor links.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/activities/parks-huntsville-alabama/",
+    "title": "Parks & Hikes in Huntsville, AL",
+    "summary": "Compare four parks, greenways and hikes in Huntsville and Madison, AL, from a short paved walk with a playground to a rocky nature preserve trail.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"
@@ -368,6 +488,22 @@
     "keywords": "Huntsville Madison directory calendar"
   },
   {
+    "path": "food/pizza-huntsville-alabama/",
+    "title": "Pizza in Huntsville, AL",
+    "summary": "Compare four local pizza restaurants in Huntsville and Madison, AL: wood-fired pizza, hand-tossed pies and calzones, a sit-down dinner and pizza with pasta.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/plumber/",
+    "title": "Plumbers in Huntsville, AL",
+    "summary": "Compare four plumbers serving Huntsville and Madison, AL, for water heaters, drains, remodel plumbing and pipe diagnostics. Phone numbers and service notes.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
     "path": "directory/plumbers/",
     "title": "Plumbers serving Huntsville and Madison, AL",
     "summary": "Start with the plumbing job: a water heater, a renovation, a clogged drain, or work that needs coordination with heating and cooling.",
@@ -387,6 +523,14 @@
     "path": "guides/weekend-dec-18-20-2026/",
     "title": "Things to Do Dec. 18–20, 2026",
     "summary": "A dated weekend roundup for Huntsville and Madison: a downtown holiday gathering, local artists, a library program, and a Sunday matinee.",
+    "kind": "Guide",
+    "city": "",
+    "keywords": "Huntsville Madison directory calendar"
+  },
+  {
+    "path": "business/activities/",
+    "title": "Things to Do in Huntsville & Madison, AL",
+    "summary": "Museums, indoor kids activities, parks and hikes in Huntsville and Madison, AL. Compare four places per activity with directions and visit tips.",
     "kind": "Guide",
     "city": "",
     "keywords": "Huntsville Madison directory calendar"

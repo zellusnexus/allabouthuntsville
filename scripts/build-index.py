@@ -15,7 +15,7 @@ PREFIX = urlsplit(BASE_URL).path
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__(convert_charrefs=True)
-        self.path, self.ids, self.links, self.title, self.description = path, set(), [], "", ""
+        self.path, self.ids, self.links, self.title, self.description, self.canonical = path, set(), [], "", "", ""
         self.in_title = False
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -24,6 +24,8 @@ class Page(HTMLParser):
                 raise ValueError(f"{self.path}: repeated id {a['id']}")
             self.ids.add(a["id"])
         self.links.extend(a[k] for k in ("href", "src", "action") if a.get(k))
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical = a.get("href", "")
         if tag == "meta" and a.get("name") == "description":
             self.description = a.get("content", "")
         if tag == "title":
@@ -101,10 +103,14 @@ def build_index(all_pages, manifest=None, listings=None):
              "kind": "Guide", "city": city, "keywords": "Huntsville Madison directory calendar"})
     return sorted(docs,key=lambda x:(x["kind"], x["title"].casefold()))
 
+def duplicate(page, name):
+    """A page whose canonical URL names a different page stays out of the sitemap."""
+    return bool(page.canonical) and page.canonical != BASE_URL + path_url(name)
+
 def build_sitemap(all_pages, base):
     prefix = base.rstrip("/") + "/"
     urls = [prefix + path_url(x) for x in sorted(all_pages)
-            if x not in ("search/index.html", "404.html") and (not x.startswith("events/") or x in ("events/index.html","events/today/index.html","events/weekend/index.html","events/free/index.html","events/orion/index.html","events/big-spring-park/index.html","events/burritt-on-the-mountain/index.html"))]
+            if x not in ("search/index.html", "404.html") and not duplicate(all_pages[x], x) and (not x.startswith("events/") or x in ("events/index.html","events/today/index.html","events/weekend/index.html","events/free/index.html","events/orion/index.html","events/big-spring-park/index.html","events/burritt-on-the-mountain/index.html"))]
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
 
 def main():
