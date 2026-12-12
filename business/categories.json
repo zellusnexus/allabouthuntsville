@@ -1,0 +1,221 @@
+{
+  "note": "Keyword-led category landing pages. Each category reuses a reviewed four-business comparison from directory/editor-picks.json; edit picks there and copy here. Run python3 scripts/build-business.py after changes.",
+  "groups": [
+    {
+      "key": "home-services",
+      "label": "Home Services",
+      "hub": "business/",
+      "blurb": "Repair and installation pros who serve homes in Huntsville and Madison."
+    },
+    {
+      "key": "food",
+      "label": "Food & Drink",
+      "hub": "food/",
+      "title": "Food Guides for Huntsville & Madison, AL | Restaurants by Craving",
+      "h1": "Huntsville food guides",
+      "desc": "Find barbecue, pizza, coffee and brunch in Huntsville and Madison, AL. Each food guide compares four local restaurants with menus, addresses and directions.",
+      "lead": "Pick a craving, then compare four local restaurants with menu notes, branch addresses and directions in one place.",
+      "blurb": "Restaurants and cafes compared by craving."
+    },
+    {
+      "key": "shopping",
+      "label": "Shopping",
+      "hub": "business/shopping/",
+      "title": "Local Shops in Huntsville & Madison, AL | Shopping Directory",
+      "h1": "Local shops in Huntsville and Madison",
+      "desc": "Browse independent bookstores and bike shops in Huntsville and Madison, AL, with addresses, phone numbers and what each store is known for.",
+      "lead": "Independent stores, grouped by what you came to buy. Each category compares four local shops.",
+      "blurb": "Independent bookstores and bike shops."
+    },
+    {
+      "key": "activities",
+      "label": "Things to Do",
+      "hub": "business/activities/",
+      "title": "Things to Do in Huntsville & Madison, AL | Activities Directory",
+      "h1": "Things to do in Huntsville and Madison",
+      "desc": "Museums, indoor kids activities, parks and hikes in Huntsville and Madison, AL. Compare four places per activity with directions and visit tips.",
+      "lead": "Museums, rainy-day family outings and outdoor walks. Each activity page compares four places with directions and planning notes.",
+      "blurb": "Museums, kids activities, parks and hikes."
+    }
+  ],
+  "cities": [
+    {
+      "city": "Huntsville",
+      "path": "business/huntsville-al/",
+      "title": "Huntsville, AL Businesses | Local Directory by Category",
+      "h1": "Huntsville businesses",
+      "desc": "Every business we list in Huntsville, AL, grouped by category: restaurants, shops, museums, parks and home-service pros that serve the city."
+    },
+    {
+      "city": "Madison",
+      "path": "business/madison-al/",
+      "title": "Madison, AL Businesses | Local Directory by Category",
+      "h1": "Madison businesses",
+      "desc": "Every business we list in Madison, AL, grouped by category: restaurants, shops, family outings, parks and home-service pros that serve the city."
+    }
+  ],
+  "categories": [
+    {
+      "guide": "plumbers",
+      "path": "business/plumber/",
+      "group": "home-services",
+      "label": "Plumber",
+      "plural": "plumbers",
+      "schema": "Plumber",
+      "title": "Plumbers in Huntsville, AL | 4 Local Plumbing Companies Compared",
+      "h1": "Plumbers in Huntsville, AL",
+      "desc": "Compare four plumbers serving Huntsville and Madison, AL, for water heaters, drains, remodel plumbing and pipe diagnostics. Phone numbers and service notes.",
+      "lead": "Four plumbing companies that serve Huntsville and Madison homes, matched to the job you need done: water heaters and fixtures, drain and pipe diagnostics, or plumbing for a remodel.",
+      "faq": [
+        ["Do these plumbers serve Madison as well as Huntsville?", "Yes. Each company on this page lists service in both Huntsville and Madison. Confirm your address with the company when you call."]
+      ]
+    },
+    {
+      "guide": "hvac",
+      "path": "business/hvac/",
+      "group": "home-services",
+      "label": "HVAC",
+      "plural": "HVAC companies",
+      "schema": "HVACBusiness",
+      "title": "HVAC Companies in Huntsville, AL | Heating & Cooling Compared",
+      "h1": "HVAC companies in Huntsville, AL",
+      "desc": "Compare four heating and cooling companies serving Huntsville and Madison, AL: heat pump repair, ductless additions, duct checks and commercial HVAC.",
+      "lead": "Four heating and cooling companies that serve Huntsville and Madison, each matched to a common job: a heat pump repair, a ductless addition, uneven airflow or a commercial building.",
+      "faq": [
+        ["Which HVAC company handles commercial buildings?", "Thomas Service Company is listed here for commercial HVAC. Confirm the scope of your project with the company."]
+      ]
+    },
+    {
+      "guide": "garage-doors",
+      "path": "business/garage-door-repair-huntsville-alabama/",
+      "group": "home-services",
+      "label": "Garage Door Repair",
+      "plural": "garage door companies",
+      "schema": "HomeAndConstructionBusiness",
+      "title": "Garage Door Repair in Huntsville, AL | 4 Local Companies Compared",
+      "h1": "Garage door repair in Huntsville, AL",
+      "desc": "Compare four garage door repair and installation companies serving Huntsville and Madison, AL: panel repair, openers with battery backup, high-lift and commercial doors.",
+      "lead": "Four garage door companies serving Huntsville and Madison, matched to the problem you have: a damaged panel, a new opener, more overhead clearance or a commercial rolling door.",
+      "faq": [
+        ["Can I get a garage door opener with battery backup in Huntsville?", "Precision Garage Door Service is listed here for openers with battery backup. Ask about current models and installation when you call."]
+      ]
+    },
+    {
+      "guide": "glass-shower-doors",
+      "path": "business/glass-shower-doors-huntsville-alabama/",
+      "group": "home-services",
+      "label": "Glass & Shower Doors",
+      "plural": "glass companies",
+      "schema": "HomeAndConstructionBusiness",
+      "title": "Glass & Shower Door Companies in Huntsville, AL | 4 Compared",
+      "h1": "Glass and shower door companies in Huntsville, AL",
+      "desc": "Compare four glass companies in Huntsville and Madison, AL, for shower enclosures, foggy window panes, cut-to-size tabletops and commercial storefront glass.",
+      "lead": "Four glass companies in Huntsville and Madison, matched to the job: a shower enclosure, a fogged window pane, a cut-to-size tabletop or a commercial storefront.",
+      "faq": []
+    },
+    {
+      "guide": "barbecue",
+      "path": "food/bbq-huntsville-alabama/",
+      "group": "food",
+      "label": "BBQ",
+      "plural": "BBQ restaurants",
+      "schema": "Restaurant",
+      "title": "BBQ in Huntsville, AL | 4 Barbecue Restaurants Compared",
+      "h1": "BBQ in Huntsville, AL",
+      "desc": "Compare four barbecue restaurants in Huntsville and Madison, AL: takeout and group orders, Texas-style BBQ at Lowe Mill, smokehouse plates and Town Madison.",
+      "lead": "Four barbecue restaurants in Huntsville and Madison, from takeout and group orders to Texas-style barbecue at Lowe Mill. Each listing links to its menu and directions.",
+      "faq": []
+    },
+    {
+      "guide": "pizza",
+      "path": "food/pizza-huntsville-alabama/",
+      "group": "food",
+      "label": "Pizza",
+      "plural": "pizza restaurants",
+      "schema": "Restaurant",
+      "title": "Pizza in Huntsville, AL | 4 Local Pizza Restaurants Compared",
+      "h1": "Pizza in Huntsville, AL",
+      "desc": "Compare four local pizza restaurants in Huntsville and Madison, AL: wood-fired pizza, hand-tossed pies and calzones, a sit-down dinner and pizza with pasta.",
+      "lead": "Four local pizza restaurants in Huntsville and Madison, from wood-fired pies in a taproom to a sit-down pizza dinner. Addresses, phone numbers and directions are on each card.",
+      "faq": []
+    },
+    {
+      "guide": "coffee-brunch",
+      "path": "food/coffee-shops-huntsville-alabama/",
+      "group": "food",
+      "label": "Coffee & Brunch",
+      "plural": "coffee shops",
+      "schema": "CafeOrCoffeeShop",
+      "title": "Coffee Shops in Huntsville, AL | Coffee & Brunch Spots Compared",
+      "h1": "Coffee shops and brunch in Huntsville, AL",
+      "desc": "Compare four coffee and brunch spots in Huntsville and Madison, AL: bagel breakfast, sit-down brunch, downtown coffee in either city and espresso in Madison.",
+      "lead": "Four coffee and brunch spots in Huntsville and Madison: a bagel breakfast, a sit-down brunch, downtown coffee in either city and espresso near County Line Road.",
+      "faq": []
+    },
+    {
+      "guide": "bike-shops",
+      "path": "business/shopping/bike-shops-huntsville-alabama/",
+      "group": "shopping",
+      "label": "Bike Shops",
+      "plural": "bike shops",
+      "schema": "BikeStore",
+      "title": "Bike Shops in Huntsville, AL | Repairs, Fitting & Used Bikes",
+      "h1": "Bike shops in Huntsville, AL",
+      "desc": "Compare four bike shops in Huntsville and Madison, AL, for suspension work, bike fitting, tune-ups and refurbished bicycles.",
+      "lead": "Four bike shops in Huntsville and Madison, matched to what you need: suspension work and wheels, a bike fit, a quick tune-up or an affordable refurbished bike.",
+      "faq": []
+    },
+    {
+      "guide": "bookstores",
+      "path": "business/shopping/bookstores-huntsville-alabama/",
+      "group": "shopping",
+      "label": "Bookstores",
+      "plural": "bookstores",
+      "schema": "BookStore",
+      "title": "Bookstores in Huntsville, AL | 4 Independent Bookshops Compared",
+      "h1": "Bookstores in Huntsville, AL",
+      "desc": "Compare four independent bookstores in Huntsville and Madison, AL: new books on Main Street, gifts in Five Points, used books and trade-ins.",
+      "lead": "Four independent bookstores in Huntsville and Madison, for new releases, gifts, used books and trade-ins. Addresses and phone numbers are on each card.",
+      "faq": []
+    },
+    {
+      "guide": "museums",
+      "path": "business/activities/huntsville-museums/",
+      "group": "activities",
+      "label": "Museums",
+      "plural": "museums",
+      "schema": "Museum",
+      "title": "Museums in Huntsville, AL | 4 Museums Compared for Your Visit",
+      "h1": "Museums in Huntsville, AL",
+      "desc": "Compare four Huntsville, AL museums: the Museum of Art, EarlyWorks Children's Museum, the U.S. Space & Rocket Center and Burritt on the Mountain.",
+      "lead": "Four Huntsville museums with very different visits: art galleries by Big Spring Park, hands-on play for kids, spaceflight history and a mountaintop historic park.",
+      "faq": []
+    },
+    {
+      "guide": "indoor-family",
+      "path": "business/activities/kid-activities-huntsville-alabama/",
+      "group": "activities",
+      "label": "For Kids",
+      "plural": "indoor kids activities",
+      "schema": "TouristAttraction",
+      "title": "Indoor Kids Activities in Huntsville, AL | 4 Family Outings",
+      "h1": "Indoor activities for kids in Huntsville, AL",
+      "desc": "Compare four indoor things to do with kids in Huntsville and Madison, AL: a children's museum, the Saturn V Hall, library storytime and an escape room.",
+      "lead": "Four indoor family outings in Huntsville and Madison for a rainy or hot day: hands-on exhibits, rockets, storytime and a reserved team puzzle.",
+      "faq": []
+    },
+    {
+      "guide": "parks-and-walks",
+      "path": "business/activities/parks-huntsville-alabama/",
+      "group": "activities",
+      "label": "Parks & Hikes",
+      "plural": "parks and walks",
+      "schema": "Park",
+      "title": "Parks & Hikes in Huntsville, AL | 4 Walks Compared",
+      "h1": "Parks and hikes in Huntsville, AL",
+      "desc": "Compare four parks, greenways and hikes in Huntsville and Madison, AL, from a short paved walk with a playground to a rocky nature preserve trail.",
+      "lead": "Four outdoor walks in Huntsville and Madison, from a short paved loop with a playground to a rocky woodland trail. Check the terrain before you go.",
+      "faq": []
+    }
+  ]
+}

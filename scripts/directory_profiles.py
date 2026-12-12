@@ -6,6 +6,7 @@ import re
 
 from directory_records import CATEGORIES, e, fill, place_label, places, ROOT
 from site_navigation import apply_navigation
+from business_pages import categories_for, profile_seo, set_seo
 
 ART = {"pizza", "books", "plumbing", "museums"}
 PHOTO = (
@@ -77,11 +78,12 @@ def related(r, guides):
     slug = r["slug"]
     links = [(g["slug"],g.get("browse_label",g["h1"])) for g in guides
              if any(branch == slug for pick in g["picks"] for branch,_ in pick[-1])]
+    business = "".join(f'<a class="dir-chip" href="../../{e(c["path"])}">{e(c["h1"])}</a>' for c in categories_for(slug, guides))
     links.append((CATEGORIES[r["category"]], r["category"]))
     links += [(city.lower(),city+" directory") for city in places(r)]
     items = "".join(f'<a class="dir-chip" href="../{e(path)}/">{e(label)}</a>' for path,label in links)
     return ('<nav class="wrap dir-continue" aria-label="Browse related directory pages">'
-            f'<h2>Explore more nearby</h2><div class="dir-actions">{items}<a href="../#all-listings">All listings</a></div></nav>')
+            f'<h2>Explore more nearby</h2><div class="dir-actions">{business}{items}<a href="../../business/">Business directory</a><a href="../#all-listings">All listings</a></div></nav>')
 
 
 def profiles(directory, raw_rows, guides):
@@ -97,4 +99,5 @@ def profiles(directory, raw_rows, guides):
                 if doc.count("</main>") != 1:
                     raise ValueError(f"Expected a single main in {path.relative_to(ROOT)}")
                 doc = doc.replace("</main>", '<!-- directory:keep-browsing:start --><!-- directory:keep-browsing:end --></main>', 1)
-        yield path, apply_navigation(fill(doc, "keep-browsing", related(r, guides)), path.relative_to(ROOT))
+        doc = set_seo(fill(doc, "keep-browsing", related(r, guides)), profile_seo(r, guides))
+        yield path, apply_navigation(doc, path.relative_to(ROOT))

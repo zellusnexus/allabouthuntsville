@@ -6,6 +6,8 @@ import re
 
 ROOT=Path(__file__).resolve().parents[1]
 DESTINATIONS=(("","Home"),("directory","Directory"),("events","Events"),("guides","Guides"),("resources","Resources"),("search","Search"),("contribute","Contribute"))
+# Keyword-led business pages live in their own URL trees but belong to the Directory menu item.
+ALIASES={"business":"directory","food":"directory"}
 HEADER=re.compile(r"<header\b[^>]*>[\s\S]*?</header>")
 CSS=re.compile(r'<link rel="stylesheet" href="[^"]*assets/site-nav\.css" data-site-nav>')
 
@@ -16,15 +18,17 @@ def apply_navigation(body,path):
     depth=len(path.parts)-1
     pre="../"*depth if depth else "./"
     section=path.parts[0] if depth else ""
+    alias=section in ALIASES
+    section=ALIASES.get(section,section)
     links=[]
     for slug,label in DESTINATIONS:
         href=pre+(slug+"/" if slug else "")
-        current="" if section!=slug else ' aria-current="'+("page" if depth<=1 else "location")+'"'
+        current="" if section!=slug else ' aria-current="'+("page" if depth<=1 and not alias else "location")+'"'
         links.append(f'<li><a href="{href}"{current}>{label}</a></li>')
     line="".join(links)
     logo=f'<a class="site-brand" href="{pre}"><img src="{pre}assets/logo.png" width="1780" height="679" alt="All About Huntsville &amp; Madison County home"></a>'
     crumb=""
-    if depth>1 and section in dict(DESTINATIONS):
+    if depth>1 and section in dict(DESTINATIONS) and not alias:
         crumb=(f'<nav class="site-breadcrumb" aria-label="Breadcrumb"><div class="site-nav-inner">'
                f'<a href="{pre}{section}/">Back to {html.escape(dict(DESTINATIONS)[section])}</a></div></nav>')
     head=(f'<header class="site-header"><div class="site-navbar site-nav-inner">{logo}'
